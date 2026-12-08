@@ -1,0 +1,50 @@
+{
+  "release_date": "2026-11-01",
+  "paper": "Unobserved but Burning: How Missing Satellite Labels Blind Wildfire-Spread Models",
+  "public_url": "https://doi.org/10.5281/zenodo.23876108",
+  "contact": {
+    "author_emails": [
+      "ymatey@ucsd.edu",
+      "callafon@ucsd.edu",
+      "ialtintas@ucsd.edu"
+    ],
+    "postal_address": "9500 Gilman Drive, La Jolla, CA 92093, USA"
+  },
+  "authors": [
+    {
+      "name": "Yeshvant Matey",
+      "given_name": "Yeshvant",
+      "family_name": "Matey",
+      "affiliation": "Department of Mechanical and Aerospace Engineering, University of California San Diego",
+      "email": "ymatey@ucsd.edu"
+    },
+    {
+      "name": "Raymond de Callafon",
+      "given_name": "Raymond",
+      "family_name": "de Callafon",
+      "affiliation": "Department of Mechanical and Aerospace Engineering, University of California San Diego",
+      "email": "callafon@ucsd.edu"
+    },
+    {
+      "name": "Ilkay Altintas",
+      "given_name": "Ilkay",
+      "family_name": "Altintas",
+      "affiliation": "San Diego Supercomputer Center, University of California San Diego",
+      "email": "ialtintas@ucsd.edu"
+    }
+  ],
+  "funding": "This work was supported by Google.org research funding to the Societal Computing and Innovation Lab at UC San Diego.",
+  "status": "Final supplementary package prepared for submission; referenced dataset is publicly published",
+  "annotation_and_original_code_license": "CC-BY-4.0, retained from original package; third-party code keeps its own terms",
+  "public_release_verified": false,
+  "last_updated": "2026-11-01",
+  "public_url_scope": "Published annotation, supporting evidence and evaluation-protocol dataset",
+  "dataset_doi": "10.5281/zenodo.23876108",
+  "dataset_version": "1.0.0",
+  "dataset_publication_date": "2026-11-01",
+  "dataset_public_release_verified": true,
+  "dataset_public_verification_date": "2026-11-01",
+  "underlying_dataset_doi": "10.5281/zenodo.8006177",
+  "supplement_public_url": null,
+  "public_release_verified_scope": "Supplement PDF/ZIP hosting has not been verified; dataset publication is verified separately"
+}

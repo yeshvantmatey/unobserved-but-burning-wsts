@@ -1,0 +1,15 @@
+pattern,events
+B,211
+B + D,126
+E,110
+D + E,64
+D,61
+C + E,44
+B + D + E,25
+B + C,19
+B + E,14
+B + D + C,12
+C,10
+D + C + E,9
+D + C,4
+B + C + E,3

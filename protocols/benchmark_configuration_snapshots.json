@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "prepared_date": "2026-10-21",
+  "interpretation": "Benchmark snapshots whose hashes were recorded by the added protocol. Actual added-fit overrides are in temporal_training.json and added_training_provenance.json. They are not proof of the exact historical CLI configuration.",
+  "sources": [
+    {
+      "config": "cfgs/unet/res18_monotemporal.yaml",
+      "current_source": {
+        "workspace_relative_path": "WildfireSpreadTS/cfgs/unet/res18_monotemporal.yaml",
+        "sha256": "dccbaa115a837759a1d80cd6955c9ec6df4e53aa8f3183ef8b1bb75f1e4ef76f"
+      },
+      "sha256_recorded_by_new_training_protocol": "dccbaa115a837759a1d80cd6955c9ec6df4e53aa8f3183ef8b1bb75f1e4ef76f",
+      "current_bytes_match_recorded_training_source": true,
+      "configuration_text": "# pytorch_lightning==2.0.1\n# Contains best parameters determined in grid search\nseed_everything: 0\noptimizer:\n  class_path: torch.optim.AdamW\n  init_args:\n    lr: 0.001\nmodel:\n  class_path: models.SMPModel\n  init_args:\n    encoder_name: resnet18\n    n_channels: 40\n    flatten_temporal_dimension: true\n    pos_class_weight: 236 # (relative frequency in augmented 2018 and 2020 fires)^-1\n    loss_function: Dice\n\ndo_train: true\ndo_predict: false\ndo_test: true"
+    },
+    {
+      "config": "cfgs/unet/wandb_table5.yaml",
+      "current_source": {
+        "workspace_relative_path": "WildfireSpreadTS/cfgs/unet/wandb_table5.yaml",
+        "sha256": "65d023b2bb33b4ecdac5c2313f2217e142fa41ceeb3666ede97c13a2629e7bda"
+      },
+      "sha256_recorded_by_new_training_protocol": "65d023b2bb33b4ecdac5c2313f2217e142fa41ceeb3666ede97c13a2629e7bda",
+      "current_bytes_match_recorded_training_source": true,
+      "configuration_text": "command:\n  - ${env}\n  - python\n  - ${program}\n  - -c\n  - cfgs/unet/res18_monotemporal.yaml\n  - --trainer\n  - cfgs/trainer_single_gpu.yaml\n  - --data\n  - cfgs/data_monotemporal_full_features.yaml\n  - ${args}\nmethod: grid\nmetric:\n  goal: maximize\n  name: test_AP\nparameters:\n  data.data_fold_id:\n    values:\n      - 0\n      - 1\n      - 2\n      - 3\n      - 4\n      - 5\n      - 6\n      - 7\n      - 8\n      - 9\n      - 10\n      - 11\n  data.features_to_keep:\n    values:\n      - [0, 1, 2, 3, 4, 38, 39] # Vegetation + Active Fire\n      - [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 38, 39] # Multi: Vegetation, Landcover, Topography, Weather, Active fire\n      - None # All features\n  data.n_leading_observations:\n    values:\n      - 1\n      - 5\n  data.remove_duplicate_features:\n    value: true\n  do_test:\n    value: true\n  trainer.max_steps:\n    value: 10000\nprogram: src/train.py\n"
+    },
+    {
+      "config": "cfgs/UTAE/all_features.yaml",
+      "current_source": {
+        "workspace_relative_path": "WildfireSpreadTS/cfgs/UTAE/all_features.yaml",
+        "sha256": "87ff8977717b3ecea15a44f231a20b017f6b910ea6b72a31e28f2eacb461725e"
+      },
+      "sha256_recorded_by_new_training_protocol": "87ff8977717b3ecea15a44f231a20b017f6b910ea6b72a31e28f2eacb461725e",
+      "current_bytes_match_recorded_training_source": true,
+      "configuration_text": "# pytorch_lightning==2.0.1\n# Contains best parameters determined in grid search\nseed_everything: 0\noptimizer: \n  class_path: torch.optim.AdamW\n  init_args:\n    lr: 0.01\nmodel:\n  class_path: UTAELightning\n  init_args:\n    n_channels: 40\n    flatten_temporal_dimension: false\n    pos_class_weight: 10\n    loss_function: \"BCE\"\ndo_train: true\ndo_test: true\ndo_predict: false"
+    },
+    {
+      "config": "cfgs/UTAE/wandb_table5.yaml",
+      "current_source": {
+        "workspace_relative_path": "WildfireSpreadTS/cfgs/UTAE/wandb_table5.yaml",
+        "sha256": "c9b3eaf4afc98c4bcc263dfd246b4e8d195d62cbbc6e709e4f57b33bc8a4d4b8"
+      },
+      "sha256_recorded_by_new_training_protocol": "c9b3eaf4afc98c4bcc263dfd246b4e8d195d62cbbc6e709e4f57b33bc8a4d4b8",
+      "current_bytes_match_recorded_training_source": true,
+      "configuration_text": "command:\n  - ${env}\n  - python\n  - ${program}\n  - -c\n  - cfgs/UTAE/all_features.yaml\n  - --trainer\n  - cfgs/trainer_single_gpu.yaml\n  - --data\n  - cfgs/data_monotemporal_full_features.yaml\n  - ${args}\nmethod: grid\nmetric:\n  goal: maximize\n  name: test_AP\nparameters:\n  data.return_doy:\n    value: True\n  data.data_fold_id:\n    values:\n      - 0\n      - 1\n      - 2\n      - 3\n      - 4\n      - 5\n      - 6\n      - 7\n      - 8\n      - 9\n      - 10\n      - 11\n  data.features_to_keep:\n    values:\n      - [0, 1, 2, 3, 4, 38, 39] # Vegetation + Active Fire\n      - [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 38, 39] # Multi: Vegetation, Landcover, Topography, Weather, Active fire\n      - None # All features\n  data.n_leading_observations:\n    value: 5\n  data.batch_size:\n    value: 32\n  trainer.max_steps: \n    value: 10000\n  do_test:\n    value: True\nprogram: src/train.py"
+    },
+    {
+      "config": "cfgs/data_monotemporal_full_features.yaml",
+      "current_source": {
+        "workspace_relative_path": "WildfireSpreadTS/cfgs/data_monotemporal_full_features.yaml",
+        "sha256": "b9cecd9fc45fdfc8f6b8446e4a37b865e15980e37655119ab9874a472b2b2bb2"
+      },
+      "sha256_recorded_by_new_training_protocol": "b9cecd9fc45fdfc8f6b8446e4a37b865e15980e37655119ab9874a472b2b2bb2",
+      "current_bytes_match_recorded_training_source": true,
+      "configuration_text": "data_dir: DATA_DIR_PATH\nbatch_size: 64\nn_leading_observations: 1\ncrop_side_length: 128\nload_from_hdf5: true\nnum_workers: 8\nremove_duplicate_features: false\nfeatures_to_keep: null\nn_leading_observations_test_adjustment: 5"
+    },
+    {
+      "config": "cfgs/trainer_single_gpu.yaml",
+      "current_source": {
+        "workspace_relative_path": "WildfireSpreadTS/cfgs/trainer_single_gpu.yaml",
+        "sha256": "0bfffe0e196cffcaf92a80096080ef55208ace5803016fbc3b1a5ea4497744f7"
+      },
+      "sha256_recorded_by_new_training_protocol": "0bfffe0e196cffcaf92a80096080ef55208ace5803016fbc3b1a5ea4497744f7",
+      "current_bytes_match_recorded_training_source": true,
+      "configuration_text": "accelerator: gpu\nstrategy: auto\ndevices: 1\nnum_nodes: 1\nprecision: 32-true\nlogger: \n  class_path: pytorch_lightning.loggers.wandb.WandbLogger\n  init_args:\n    # Determined via argument linking in train.py\n    # save_dir: ${fit.trainer.default_root_dir}\n    project: wildfire_progression\n    log_model: true\ncallbacks: \n  - class_path: pytorch_lightning.callbacks.model_checkpoint.ModelCheckpoint\n    init_args:\n      monitor: val_loss\n      mode: min\nfast_dev_run: false\nmax_epochs: 500\nmin_epochs: -1\nmax_steps: -1\nmin_steps: -1\nmax_time: null\nlimit_train_batches: null\nlimit_val_batches: null\nlimit_test_batches: null\nlimit_predict_batches: null\noverfit_batches: 0.0 # off\nval_check_interval: null\ncheck_val_every_n_epoch: 1\nnum_sanity_val_steps: null\nlog_every_n_steps: null\nenable_checkpointing: null\nenable_progress_bar: true\nenable_model_summary: null\naccumulate_grad_batches: 1\ngradient_clip_val: null\ngradient_clip_algorithm: null\ndeterministic: warn\nbenchmark: false\ninference_mode: true\nuse_distributed_sampler: true\nprofiler: null\ndetect_anomaly: false\nbarebones: false\nplugins: null\nsync_batchnorm: false\nreload_dataloaders_every_n_epochs: 0\ndefault_root_dir: ./lightning_logs"
+    }
+  ]
+}

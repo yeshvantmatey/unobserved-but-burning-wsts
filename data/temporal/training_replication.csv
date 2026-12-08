@@ -1,0 +1,6 @@
+fold,seed,model,test_year,training_seed_count,replication_note
+4,0,unet_1d,2020,1,single training seed; seed variability not estimated
+4,0,persistence,2020,0,parameter-free persistence; seed label identifies the matched cohort
+10,0,unet_1d,2019,1,single training seed; seed variability not estimated
+10,0,persistence,2019,0,parameter-free persistence; seed label identifies the matched cohort
+4,0,utae_5d,2020,1,single training seed; seed variability not estimated

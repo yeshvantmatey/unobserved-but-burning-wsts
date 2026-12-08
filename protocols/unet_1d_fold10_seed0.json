@@ -1,0 +1,20 @@
+{
+  "identity": {
+    "model_protocol_id": "affe9e998313cfc2483f6e5e7ea05cdbf1d85c92eb76623d2926b342cbc30186",
+    "data_id": "364a4af2d19927f7f5cee28e210d3f89aab8015a03aba7dfa300517b907b38be",
+    "model": "unet_1d",
+    "fold": 10,
+    "seed": 0,
+    "spec": {
+      "history": 1,
+      "channels": 40,
+      "loss": "Dice",
+      "lr": 0.001,
+      "physical_batch": 64,
+      "accumulation": 1
+    }
+  },
+  "mode": "full",
+  "max_updates": 10000,
+  "max_epochs": 500
+}

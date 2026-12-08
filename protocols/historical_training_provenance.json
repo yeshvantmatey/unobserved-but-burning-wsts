@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "prepared_date": "2026-10-21",
+  "status": "recovered historical evidence; incomplete exact training provenance",
+  "epoch_convention": "Selected checkpoint epochs are zero-based. Logs establish a 200-epoch stopping budget. Selected updates are not total training updates.",
+  "metadata_notebook_source": {
+    "workspace_relative_path": "Submission_WACV_2027/camera_ready/provenance_and_protocol_audit.ipynb",
+    "sha256": "74d3723934493bc49e560c0b4ff3d8f48433a9f414ac9cde469d0ea86f609065"
+  },
+  "fits": [
+    {
+      "fit": "baseline_s0",
+      "model": "unet_1d",
+      "fold": 0,
+      "test_year": 2021,
+      "seed_from_log": 0,
+      "logged_training_budget_epochs": 200,
+      "stop_evidence": "`Trainer.fit` stopped: `max_epochs=200` reached.",
+      "selected_checkpoint_epoch_zero_based": 89,
+      "selected_checkpoint_update": 7020,
+      "selected_validation_loss_from_saved_metadata": 0.6372500658035278,
+      "encoder": "resnet18",
+      "input_channels": 40,
+      "loss": "Dice",
+      "checkpoint": {
+        "workspace_relative_path": "eda_outputs/runs/run1_baseline_seed0.ckpt",
+        "sha256": "d6f29295c920d1ce2acfb4cfa35cab1899eb0a97292b79441934c732e37d66e8"
+      },
+      "training_log": {
+        "workspace_relative_path": "eda_outputs/runs/run1_baseline_console.log",
+        "sha256": "a48a74f8fa9e13893498bc1f77e92db9b3f92bef39ec700759a1c675c62ca5e6"
+      },
+      "selected_metadata_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/provenance_and_protocol_audit.ipynb",
+        "code_cell_index_zero_based": 34
+      },
+      "training_provenance": "Partial: seed, stopping budget and checkpoint metadata recovered; complete historical CLI overrides and source identity not recovered. Current benchmark defaults are not certified historical run settings.",
+      "checkpoint_included_in_compact_release": false
+    },
+    {
+      "fit": "cleanTrain_s0",
+      "model": "unet_1d",
+      "fold": 0,
+      "test_year": 2021,
+      "seed_from_log": 0,
+      "logged_training_budget_epochs": 200,
+      "stop_evidence": "`Trainer.fit` stopped: `max_epochs=200` reached.",
+      "selected_checkpoint_epoch_zero_based": 43,
+      "selected_checkpoint_update": 2948,
+      "selected_validation_loss_from_saved_metadata": 0.6384760141372681,
+      "encoder": "resnet18",
+      "input_channels": 40,
+      "loss": "Dice",
+      "checkpoint": {
+        "workspace_relative_path": "eda_outputs/runs/run3_cleanTrain_seed0.ckpt",
+        "sha256": "61aad2696258fc9dd345f0318ec3fb611654a3ab99a71d205095d5c5c59da228"
+      },
+      "training_log": {
+        "workspace_relative_path": "eda_outputs/runs/run3_cleanTrain_console.log",
+        "sha256": "3184c78001ccb5e17496edde46602621575bd0c75ad4e9548d22254c5cfe2559"
+      },
+      "selected_metadata_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/provenance_and_protocol_audit.ipynb",
+        "code_cell_index_zero_based": 34
+      },
+      "training_provenance": "Partial: seed, stopping budget and checkpoint metadata recovered; complete historical CLI overrides and source identity not recovered. Current benchmark defaults are not certified historical run settings.",
+      "checkpoint_included_in_compact_release": false
+    },
+    {
+      "fit": "randomDrop_s0",
+      "model": "unet_1d",
+      "fold": 0,
+      "test_year": 2021,
+      "seed_from_log": 0,
+      "logged_training_budget_epochs": 200,
+      "stop_evidence": "`Trainer.fit` stopped: `max_epochs=200` reached.",
+      "selected_checkpoint_epoch_zero_based": 31,
+      "selected_checkpoint_update": 2144,
+      "selected_validation_loss_from_saved_metadata": 0.6409719586372375,
+      "encoder": "resnet18",
+      "input_channels": 40,
+      "loss": "Dice",
+      "checkpoint": {
+        "workspace_relative_path": "eda_outputs/runs/run5_randomDrop_seed0.ckpt",
+        "sha256": "574efe995c1d18128cd91e6ea11696013c1784eff8a224423f9273dc41ab2253"
+      },
+      "training_log": {
+        "workspace_relative_path": "eda_outputs/runs/run5_randomDrop_console.log",
+        "sha256": "e3d357225c6302c9a416765f4ae0098aec149150957a899df0fa544fd590967b"
+      },
+      "selected_metadata_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/provenance_and_protocol_audit.ipynb",
+        "code_cell_index_zero_based": 34
+      },
+      "training_provenance": "Partial: seed, stopping budget and checkpoint metadata recovered; complete historical CLI overrides and source identity not recovered. Current benchmark defaults are not certified historical run settings.",
+      "checkpoint_included_in_compact_release": false
+    },
+    {
+      "fit": "baseline_s1",
+      "model": "unet_1d",
+      "fold": 0,
+      "test_year": 2021,
+      "seed_from_log": 1,
+      "logged_training_budget_epochs": 200,
+      "stop_evidence": "`Trainer.fit` stopped: `max_epochs=200` reached.",
+      "selected_checkpoint_epoch_zero_based": 32,
+      "selected_checkpoint_update": 2574,
+      "selected_validation_loss_from_saved_metadata": 0.6390901207923889,
+      "encoder": "resnet18",
+      "input_channels": 40,
+      "loss": "Dice",
+      "checkpoint": {
+        "workspace_relative_path": "eda_outputs/runs/run6_baseline_seed1.ckpt",
+        "sha256": "a3b8c4f4c358a04cb1184c4a2ee58e200937d9c68fc2679a7f15040e12616bb8"
+      },
+      "training_log": {
+        "workspace_relative_path": "eda_outputs/runs/run6_baseline_seed1_console.log",
+        "sha256": "e9ff2c1d1f7900d45651baa2b23c2a79d49e9ec22f39257efacd119e28b043ce"
+      },
+      "selected_metadata_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/provenance_and_protocol_audit.ipynb",
+        "code_cell_index_zero_based": 34
+      },
+      "training_provenance": "Partial: seed, stopping budget and checkpoint metadata recovered; complete historical CLI overrides and source identity not recovered. Current benchmark defaults are not certified historical run settings.",
+      "checkpoint_included_in_compact_release": false
+    },
+    {
+      "fit": "baseline_f7_s0",
+      "model": "unet_1d",
+      "fold": 7,
+      "test_year": 2018,
+      "seed_from_log": 0,
+      "logged_training_budget_epochs": 200,
+      "stop_evidence": "`Trainer.fit` stopped: `max_epochs=200` reached.",
+      "selected_checkpoint_epoch_zero_based": 109,
+      "selected_checkpoint_update": 9460,
+      "selected_validation_loss_from_saved_metadata": 0.5356804132461548,
+      "encoder": "resnet18",
+      "input_channels": 40,
+      "loss": "Dice",
+      "checkpoint": {
+        "workspace_relative_path": "eda_outputs/runs/run7_baseline_fold7_seed0.ckpt",
+        "sha256": "23b8460f49c766e575c27c55c99f10ef3b23e084a7662a2ff1834136175dc8fa"
+      },
+      "training_log": {
+        "workspace_relative_path": "eda_outputs/runs/run7_baseline_fold7_console.log",
+        "sha256": "abf66811c8d0d0dae6569fafbc3b36769f7db4419b88601a7c647333a8cc1353"
+      },
+      "selected_metadata_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/provenance_and_protocol_audit.ipynb",
+        "code_cell_index_zero_based": 34
+      },
+      "training_provenance": "Partial: seed, stopping budget and checkpoint metadata recovered; complete historical CLI overrides and source identity not recovered. Current benchmark defaults are not certified historical run settings.",
+      "checkpoint_included_in_compact_release": false
+    }
+  ]
+}

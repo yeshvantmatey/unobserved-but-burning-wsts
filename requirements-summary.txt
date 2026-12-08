@@ -1,0 +1,57 @@
+WACV 2027 supplementary package — dependency and execution scope
+Updated: 2026-10-21
+
+1. CSV-only reproduction (recommended entry point)
+   code/reproduce_camera_ready_results.ipynb
+   code/reproduce_table1.py
+   code/reproduce_table2.py
+
+   Python 3.12 was used for verification.
+   Required calculation packages: numpy, pandas, scipy.
+   Notebook display/handling: ipython, nbformat.
+   Interactive/notebook execution: jupyterlab, nbconvert, ipykernel.
+   No GPU, PyTorch, imagery, checkpoint, prediction cache, or network access
+   is required to execute the calculations after dependencies are installed.
+
+   Example installation:
+   python -m pip install numpy pandas scipy ipython nbformat jupyterlab nbconvert ipykernel
+
+   Observed versions in the script-verification environment:
+     numpy 2.4.2
+     pandas 2.2.3
+     scipy 1.17.0
+   These are recorded observations, not a tested cross-platform lock file.
+   Other versions may give small differences in statistical calculations.
+
+2. Optional historical benchmark-dependent tools
+   NoisyFireSpreadDataset.py and verify_empty_target_fraction.py require the
+   separately obtained WSTS benchmark src directory and its dependencies.
+   Put src on PYTHONPATH, or use the CLI --benchmark-src argument. The wrapper
+   may also be installed beside upstream dataloader/FireSpreadDataset.py.
+
+   wsts_gap_adjacent_analysis.py additionally requires torch,
+   scikit-learn, matplotlib, tqdm, the benchmark model dependencies (including
+   its compatible Lightning and segmentation_models_pytorch versions), WSTS
+   imagery, and compatible trained checkpoints. It is a legacy SMP U-Net
+   evaluator, not the added U-TAE experiment pipeline.
+
+   scikit-learn 1.6.1 was used in synthetic legacy metric/bootstrap checks.
+   The full historical training environment was not rebuilt or certified by
+   this release audit. Follow the upstream benchmark and the recorded
+   configurations for deliberate model reproduction. Installing only the
+   CSV packages does not make model inference runnable.
+
+3. Reference notebooks
+   Execution is deliberately disabled. They retain historical local paths
+   and are supplied to inspect completed implementation choices. No new
+   training or inference is required or scheduled by this release.
+
+4. PDF source
+   latex/main.tex uses the included WACV style and generated table fragments.
+   A compatible LaTeX toolchain and its standard packages are required to
+   rebuild the PDF; the CSV audit itself does not compile LaTeX.
+
+This file documents dependency scope; it is not a pip requirements file.
+Author/contact/funding metadata and the published dataset DOI are provided in
+release_metadata.json. Optional author-only PDF rebuilding requires a LaTeX toolchain;
+normal CSV/metadata validation does not invoke it.

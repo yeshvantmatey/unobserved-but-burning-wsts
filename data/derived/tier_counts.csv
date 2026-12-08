@@ -1,0 +1,4 @@
+tier,events,percent_events,fire_days,flagged
+T1,712,88.55721393034825,1532,True
+T2,82,10.199004975124378,200,True
+T3,10,1.243781094527363,71,False

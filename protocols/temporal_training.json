@@ -1,0 +1,377 @@
+{
+  "release_note": "Portable derivative. Absolute local paths are redacted. Protocol IDs identify the original source run, not this derivative.",
+  "source_sha256": "8668f6a2e9cf4c59b5add7f3572f576074150f49e2b999c4ae01f9a914f33004",
+  "source_protocol": {
+    "science": {
+      "task": "WACV accepted-paper reduced temporal baseline revision",
+      "version": 2,
+      "models": {
+        "unet_1d": {
+          "history": 1,
+          "channels": 40,
+          "loss": "Dice",
+          "lr": 0.001,
+          "physical_batch": 64,
+          "accumulation": 1
+        },
+        "utae_5d": {
+          "history": 5,
+          "channels": 40,
+          "loss": "BCE",
+          "lr": 0.01,
+          "physical_batch": 8,
+          "accumulation": 4
+        }
+      },
+      "audited_splits": {
+        "0": {
+          "train_years": [
+            2018,
+            2019
+          ],
+          "validation_year": 2020,
+          "test_year": 2021
+        },
+        "4": {
+          "train_years": [
+            2018,
+            2021
+          ],
+          "validation_year": 2019,
+          "test_year": 2020
+        },
+        "7": {
+          "train_years": [
+            2019,
+            2020
+          ],
+          "validation_year": 2021,
+          "test_year": 2018
+        },
+        "10": {
+          "train_years": [
+            2020,
+            2021
+          ],
+          "validation_year": 2018,
+          "test_year": 2019
+        }
+      },
+      "seeds": [
+        0
+      ],
+      "run_queue": [
+        [
+          "unet_1d",
+          4,
+          0
+        ],
+        [
+          "unet_1d",
+          10,
+          0
+        ],
+        [
+          "utae_5d",
+          4,
+          0
+        ]
+      ],
+      "max_updates": 10000,
+      "max_epochs": 500,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "positive_weights": {
+        "0": 964.2632446289062,
+        "4": 531.2439575195312,
+        "7": 638.7427368164062,
+        "10": 456.2745666503906
+      },
+      "normalization": {
+        "0": {
+          "means": [
+            1959.0582275390625,
+            2944.040771484375,
+            1803.157958984375,
+            4187.85302734375,
+            2201.479248046875,
+            0.475643515586853,
+            3.4035632610321045,
+            0.0,
+            282.5284423828125,
+            299.2646484375,
+            68.12369537353516,
+            0.005480621941387653,
+            6.726594924926758,
+            0.0,
+            1534.16357421875,
+            -1.1355372667312622,
+            0.0,
+            18.488449096679688,
+            1.5937423706054688,
+            0.0,
+            18.403135299682617,
+            0.005573684349656105,
+            14.831856727600098
+          ],
+          "stds": [
+            1136.9737548828125,
+            1637.0767822265625,
+            1892.9127197265625,
+            2211.058837890625,
+            1128.330322265625,
+            2.152865171432495,
+            1.3954894542694092,
+            1.0,
+            6.870251655578613,
+            7.966163635253906,
+            18.971538543701172,
+            0.0021076423581689596,
+            6.754708290100098,
+            1.0,
+            769.8002319335938,
+            1.8829089403152466,
+            1.0,
+            43.28759002685547,
+            1.0780149698257446,
+            1.0,
+            6.985502243041992,
+            0.0019236545776948333,
+            5.526185512542725
+          ]
+        },
+        "4": {
+          "means": [
+            1890.1302490234375,
+            2969.402099609375,
+            1807.253662109375,
+            4504.8955078125,
+            2314.80126953125,
+            0.5025594234466553,
+            3.450417995452881,
+            0.0,
+            282.8063659667969,
+            299.3588562011719,
+            68.40292358398438,
+            0.005540779326111078,
+            7.719630718231201,
+            0.0,
+            1518.64013671875,
+            -2.8784453868865967,
+            0.0,
+            9.271829605102539,
+            1.5017191171646118,
+            0.0,
+            18.550622940063477,
+            0.005475399550050497,
+            14.713357925415039
+          ],
+          "stds": [
+            1175.2757568359375,
+            1684.4912109375,
+            1987.199462890625,
+            2244.815185546875,
+            1124.4227294921875,
+            2.267829656600952,
+            1.3695809841156006,
+            1.0,
+            6.499790668487549,
+            7.630640506744385,
+            18.95069122314453,
+            0.0019992361776530743,
+            7.109351634979248,
+            1.0,
+            728.6915893554688,
+            1.6176422834396362,
+            1.0,
+            33.258853912353516,
+            1.0305174589157104,
+            1.0,
+            6.563282012939453,
+            0.0016789908986538649,
+            5.497080326080322
+          ]
+        },
+        "7": {
+          "means": [
+            1932.1070556640625,
+            2913.70166015625,
+            1837.063232421875,
+            4089.539794921875,
+            2100.4599609375,
+            0.4949847459793091,
+            3.5361804962158203,
+            0.0,
+            283.4070739746094,
+            299.6109924316406,
+            69.70372772216797,
+            0.005458416882902384,
+            6.508791923522949,
+            0.0,
+            1444.6168212890625,
+            -0.8591651320457458,
+            0.0,
+            8.839547157287598,
+            1.6752240657806396,
+            0.0,
+            18.614450454711914,
+            0.005380865652114153,
+            14.864534378051758
+          ],
+          "stds": [
+            1123.3980712890625,
+            1639.06787109375,
+            1888.347900390625,
+            2147.90869140625,
+            1031.496337890625,
+            2.256375551223755,
+            1.5310308933258057,
+            1.0,
+            8.019979476928711,
+            8.954140663146973,
+            20.439043045043945,
+            0.002307704882696271,
+            6.440915584564209,
+            1.0,
+            775.0846557617188,
+            1.753679871559143,
+            1.0,
+            17.7037353515625,
+            1.212980031967163,
+            1.0,
+            7.8703932762146,
+            0.0020645710173994303,
+            5.509006977081299
+          ]
+        },
+        "10": {
+          "means": [
+            1875.5518798828125,
+            2945.603515625,
+            1831.52392578125,
+            4417.62890625,
+            2234.682373046875,
+            0.5141820311546326,
+            3.5393569469451904,
+            0.0,
+            283.3973388671875,
+            299.5927734375,
+            69.4810791015625,
+            0.005521335639059544,
+            7.506844520568848,
+            0.0,
+            1457.6781005859375,
+            -2.5706241130828857,
+            0.0,
+            3.1949803829193115,
+            1.5648164749145508,
+            0.0,
+            18.687484741210938,
+            0.0053480141796171665,
+            14.75339126586914
+          ],
+          "stds": [
+            1163.0477294921875,
+            1682.5352783203125,
+            1977.417724609375,
+            2197.27734375,
+            1053.29150390625,
+            2.3293399810791016,
+            1.4683177471160889,
+            1.0,
+            7.380078315734863,
+            8.377593040466309,
+            19.983388900756836,
+            0.0021540913730859756,
+            6.882696628570557,
+            1.0,
+            735.189208984375,
+            1.5337265729904175,
+            1.0,
+            8.56098747253418,
+            1.1331948041915894,
+            1.0,
+            7.254201412200928,
+            0.001808678382076323,
+            5.4943623542785645
+          ]
+        }
+      },
+      "utae_correction": "terminal ReLU -> Identity only; retain terminal BN and all parameter keys",
+      "training": "history-dependent eligibility; ten fire-biased 128px crop candidates; benchmark geometry",
+      "validation": "benchmark augmented crops; deterministic keyed RNG by fit/phase/epoch/target; sample-weighted batch loss",
+      "selection": "minimum complete validation loss; final partial epoch also validated",
+      "rng": "crop-v1/shuffle-v1; ordered sample reads; restore Python/numpy/torchCPU/CUDA after model construction",
+      "evaluation": "common target k>=5, common center crop x32, explicit sigmoid float32, strict >0.5",
+      "cohorts": [
+        "active_span",
+        "active_span_drop_flagged",
+        "after_flagged_all",
+        "after_flagged_positive",
+        "after_flagged_positive_earlier_visible",
+        "after_flagged_positive_no_visible",
+        "reference_positive_non_after_flagged",
+        "paper_standard",
+        "paper_drop_flagged",
+        "paper_detection_only",
+        "paper_after_observed",
+        "paper_after_flagged"
+      ],
+      "reporting": "exact pooled AP; one seed; fold4 matched temporal comparison; conditional fire intervals; compact Tables3/5 additions",
+      "bootstrap": {
+        "draws": 2000,
+        "seed": 20271019
+      },
+      "audit_manifest_id": "1b3dda033bf84d92a4300f56c5ff90c33aa1d8c5588e19d282006fe65b232519",
+      "source_hashes": {
+        "flags": "fa614cef985dc97dc1ca1f73326dc0ad302d9ae1841899b7b7d4085505939d5a",
+        "events": "eb9735240a1d234d9426e94110629f7ee4ca05b2dd7c3d1ad74305583196bc7b",
+        "cfgs/unet/res18_monotemporal.yaml": "dccbaa115a837759a1d80cd6955c9ec6df4e53aa8f3183ef8b1bb75f1e4ef76f",
+        "cfgs/unet/wandb_table5.yaml": "65d023b2bb33b4ecdac5c2313f2217e142fa41ceeb3666ede97c13a2629e7bda",
+        "cfgs/UTAE/all_features.yaml": "87ff8977717b3ecea15a44f231a20b017f6b910ea6b72a31e28f2eacb461725e",
+        "cfgs/UTAE/wandb_table5.yaml": "c9b3eaf4afc98c4bcc263dfd246b4e8d195d62cbbc6e709e4f57b33bc8a4d4b8",
+        "cfgs/data_monotemporal_full_features.yaml": "b9cecd9fc45fdfc8f6b8446e4a37b865e15980e37655119ab9874a472b2b2bb2",
+        "cfgs/trainer_single_gpu.yaml": "0bfffe0e196cffcaf92a80096080ef55208ace5803016fbc3b1a5ea4497744f7",
+        "src/train.py": "85668d6cd740bd580004bf35f7d4064d20d29785c34deae528f464731f001c38",
+        "src/dataloader/FireSpreadDataset.py": "fea9bda5c21f321748b7235795911b6d20b736b59aae3ec0c8af40899bdbe0c2",
+        "src/dataloader/FireSpreadDataModule.py": "9224aa5ed74cf5c2605a420b09e26ab005d99ba327edc2ce53f6ee60cb196052",
+        "src/dataloader/utils.py": "bad12d3c2dda337505268974320d3f2ee446bac8961cc1285f022c90f6b0d037",
+        "src/models/SMPModel.py": "cbe9db1c9b6dc44172dd597435f8aa5a48c0e671c4555e458f90201346689619",
+        "src/models/UTAELightning.py": "0b14538bfebf72d7e43ebbc442c801d40df0d1858183ae6bd0bd3ee595951379",
+        "src/models/BaseModel.py": "995ddbb682a6806418c4f73f491be532ddd0a23069a9841f2c77e5bb928a4a30",
+        "src/models/utae_paps_models/utae.py": "89abcbc74b66e44b8b80674ce48503c48bb20be871311d7c6e787932bf5f4cf0",
+        "src/models/utae_paps_models/ltae.py": "25a0987b0a6f98088ba7b1a9c61c5c372c44855ee77b222683e50b43e586f192",
+        "src/models/utae_paps_models/positional_encoding.py": "6557f757cb045689d1729ca2deaf741d9866a6e3f03e47eafdbc49241c2dc71e",
+        "LICENSE": "e08596c0a06ad8edd6a6b3c54f53ce39c49c1b7e191e135a8c0c68a2b0bc7161",
+        "smp_0.5.0/losses/dice.py": "48ef3a3f1e236810f7c60d00e0eb722ab879357c9f550abda63ec48869b41e5b",
+        "smp_0.5.0/losses/_functional.py": "fbfb23cae9979d488725be1d09cf80f938c8e15683115420123c7dcde622c4dc"
+      },
+      "scientific_code_sha256": "4013d620ead60c3f58b9e63bd2ba499db189ab343ddf53f51aa57a12d89cd3ac",
+      "environment": {
+        "torch": "2.7.0+cu128",
+        "torchvision": "0.22.0+cu128",
+        "numpy": "2.4.2",
+        "pandas": "2.2.3",
+        "h5py": "3.13.0",
+        "python": "3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)]",
+        "executable": "[LOCAL_PATH]/python.exe",
+        "device": "cuda",
+        "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "precision": "float32",
+        "tf32": false,
+        "cpu_threads": 4,
+        "loader_threads": 4,
+        "cudnn_deterministic": true,
+        "deterministic_algorithms": true,
+        "cublas_workspace_config": ":4096:8"
+      }
+    },
+    "protocol_id": "affe9e998313cfc2483f6e5e7ea05cdbf1d85c92eb76623d2926b342cbc30186",
+    "data_id": "364a4af2d19927f7f5cee28e210d3f89aab8015a03aba7dfa300517b907b38be"
+  }
+}

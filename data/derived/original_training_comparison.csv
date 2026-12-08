@@ -1,0 +1,5 @@
+run_name,train_filter,eval_filter,seed,fold,test_AP,test_f1,test_iou,test_precision,test_recall
+baseline_s0,none,none,0,0,0.4478,0.5918,0.4202,0.5678,0.6178
+cleanTrain_s0,exclude_flagged,none,0,0,0.4745,0.5897,0.4182,0.5805,0.5993
+randomDrop_s0,random_drop,none,0,0,0.4794,0.5908,0.4192,0.5827,0.5992
+baseline_s1,none,none,1,0,0.4758,0.5913,0.4198,0.5529,0.6354

@@ -1,0 +1,4 @@
+model,fold,test_year,seed,status
+unet_1d,4,2020,0,fit_and_evaluation_complete
+unet_1d,10,2019,0,fit_and_evaluation_complete
+utae_5d,4,2020,0,fit_and_evaluation_complete

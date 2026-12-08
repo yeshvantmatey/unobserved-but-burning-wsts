@@ -1,0 +1,9 @@
+fit,model,fold,test_year,seed,training_budget,selected_epoch_zero_based,selected_update,selected_validation_loss,checkpoint_sha256,provenance
+baseline_s0,unet_1d,0,2021,0,200 epochs from log,89,7020,0.6372500658035278,d6f29295c920d1ce2acfb4cfa35cab1899eb0a97292b79441934c732e37d66e8,historical; incomplete configuration/source identity
+cleanTrain_s0,unet_1d,0,2021,0,200 epochs from log,43,2948,0.6384760141372681,61aad2696258fc9dd345f0318ec3fb611654a3ab99a71d205095d5c5c59da228,historical; incomplete configuration/source identity
+randomDrop_s0,unet_1d,0,2021,0,200 epochs from log,31,2144,0.6409719586372375,574efe995c1d18128cd91e6ea11696013c1784eff8a224423f9273dc41ab2253,historical; incomplete configuration/source identity
+baseline_s1,unet_1d,0,2021,1,200 epochs from log,32,2574,0.6390901207923889,a3b8c4f4c358a04cb1184c4a2ee58e200937d9c68fc2679a7f15040e12616bb8,historical; incomplete configuration/source identity
+baseline_f7_s0,unet_1d,7,2018,0,200 epochs from log,109,9460,0.5356804132461548,23b8460f49c766e575c27c55c99f10ef3b23e084a7662a2ff1834136175dc8fa,historical; incomplete configuration/source identity
+unet_1d_fold4_seed0,unet_1d,4,2020,0,10000 optimizer updates,17,2142,0.6742199804939931,591d9dec09e16e42e5498e2736c0ba8389d5184cd3ac01f3470f6b0f075fd682,added protocol affe9e998313cfc2
+unet_1d_fold10_seed0,unet_1d,10,2019,0,10000 optimizer updates,46,5922,0.5985221998009511,dc4027d99e0ad6e125e3ad60fde1c6bbce6212b1108fb2a7d82655ddd7fc749f,added protocol affe9e998313cfc2
+utae_5d_fold4_seed0,utae_5d,4,2020,0,10000 optimizer updates,34,6825,0.5794496415350674,639ebfee14065573330576364bf75c7519b5e00010e68a0c9f476c7d70aade1b,added protocol affe9e998313cfc2

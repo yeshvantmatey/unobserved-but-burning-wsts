@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "prepared_date": "2026-10-21",
+  "source_protocol": {
+    "workspace_relative_path": "Submission_WACV_2027/camera_ready/temporal_training_outputs/full/affe9e998313cfc2/protocol.json",
+    "sha256": "8668f6a2e9cf4c59b5add7f3572f576074150f49e2b999c4ae01f9a914f33004"
+  },
+  "source_protocol_id": "affe9e998313cfc2483f6e5e7ea05cdbf1d85c92eb76623d2926b342cbc30186",
+  "source_data_id": "364a4af2d19927f7f5cee28e210d3f89aab8015a03aba7dfa300517b907b38be",
+  "selection": "Minimum complete validation loss over the 10000-update run; final partial training epoch also validated.",
+  "epoch_convention": "Epoch labels are zero-based. Source completed_epochs counts validation rounds and includes the final partially trained epoch; complete_full_epochs is reported separately.",
+  "shared_settings": {
+    "max_updates": 10000,
+    "max_epochs": 500,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "utae_correction": "terminal ReLU -> Identity only; retain terminal BN and all parameter keys",
+    "training": "history-dependent eligibility; ten fire-biased 128px crop candidates; benchmark geometry",
+    "validation": "benchmark augmented crops; deterministic keyed RNG by fit/phase/epoch/target; sample-weighted batch loss",
+    "selection": "minimum complete validation loss; final partial epoch also validated",
+    "evaluation": "common target k>=5, common center crop x32, explicit sigmoid float32, strict >0.5",
+    "bootstrap": {
+      "draws": 2000,
+      "seed": 20271019
+    }
+  },
+  "fits": [
+    {
+      "model": "unet_1d",
+      "fold": 4,
+      "test_year": 2020,
+      "seed": 0,
+      "status": "full_fit_complete",
+      "optimizer_updates": 10000,
+      "source_completed_epochs_field": 85,
+      "validation_rounds_including_final_partial_epoch": 85,
+      "complete_full_epochs": 84,
+      "final_partial_epoch_examples": 256,
+      "train_examples_per_epoch": 7558,
+      "validation_examples": 1351,
+      "selected_checkpoint_epoch_zero_based": 17,
+      "selected_checkpoint_update": 2142,
+      "selected_validation_loss": 0.6742199804939931,
+      "best_checkpoint_sha256": "591d9dec09e16e42e5498e2736c0ba8389d5184cd3ac01f3470f6b0f075fd682",
+      "model_spec": {
+        "history": 1,
+        "channels": 40,
+        "loss": "Dice",
+        "lr": 0.001,
+        "physical_batch": 64,
+        "accumulation": 1
+      },
+      "effective_batch_max": 64,
+      "positive_class_weight_if_BCE": null,
+      "completion_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/temporal_training_outputs/full/affe9e998313cfc2/fits/unet_1d/fold4/seed0/completion.json",
+        "sha256": "26beed84deb7611c32129b1cf319c180938df1189b4e575687b82644ef37d885"
+      },
+      "progress_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/temporal_training_outputs/full/affe9e998313cfc2/fits/unet_1d/fold4/seed0/progress.json",
+        "sha256": "441fa6b13b0770da8e05968f542f355691cb9274acbc006b5dc486e4d7b57a1c"
+      },
+      "fit_protocol_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/temporal_training_outputs/full/affe9e998313cfc2/fits/unet_1d/fold4/seed0/fit_protocol.json",
+        "sha256": "4ad40ff78221414a4eabfde5de8615a6865b4deb196b1ac80335dcfe1b2df0f2"
+      },
+      "checkpoint_included_in_compact_release": false
+    },
+    {
+      "model": "unet_1d",
+      "fold": 10,
+      "test_year": 2019,
+      "seed": 0,
+      "status": "full_fit_complete",
+      "optimizer_updates": 10000,
+      "source_completed_epochs_field": 80,
+      "validation_rounds_including_final_partial_epoch": 80,
+      "complete_full_epochs": 79,
+      "final_partial_epoch_examples": 2944,
+      "train_examples_per_epoch": 8052,
+      "validation_examples": 3597,
+      "selected_checkpoint_epoch_zero_based": 46,
+      "selected_checkpoint_update": 5922,
+      "selected_validation_loss": 0.5985221998009511,
+      "best_checkpoint_sha256": "dc4027d99e0ad6e125e3ad60fde1c6bbce6212b1108fb2a7d82655ddd7fc749f",
+      "model_spec": {
+        "history": 1,
+        "channels": 40,
+        "loss": "Dice",
+        "lr": 0.001,
+        "physical_batch": 64,
+        "accumulation": 1
+      },
+      "effective_batch_max": 64,
+      "positive_class_weight_if_BCE": null,
+      "completion_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/temporal_training_outputs/full/affe9e998313cfc2/fits/unet_1d/fold10/seed0/completion.json",
+        "sha256": "77995e37c2e11cfbd862c08f4aba86efabd15c15d2e90055070a3bd9dd8a511d"
+      },
+      "progress_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/temporal_training_outputs/full/affe9e998313cfc2/fits/unet_1d/fold10/seed0/progress.json",
+        "sha256": "05fce509752c8c3a1f159a6f1a42b2e51b922435be94b11d924d1f400b9f1bea"
+      },
+      "fit_protocol_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/temporal_training_outputs/full/affe9e998313cfc2/fits/unet_1d/fold10/seed0/fit_protocol.json",
+        "sha256": "1dd5b4cb239ff9d69116dd5261a7d22a631db9e63dd898e7e936e68e96a01006"
+      },
+      "checkpoint_included_in_compact_release": false
+    },
+    {
+      "model": "utae_5d",
+      "fold": 4,
+      "test_year": 2020,
+      "seed": 0,
+      "status": "full_fit_complete",
+      "optimizer_updates": 10000,
+      "source_completed_epochs_field": 52,
+      "validation_rounds_including_final_partial_epoch": 52,
+      "complete_full_epochs": 51,
+      "final_partial_epoch_examples": 1760,
+      "train_examples_per_epoch": 6230,
+      "validation_examples": 1055,
+      "selected_checkpoint_epoch_zero_based": 34,
+      "selected_checkpoint_update": 6825,
+      "selected_validation_loss": 0.5794496415350674,
+      "best_checkpoint_sha256": "639ebfee14065573330576364bf75c7519b5e00010e68a0c9f476c7d70aade1b",
+      "model_spec": {
+        "history": 5,
+        "channels": 40,
+        "loss": "BCE",
+        "lr": 0.01,
+        "physical_batch": 8,
+        "accumulation": 4
+      },
+      "effective_batch_max": 32,
+      "positive_class_weight_if_BCE": 531.2439575195312,
+      "completion_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/temporal_training_outputs/full/affe9e998313cfc2/fits/utae_5d/fold4/seed0/completion.json",
+        "sha256": "49f5d97c78f9a95379ccf0a98042e1661276745bc12e373693f835e8f44ba732"
+      },
+      "progress_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/temporal_training_outputs/full/affe9e998313cfc2/fits/utae_5d/fold4/seed0/progress.json",
+        "sha256": "5a135e6c6b40f2170d0ab50a6e25db4503d7ce17aa70d1e50e3554a8968a0ba1"
+      },
+      "fit_protocol_source": {
+        "workspace_relative_path": "Submission_WACV_2027/camera_ready/temporal_training_outputs/full/affe9e998313cfc2/fits/utae_5d/fold4/seed0/fit_protocol.json",
+        "sha256": "ac87f5a9c883280cfa192afd40db29dcbf84090e03c410e54994df434ed1bd36"
+      },
+      "checkpoint_included_in_compact_release": false
+    }
+  ]
+}

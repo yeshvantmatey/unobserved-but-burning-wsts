@@ -1,0 +1,793 @@
+sample_id,sample_key,fold,year,fire_id,target_day,target_date,pixels,group,tier,event_key,gap_length,gap_offset,input_detected,gap_mean_precip_mm,tier_reason
+2,0/fire_24935867/7,0,2021,fire_24935867,7,2021-02-09,64512,flagged,T1_noise_high,2021/fire_24935867/2,1,0,True,0.0265279281884431,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.77 during gap
+4,0/fire_24935867/9,0,2021,fire_24935867,9,2021-02-11,64512,flagged,T1_noise_high,2021/fire_24935867/3,1,0,True,20.7915096282959,established fire (25px) vanished for only 1d; VNP14A1 QA cloud fraction 0.81 during gap
+6,0/fire_24935867/11,0,2021,fire_24935867,11,2021-02-13,64512,flagged,T1_noise_high,2021/fire_24935867/4,3,0,True,4.653868198394775,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px); VNP14A1 QA cloud fraction 0.60 during gap
+7,0/fire_24935867/12,0,2021,fire_24935867,12,2021-02-14,64512,flagged,T1_noise_high,2021/fire_24935867/4,3,1,False,4.653868198394775,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px); VNP14A1 QA cloud fraction 0.60 during gap
+8,0/fire_24935867/13,0,2021,fire_24935867,13,2021-02-15,64512,flagged,T1_noise_high,2021/fire_24935867/4,3,2,False,4.653868198394775,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px); VNP14A1 QA cloud fraction 0.60 during gap
+13,0/fire_24935867/18,0,2021,fire_24935867,18,2021-02-20,64512,flagged,T1_noise_high,2021/fire_24935867/5,1,0,True,1.488898992538452,fire re-emerged at >= pre-gap size (burned through)
+19,0/fire_24935867/24,0,2021,fire_24935867,24,2021-02-26,64512,flagged,T1_noise_high,2021/fire_24935867/6,1,0,True,0.1136009693145752,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (8px)
+23,0/fire_24935874/6,0,2021,fire_24935874,6,2021-02-06,64512,flagged,T1_noise_high,2021/fire_24935874/1,1,0,True,0.0006316493963822,established fire (32px) vanished for only 1d
+26,0/fire_24935874/9,0,2021,fire_24935874,9,2021-02-09,64512,flagged,T1_noise_high,2021/fire_24935874/2,1,0,True,0.0265332888811826,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.78 during gap
+28,0/fire_24935874/11,0,2021,fire_24935874,11,2021-02-11,64512,flagged,T1_noise_high,2021/fire_24935874/3,1,0,True,21.172237396240234,established fire (25px) vanished for only 1d; VNP14A1 QA cloud fraction 0.74 during gap
+30,0/fire_24935874/13,0,2021,fire_24935874,13,2021-02-13,64512,flagged,T1_noise_high,2021/fire_24935874/4,3,0,True,4.459206581115723,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px); VNP14A1 QA cloud fraction 0.59 during gap
+31,0/fire_24935874/14,0,2021,fire_24935874,14,2021-02-14,64512,flagged,T1_noise_high,2021/fire_24935874/4,3,1,False,4.459206581115723,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px); VNP14A1 QA cloud fraction 0.59 during gap
+32,0/fire_24935874/15,0,2021,fire_24935874,15,2021-02-15,64512,flagged,T1_noise_high,2021/fire_24935874/4,3,2,False,4.459206581115723,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px); VNP14A1 QA cloud fraction 0.59 during gap
+41,0/fire_24935874/24,0,2021,fire_24935874,24,2021-02-24,64512,flagged,T1_noise_high,2021/fire_24935874/5,3,0,True,0.0546809397637844,VNP14A1 detected fire during gap (19px)
+42,0/fire_24935874/25,0,2021,fire_24935874,25,2021-02-25,64512,flagged,T1_noise_high,2021/fire_24935874/5,3,1,False,0.0546809397637844,VNP14A1 detected fire during gap (19px)
+43,0/fire_24935874/26,0,2021,fire_24935874,26,2021-02-26,64512,flagged,T1_noise_high,2021/fire_24935874/5,3,2,False,0.0546809397637844,VNP14A1 detected fire during gap (19px)
+55,0/fire_24936357/6,0,2021,fire_24936357,6,2021-02-03,92160,flagged,T2_ambiguous,2021/fire_24936357/0,1,0,True,0.5562666058540344,mixed/insufficient evidence
+58,0/fire_24936357/9,0,2021,fire_24936357,9,2021-02-06,92160,flagged,T1_noise_high,2021/fire_24936357/1,1,0,True,0.0,established fire (20px) vanished for only 1d
+60,0/fire_24936357/11,0,2021,fire_24936357,11,2021-02-08,92160,flagged,T1_noise_high,2021/fire_24936357/2,1,0,True,0.0349318422377109,fire re-emerged at >= pre-gap size (burned through)
+68,0/fire_25017306/9,0,2021,fire_25017306,9,2021-03-28,64512,flagged,T1_noise_high,2021/fire_25017306/0,3,0,True,0.7454068660736084,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px); VNP14A1 QA cloud fraction 0.60 during gap
+69,0/fire_25017306/10,0,2021,fire_25017306,10,2021-03-29,64512,flagged,T1_noise_high,2021/fire_25017306/0,3,1,False,0.7454068660736084,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px); VNP14A1 QA cloud fraction 0.60 during gap
+70,0/fire_25017306/11,0,2021,fire_25017306,11,2021-03-30,64512,flagged,T1_noise_high,2021/fire_25017306/0,3,2,False,0.7454068660736084,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px); VNP14A1 QA cloud fraction 0.60 during gap
+74,0/fire_25017306/15,0,2021,fire_25017306,15,2021-04-03,64512,flagged,T1_noise_high,2021/fire_25017306/1,3,0,True,1.4973081350326538,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px); VNP14A1 QA cloud fraction 0.41 during gap
+75,0/fire_25017306/16,0,2021,fire_25017306,16,2021-04-04,64512,flagged,T1_noise_high,2021/fire_25017306/1,3,1,False,1.4973081350326538,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px); VNP14A1 QA cloud fraction 0.41 during gap
+76,0/fire_25017306/17,0,2021,fire_25017306,17,2021-04-05,64512,flagged,T1_noise_high,2021/fire_25017306/1,3,2,False,1.4973081350326538,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px); VNP14A1 QA cloud fraction 0.41 during gap
+79,0/fire_25017306/20,0,2021,fire_25017306,20,2021-04-08,64512,flagged,T1_noise_high,2021/fire_25017306/2,1,0,True,3.0472412109375,established fire (38px) vanished for only 1d; VNP14A1 QA cloud fraction 0.38 during gap
+81,0/fire_25017323/5,0,2021,fire_25017323,5,2021-03-23,64512,flagged,T1_noise_high,2021/fire_25017323/0,8,4,False,2.256256341934204,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (22px); VNP14A1 QA cloud fraction 0.53 during gap
+82,0/fire_25017323/6,0,2021,fire_25017323,6,2021-03-24,64512,flagged,T1_noise_high,2021/fire_25017323/0,8,5,False,2.256256341934204,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (22px); VNP14A1 QA cloud fraction 0.53 during gap
+83,0/fire_25017323/7,0,2021,fire_25017323,7,2021-03-25,64512,flagged,T1_noise_high,2021/fire_25017323/0,8,6,False,2.256256341934204,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (22px); VNP14A1 QA cloud fraction 0.53 during gap
+84,0/fire_25017323/8,0,2021,fire_25017323,8,2021-03-26,64512,flagged,T1_noise_high,2021/fire_25017323/0,8,7,False,2.256256341934204,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (22px); VNP14A1 QA cloud fraction 0.53 during gap
+86,0/fire_25017323/10,0,2021,fire_25017323,10,2021-03-28,64512,flagged,T1_noise_high,2021/fire_25017323/1,3,0,True,0.6782844662666321,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px); VNP14A1 QA cloud fraction 0.60 during gap
+87,0/fire_25017323/11,0,2021,fire_25017323,11,2021-03-29,64512,flagged,T1_noise_high,2021/fire_25017323/1,3,1,False,0.6782844662666321,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px); VNP14A1 QA cloud fraction 0.60 during gap
+88,0/fire_25017323/12,0,2021,fire_25017323,12,2021-03-30,64512,flagged,T1_noise_high,2021/fire_25017323/1,3,2,False,0.6782844662666321,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px); VNP14A1 QA cloud fraction 0.60 during gap
+92,0/fire_25017323/16,0,2021,fire_25017323,16,2021-04-03,64512,flagged,T1_noise_high,2021/fire_25017323/2,3,0,True,1.4410942792892456,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px); VNP14A1 QA cloud fraction 0.42 during gap
+93,0/fire_25017323/17,0,2021,fire_25017323,17,2021-04-04,64512,flagged,T1_noise_high,2021/fire_25017323/2,3,1,False,1.4410942792892456,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px); VNP14A1 QA cloud fraction 0.42 during gap
+94,0/fire_25017323/18,0,2021,fire_25017323,18,2021-04-05,64512,flagged,T1_noise_high,2021/fire_25017323/2,3,2,False,1.4410942792892456,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px); VNP14A1 QA cloud fraction 0.42 during gap
+97,0/fire_25017323/21,0,2021,fire_25017323,21,2021-04-08,64512,flagged,T1_noise_high,2021/fire_25017323/3,1,0,True,2.739910840988159,established fire (38px) vanished for only 1d; VNP14A1 QA cloud fraction 0.38 during gap
+106,0/fire_25017384/10,0,2021,fire_25017384,10,2021-03-24,55296,flagged,T1_noise_high,2021/fire_25017384/0,2,0,True,0.1629716604948043,VNP14A1 QA cloud fraction 0.66 during gap
+107,0/fire_25017384/11,0,2021,fire_25017384,11,2021-03-25,55296,flagged,T1_noise_high,2021/fire_25017384/0,2,1,False,0.1629716604948043,VNP14A1 QA cloud fraction 0.66 during gap
+109,0/fire_25017384/13,0,2021,fire_25017384,13,2021-03-27,55296,flagged,T1_noise_high,2021/fire_25017384/1,3,0,True,0.080759972333908,fire re-emerged at >= pre-gap size (burned through)
+110,0/fire_25017384/14,0,2021,fire_25017384,14,2021-03-28,55296,flagged,T1_noise_high,2021/fire_25017384/1,3,1,False,0.080759972333908,fire re-emerged at >= pre-gap size (burned through)
+111,0/fire_25017384/15,0,2021,fire_25017384,15,2021-03-29,55296,flagged,T1_noise_high,2021/fire_25017384/1,3,2,False,0.080759972333908,fire re-emerged at >= pre-gap size (burned through)
+116,0/fire_25017384/20,0,2021,fire_25017384,20,2021-04-03,55296,flagged,T2_ambiguous,2021/fire_25017384/2,5,0,True,0.0005188356735743,mixed/insufficient evidence
+117,0/fire_25017384/21,0,2021,fire_25017384,21,2021-04-04,55296,flagged,T2_ambiguous,2021/fire_25017384/2,5,1,False,0.0005188356735743,mixed/insufficient evidence
+118,0/fire_25017384/22,0,2021,fire_25017384,22,2021-04-05,55296,flagged,T2_ambiguous,2021/fire_25017384/2,5,2,False,0.0005188356735743,mixed/insufficient evidence
+119,0/fire_25017384/23,0,2021,fire_25017384,23,2021-04-06,55296,flagged,T2_ambiguous,2021/fire_25017384/2,5,3,False,0.0005188356735743,mixed/insufficient evidence
+120,0/fire_25017384/24,0,2021,fire_25017384,24,2021-04-07,55296,flagged,T2_ambiguous,2021/fire_25017384/2,5,4,False,0.0005188356735743,mixed/insufficient evidence
+124,0/fire_25017416/5,0,2021,fire_25017416,5,2021-03-28,64512,flagged,T1_noise_high,2021/fire_25017416/1,4,1,False,0.0,fire re-emerged at >= pre-gap size (burned through)
+125,0/fire_25017416/6,0,2021,fire_25017416,6,2021-03-29,64512,flagged,T1_noise_high,2021/fire_25017416/1,4,2,False,0.0,fire re-emerged at >= pre-gap size (burned through)
+126,0/fire_25017416/7,0,2021,fire_25017416,7,2021-03-30,64512,flagged,T1_noise_high,2021/fire_25017416/1,4,3,False,0.0,fire re-emerged at >= pre-gap size (burned through)
+128,0/fire_25017416/9,0,2021,fire_25017416,9,2021-04-01,64512,flagged,T1_noise_high,2021/fire_25017416/2,7,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+129,0/fire_25017416/10,0,2021,fire_25017416,10,2021-04-02,64512,flagged,T1_noise_high,2021/fire_25017416/2,7,1,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+130,0/fire_25017416/11,0,2021,fire_25017416,11,2021-04-03,64512,flagged,T1_noise_high,2021/fire_25017416/2,7,2,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+131,0/fire_25017416/12,0,2021,fire_25017416,12,2021-04-04,64512,flagged,T1_noise_high,2021/fire_25017416/2,7,3,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+132,0/fire_25017416/13,0,2021,fire_25017416,13,2021-04-05,64512,flagged,T1_noise_high,2021/fire_25017416/2,7,4,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+133,0/fire_25017416/14,0,2021,fire_25017416,14,2021-04-06,64512,flagged,T1_noise_high,2021/fire_25017416/2,7,5,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+134,0/fire_25017416/15,0,2021,fire_25017416,15,2021-04-07,64512,flagged,T1_noise_high,2021/fire_25017416/2,7,6,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+139,0/fire_25017416/20,0,2021,fire_25017416,20,2021-04-12,64512,flagged,T1_noise_high,2021/fire_25017416/3,3,0,True,0.0401655249297618,established fire (36px) vanished for only 3d
+140,0/fire_25017416/21,0,2021,fire_25017416,21,2021-04-13,64512,flagged,T1_noise_high,2021/fire_25017416/3,3,1,False,0.0401655249297618,established fire (36px) vanished for only 3d
+141,0/fire_25017416/22,0,2021,fire_25017416,22,2021-04-14,64512,flagged,T1_noise_high,2021/fire_25017416/3,3,2,False,0.0401655249297618,established fire (36px) vanished for only 3d
+147,0/fire_25084892/6,0,2021,fire_25084892,6,2021-04-27,92160,T3_control,T3_maybe_paused,2021/fire_25084892/0,9,0,True,2.11930513381958,rain (max 14.9mm/day) and fire returned at 0.03x pre-gap size
+148,0/fire_25084892/7,0,2021,fire_25084892,7,2021-04-28,92160,T3_control,T3_maybe_paused,2021/fire_25084892/0,9,1,False,2.11930513381958,rain (max 14.9mm/day) and fire returned at 0.03x pre-gap size
+149,0/fire_25084892/8,0,2021,fire_25084892,8,2021-04-29,92160,T3_control,T3_maybe_paused,2021/fire_25084892/0,9,2,False,2.11930513381958,rain (max 14.9mm/day) and fire returned at 0.03x pre-gap size
+150,0/fire_25084892/9,0,2021,fire_25084892,9,2021-04-30,92160,T3_control,T3_maybe_paused,2021/fire_25084892/0,9,3,False,2.11930513381958,rain (max 14.9mm/day) and fire returned at 0.03x pre-gap size
+151,0/fire_25084892/10,0,2021,fire_25084892,10,2021-05-01,92160,T3_control,T3_maybe_paused,2021/fire_25084892/0,9,4,False,2.11930513381958,rain (max 14.9mm/day) and fire returned at 0.03x pre-gap size
+152,0/fire_25084892/11,0,2021,fire_25084892,11,2021-05-02,92160,T3_control,T3_maybe_paused,2021/fire_25084892/0,9,5,False,2.11930513381958,rain (max 14.9mm/day) and fire returned at 0.03x pre-gap size
+153,0/fire_25084892/12,0,2021,fire_25084892,12,2021-05-03,92160,T3_control,T3_maybe_paused,2021/fire_25084892/0,9,6,False,2.11930513381958,rain (max 14.9mm/day) and fire returned at 0.03x pre-gap size
+154,0/fire_25084892/13,0,2021,fire_25084892,13,2021-05-04,92160,T3_control,T3_maybe_paused,2021/fire_25084892/0,9,7,False,2.11930513381958,rain (max 14.9mm/day) and fire returned at 0.03x pre-gap size
+155,0/fire_25084892/14,0,2021,fire_25084892,14,2021-05-05,92160,T3_control,T3_maybe_paused,2021/fire_25084892/0,9,8,False,2.11930513381958,rain (max 14.9mm/day) and fire returned at 0.03x pre-gap size
+176,0/fire_25086466/9,0,2021,fire_25086466,9,2021-05-02,81920,flagged,T2_ambiguous,2021/fire_25086466/0,4,0,True,0.4920449256896972,mixed/insufficient evidence
+177,0/fire_25086466/10,0,2021,fire_25086466,10,2021-05-03,81920,flagged,T2_ambiguous,2021/fire_25086466/0,4,1,False,0.4920449256896972,mixed/insufficient evidence
+178,0/fire_25086466/11,0,2021,fire_25086466,11,2021-05-04,81920,flagged,T2_ambiguous,2021/fire_25086466/0,4,2,False,0.4920449256896972,mixed/insufficient evidence
+179,0/fire_25086466/12,0,2021,fire_25086466,12,2021-05-05,81920,flagged,T2_ambiguous,2021/fire_25086466/0,4,3,False,0.4920449256896972,mixed/insufficient evidence
+193,0/fire_25088019/8,0,2021,fire_25088019,8,2021-04-30,81920,flagged,T1_noise_high,2021/fire_25088019/1,1,0,True,0.001079816953279,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (14px)
+198,0/fire_25088019/13,0,2021,fire_25088019,13,2021-05-05,81920,flagged,T1_noise_high,2021/fire_25088019/2,1,0,True,0.0338515490293502,fire re-emerged at >= pre-gap size (burned through)
+201,0/fire_25088019/16,0,2021,fire_25088019,16,2021-05-08,81920,flagged,T1_noise_high,2021/fire_25088019/3,2,0,True,5.313825130462647,established fire (21px) vanished for only 2d; VNP14A1 QA cloud fraction 0.62 during gap
+202,0/fire_25088019/17,0,2021,fire_25088019,17,2021-05-09,81920,flagged,T1_noise_high,2021/fire_25088019/3,2,1,False,5.313825130462647,established fire (21px) vanished for only 2d; VNP14A1 QA cloud fraction 0.62 during gap
+215,0/fire_25138926/12,0,2021,fire_25138926,12,2021-05-22,73728,flagged,T1_noise_high,2021/fire_25138926/0,1,0,True,1.528700590133667,established fire (113px) vanished for only 1d
+324,0/fire_25204820/12,0,2021,fire_25204820,12,2021-07-07,64512,flagged,T1_noise_high,2021/fire_25204820/1,3,0,True,0.0,established fire (39px) vanished for only 3d; VNP14A1 detected fire during gap (5px)
+325,0/fire_25204820/13,0,2021,fire_25204820,13,2021-07-08,64512,flagged,T1_noise_high,2021/fire_25204820/1,3,1,False,0.0,established fire (39px) vanished for only 3d; VNP14A1 detected fire during gap (5px)
+326,0/fire_25204820/14,0,2021,fire_25204820,14,2021-07-09,64512,flagged,T1_noise_high,2021/fire_25204820/1,3,2,False,0.0,established fire (39px) vanished for only 3d; VNP14A1 detected fire during gap (5px)
+333,0/fire_25204835/7,0,2021,fire_25204835,7,2021-06-21,81920,flagged,T1_noise_high,2021/fire_25204835/0,6,0,True,0.0518075115978717,fire re-emerged at >= pre-gap size (burned through)
+334,0/fire_25204835/8,0,2021,fire_25204835,8,2021-06-22,81920,flagged,T1_noise_high,2021/fire_25204835/0,6,1,False,0.0518075115978717,fire re-emerged at >= pre-gap size (burned through)
+335,0/fire_25204835/9,0,2021,fire_25204835,9,2021-06-23,81920,flagged,T1_noise_high,2021/fire_25204835/0,6,2,False,0.0518075115978717,fire re-emerged at >= pre-gap size (burned through)
+336,0/fire_25204835/10,0,2021,fire_25204835,10,2021-06-24,81920,flagged,T1_noise_high,2021/fire_25204835/0,6,3,False,0.0518075115978717,fire re-emerged at >= pre-gap size (burned through)
+337,0/fire_25204835/11,0,2021,fire_25204835,11,2021-06-25,81920,flagged,T1_noise_high,2021/fire_25204835/0,6,4,False,0.0518075115978717,fire re-emerged at >= pre-gap size (burned through)
+338,0/fire_25204835/12,0,2021,fire_25204835,12,2021-06-26,81920,flagged,T1_noise_high,2021/fire_25204835/0,6,5,False,0.0518075115978717,fire re-emerged at >= pre-gap size (burned through)
+349,0/fire_25204848/11,0,2021,fire_25204848,11,2021-06-25,64512,flagged,T2_ambiguous,2021/fire_25204848/1,1,0,True,0.0,mixed/insufficient evidence
+378,0/fire_25204859/15,0,2021,fire_25204859,15,2021-07-01,81920,flagged,T2_ambiguous,2021/fire_25204859/1,1,0,True,0.5104249715805054,mixed/insufficient evidence
+381,0/fire_25204859/18,0,2021,fire_25204859,18,2021-07-04,81920,flagged,T1_noise_high,2021/fire_25204859/2,2,0,True,0.7647597789764404,fire re-emerged at >= pre-gap size (burned through)
+382,0/fire_25204859/19,0,2021,fire_25204859,19,2021-07-05,81920,flagged,T1_noise_high,2021/fire_25204859/2,2,1,False,0.7647597789764404,fire re-emerged at >= pre-gap size (burned through)
+384,0/fire_25204859/21,0,2021,fire_25204859,21,2021-07-07,81920,flagged,T2_ambiguous,2021/fire_25204859/3,1,0,True,0.0,mixed/insufficient evidence
+388,0/fire_25204868/5,0,2021,fire_25204868,5,2021-06-19,81920,flagged,T1_noise_high,2021/fire_25204868/0,2,1,False,0.2455906569957733,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (50px)
+392,0/fire_25204868/9,0,2021,fire_25204868,9,2021-06-23,81920,flagged,T1_noise_high,2021/fire_25204868/1,2,0,True,1.7470149993896484,established fire (149px) vanished for only 2d; VNP14A1 detected fire during gap (4px); VNP14A1 QA cloud fraction 0.30 during gap
+393,0/fire_25204868/10,0,2021,fire_25204868,10,2021-06-24,81920,flagged,T1_noise_high,2021/fire_25204868/1,2,1,False,1.7470149993896484,established fire (149px) vanished for only 2d; VNP14A1 detected fire during gap (4px); VNP14A1 QA cloud fraction 0.30 during gap
+400,0/fire_25204869/5,0,2021,fire_25204869,5,2021-06-16,81920,flagged,T1_noise_high,2021/fire_25204869/0,2,1,False,0.0222060792148113,fire re-emerged at >= pre-gap size (burned through); established fire (22px) vanished for only 2d
+407,0/fire_25204869/12,0,2021,fire_25204869,12,2021-06-23,81920,flagged,T1_noise_high,2021/fire_25204869/1,5,0,True,0.756678581237793,VNP14A1 detected fire during gap (3px)
+408,0/fire_25204869/13,0,2021,fire_25204869,13,2021-06-24,81920,flagged,T1_noise_high,2021/fire_25204869/1,5,1,False,0.756678581237793,VNP14A1 detected fire during gap (3px)
+409,0/fire_25204869/14,0,2021,fire_25204869,14,2021-06-25,81920,flagged,T1_noise_high,2021/fire_25204869/1,5,2,False,0.756678581237793,VNP14A1 detected fire during gap (3px)
+410,0/fire_25204869/15,0,2021,fire_25204869,15,2021-06-26,81920,flagged,T1_noise_high,2021/fire_25204869/1,5,3,False,0.756678581237793,VNP14A1 detected fire during gap (3px)
+411,0/fire_25204869/16,0,2021,fire_25204869,16,2021-06-27,81920,flagged,T1_noise_high,2021/fire_25204869/1,5,4,False,0.756678581237793,VNP14A1 detected fire during gap (3px)
+413,0/fire_25204869/18,0,2021,fire_25204869,18,2021-06-29,81920,flagged,T1_noise_high,2021/fire_25204869/2,1,0,True,1.089983344078064,fire re-emerged at >= pre-gap size (burned through)
+418,0/fire_25204869/23,0,2021,fire_25204869,23,2021-07-04,81920,flagged,T1_noise_high,2021/fire_25204869/3,2,0,True,1.2874661684036257,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px)
+419,0/fire_25204869/24,0,2021,fire_25204869,24,2021-07-05,81920,flagged,T1_noise_high,2021/fire_25204869/3,2,1,False,1.2874661684036257,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px)
+427,0/fire_25204877/8,0,2021,fire_25204877,8,2021-07-04,81920,flagged,T1_noise_high,2021/fire_25204877/0,1,0,True,0.4020549058914184,established fire (177px) vanished for only 1d
+483,0/fire_25204900/25,0,2021,fire_25204900,25,2021-06-23,81920,flagged,T1_noise_high,2021/fire_25204900/0,2,0,True,0.5588740706443787,fire re-emerged at >= pre-gap size (burned through)
+484,0/fire_25204900/26,0,2021,fire_25204900,26,2021-06-24,81920,flagged,T1_noise_high,2021/fire_25204900/0,2,1,False,0.5588740706443787,fire re-emerged at >= pre-gap size (burned through)
+486,0/fire_25205245/5,0,2021,fire_25205245,5,2021-06-22,55296,flagged,T1_noise_high,2021/fire_25205245/0,2,0,True,0.0,established fire (28px) vanished for only 2d
+487,0/fire_25205245/6,0,2021,fire_25205245,6,2021-06-23,55296,flagged,T1_noise_high,2021/fire_25205245/0,2,1,False,0.0,established fire (28px) vanished for only 2d
+489,0/fire_25205245/8,0,2021,fire_25205245,8,2021-06-25,55296,flagged,T1_noise_high,2021/fire_25205245/1,2,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+490,0/fire_25205245/9,0,2021,fire_25205245,9,2021-06-26,55296,flagged,T1_noise_high,2021/fire_25205245/1,2,1,False,0.0,fire re-emerged at >= pre-gap size (burned through)
+496,0/fire_25205247/6,0,2021,fire_25205247,6,2021-06-06,64512,T3_control,T3_maybe_paused,2021/fire_25205247/0,8,0,True,1.0738539695739746,rain (max 4.2mm/day) and fire returned at 0.03x pre-gap size
+497,0/fire_25205247/7,0,2021,fire_25205247,7,2021-06-07,64512,T3_control,T3_maybe_paused,2021/fire_25205247/0,8,1,False,1.0738539695739746,rain (max 4.2mm/day) and fire returned at 0.03x pre-gap size
+498,0/fire_25205247/8,0,2021,fire_25205247,8,2021-06-08,64512,T3_control,T3_maybe_paused,2021/fire_25205247/0,8,2,False,1.0738539695739746,rain (max 4.2mm/day) and fire returned at 0.03x pre-gap size
+499,0/fire_25205247/9,0,2021,fire_25205247,9,2021-06-09,64512,T3_control,T3_maybe_paused,2021/fire_25205247/0,8,3,False,1.0738539695739746,rain (max 4.2mm/day) and fire returned at 0.03x pre-gap size
+500,0/fire_25205247/10,0,2021,fire_25205247,10,2021-06-10,64512,T3_control,T3_maybe_paused,2021/fire_25205247/0,8,4,False,1.0738539695739746,rain (max 4.2mm/day) and fire returned at 0.03x pre-gap size
+501,0/fire_25205247/11,0,2021,fire_25205247,11,2021-06-11,64512,T3_control,T3_maybe_paused,2021/fire_25205247/0,8,5,False,1.0738539695739746,rain (max 4.2mm/day) and fire returned at 0.03x pre-gap size
+502,0/fire_25205247/12,0,2021,fire_25205247,12,2021-06-12,64512,T3_control,T3_maybe_paused,2021/fire_25205247/0,8,6,False,1.0738539695739746,rain (max 4.2mm/day) and fire returned at 0.03x pre-gap size
+503,0/fire_25205247/13,0,2021,fire_25205247,13,2021-06-13,64512,T3_control,T3_maybe_paused,2021/fire_25205247/0,8,7,False,1.0738539695739746,rain (max 4.2mm/day) and fire returned at 0.03x pre-gap size
+510,0/fire_25205255/7,0,2021,fire_25205255,7,2021-07-02,55296,flagged,T1_noise_high,2021/fire_25205255/1,2,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+511,0/fire_25205255/8,0,2021,fire_25205255,8,2021-07-03,55296,flagged,T1_noise_high,2021/fire_25205255/1,2,1,False,0.0,fire re-emerged at >= pre-gap size (burned through)
+513,0/fire_25205255/10,0,2021,fire_25205255,10,2021-07-05,55296,flagged,T2_ambiguous,2021/fire_25205255/2,1,0,True,0.0,mixed/insufficient evidence
+521,0/fire_25205259/11,0,2021,fire_25205259,11,2021-06-23,55296,flagged,T1_noise_high,2021/fire_25205259/0,2,0,True,0.0019165623234584,established fire (27px) vanished for only 2d
+522,0/fire_25205259/12,0,2021,fire_25205259,12,2021-06-24,55296,flagged,T1_noise_high,2021/fire_25205259/0,2,1,False,0.0019165623234584,established fire (27px) vanished for only 2d
+524,0/fire_25205259/14,0,2021,fire_25205259,14,2021-06-26,55296,flagged,T1_noise_high,2021/fire_25205259/1,3,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+525,0/fire_25205259/15,0,2021,fire_25205259,15,2021-06-27,55296,flagged,T1_noise_high,2021/fire_25205259/1,3,1,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+526,0/fire_25205259/16,0,2021,fire_25205259,16,2021-06-28,55296,flagged,T1_noise_high,2021/fire_25205259/1,3,2,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+530,0/fire_25205260/7,0,2021,fire_25205260,7,2021-07-03,55296,flagged,T1_noise_high,2021/fire_25205260/0,3,0,True,0.0,VNP14A1 detected fire during gap (1px)
+531,0/fire_25205260/8,0,2021,fire_25205260,8,2021-07-04,55296,flagged,T1_noise_high,2021/fire_25205260/0,3,1,False,0.0,VNP14A1 detected fire during gap (1px)
+532,0/fire_25205260/9,0,2021,fire_25205260,9,2021-07-05,55296,flagged,T1_noise_high,2021/fire_25205260/0,3,2,False,0.0,VNP14A1 detected fire during gap (1px)
+611,0/fire_25205354/16,0,2021,fire_25205354,16,2021-06-18,81920,flagged,T1_noise_high,2021/fire_25205354/0,2,0,True,0.0339311063289642,fire re-emerged at >= pre-gap size (burned through)
+612,0/fire_25205354/17,0,2021,fire_25205354,17,2021-06-19,81920,flagged,T1_noise_high,2021/fire_25205354/0,2,1,False,0.0339311063289642,fire re-emerged at >= pre-gap size (burned through)
+626,0/fire_25205362/12,0,2021,fire_25205362,12,2021-06-25,81920,T3_control,T3_maybe_paused,2021/fire_25205362/0,8,0,True,1.1908831596374512,rain (max 4.8mm/day) and fire returned at 0.46x pre-gap size
+627,0/fire_25205362/13,0,2021,fire_25205362,13,2021-06-26,81920,T3_control,T3_maybe_paused,2021/fire_25205362/0,8,1,False,1.1908831596374512,rain (max 4.8mm/day) and fire returned at 0.46x pre-gap size
+628,0/fire_25205362/14,0,2021,fire_25205362,14,2021-06-27,81920,T3_control,T3_maybe_paused,2021/fire_25205362/0,8,2,False,1.1908831596374512,rain (max 4.8mm/day) and fire returned at 0.46x pre-gap size
+629,0/fire_25205362/15,0,2021,fire_25205362,15,2021-06-28,81920,T3_control,T3_maybe_paused,2021/fire_25205362/0,8,3,False,1.1908831596374512,rain (max 4.8mm/day) and fire returned at 0.46x pre-gap size
+630,0/fire_25205362/16,0,2021,fire_25205362,16,2021-06-29,81920,T3_control,T3_maybe_paused,2021/fire_25205362/0,8,4,False,1.1908831596374512,rain (max 4.8mm/day) and fire returned at 0.46x pre-gap size
+631,0/fire_25205362/17,0,2021,fire_25205362,17,2021-06-30,81920,T3_control,T3_maybe_paused,2021/fire_25205362/0,8,5,False,1.1908831596374512,rain (max 4.8mm/day) and fire returned at 0.46x pre-gap size
+632,0/fire_25205362/18,0,2021,fire_25205362,18,2021-07-01,81920,T3_control,T3_maybe_paused,2021/fire_25205362/0,8,6,False,1.1908831596374512,rain (max 4.8mm/day) and fire returned at 0.46x pre-gap size
+633,0/fire_25205362/19,0,2021,fire_25205362,19,2021-07-02,81920,T3_control,T3_maybe_paused,2021/fire_25205362/0,8,7,False,1.1908831596374512,rain (max 4.8mm/day) and fire returned at 0.46x pre-gap size
+651,0/fire_25205363/15,0,2021,fire_25205363,15,2021-06-18,81920,flagged,T2_ambiguous,2021/fire_25205363/0,2,0,True,0.1440126299858093,mixed/insufficient evidence
+652,0/fire_25205363/16,0,2021,fire_25205363,16,2021-06-19,81920,flagged,T2_ambiguous,2021/fire_25205363/0,2,1,False,0.1440126299858093,mixed/insufficient evidence
+690,0/fire_25205462/21,0,2021,fire_25205462,21,2021-06-18,81920,flagged,T1_noise_high,2021/fire_25205462/0,4,0,True,0.0370160043239593,VNP14A1 detected fire during gap (11px)
+691,0/fire_25205462/22,0,2021,fire_25205462,22,2021-06-19,81920,flagged,T1_noise_high,2021/fire_25205462/0,4,1,False,0.0370160043239593,VNP14A1 detected fire during gap (11px)
+692,0/fire_25205462/23,0,2021,fire_25205462,23,2021-06-20,81920,flagged,T1_noise_high,2021/fire_25205462/0,4,2,False,0.0370160043239593,VNP14A1 detected fire during gap (11px)
+693,0/fire_25205462/24,0,2021,fire_25205462,24,2021-06-21,81920,flagged,T1_noise_high,2021/fire_25205462/0,4,3,False,0.0370160043239593,VNP14A1 detected fire during gap (11px)
+700,0/fire_25205788/10,0,2021,fire_25205788,10,2021-06-20,71680,flagged,T1_noise_high,2021/fire_25205788/0,1,0,True,4.330167770385742,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.42 during gap
+707,0/fire_25205814/10,0,2021,fire_25205814,10,2021-06-20,81920,flagged,T1_noise_high,2021/fire_25205814/1,2,0,True,0.6800842881202698,established fire (21px) vanished for only 2d
+708,0/fire_25205814/11,0,2021,fire_25205814,11,2021-06-21,81920,flagged,T1_noise_high,2021/fire_25205814/1,2,1,False,0.6800842881202698,established fire (21px) vanished for only 2d
+711,0/fire_25205814/14,0,2021,fire_25205814,14,2021-06-24,81920,flagged,T1_noise_high,2021/fire_25205814/2,4,0,True,1.1175634860992432,fire re-emerged at >= pre-gap size (burned through)
+712,0/fire_25205814/15,0,2021,fire_25205814,15,2021-06-25,81920,flagged,T1_noise_high,2021/fire_25205814/2,4,1,False,1.1175634860992432,fire re-emerged at >= pre-gap size (burned through)
+713,0/fire_25205814/16,0,2021,fire_25205814,16,2021-06-26,81920,flagged,T1_noise_high,2021/fire_25205814/2,4,2,False,1.1175634860992432,fire re-emerged at >= pre-gap size (burned through)
+714,0/fire_25205814/17,0,2021,fire_25205814,17,2021-06-27,81920,flagged,T1_noise_high,2021/fire_25205814/2,4,3,False,1.1175634860992432,fire re-emerged at >= pre-gap size (burned through)
+721,0/fire_25205827/10,0,2021,fire_25205827,10,2021-06-19,81920,flagged,T1_noise_high,2021/fire_25205827/0,3,0,True,0.7737997174263,established fire (30px) vanished for only 3d; VNP14A1 detected fire during gap (3px)
+722,0/fire_25205827/11,0,2021,fire_25205827,11,2021-06-20,81920,flagged,T1_noise_high,2021/fire_25205827/0,3,1,False,0.7737997174263,established fire (30px) vanished for only 3d; VNP14A1 detected fire during gap (3px)
+723,0/fire_25205827/12,0,2021,fire_25205827,12,2021-06-21,81920,flagged,T1_noise_high,2021/fire_25205827/0,3,2,False,0.7737997174263,established fire (30px) vanished for only 3d; VNP14A1 detected fire during gap (3px)
+792,0/fire_25294687/10,0,2021,fire_25294687,10,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25294687/0,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); established fire (773px) vanished for only 1d; VNP14A1 detected fire during gap (114px)
+838,0/fire_25294687/56,0,2021,fire_25294687,56,2021-09-19,64512,flagged,T1_noise_high,2021/fire_25294687/1,2,0,True,0.6086629629135132,established fire (913px) vanished for only 2d
+839,0/fire_25294687/57,0,2021,fire_25294687,57,2021-09-20,64512,flagged,T1_noise_high,2021/fire_25294687/1,2,1,False,0.6086629629135132,established fire (913px) vanished for only 2d
+848,0/fire_25294691/8,0,2021,fire_25294691,8,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25294691/0,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); established fire (738px) vanished for only 1d; VNP14A1 detected fire during gap (116px)
+895,0/fire_25294691/55,0,2021,fire_25294691,55,2021-09-20,64512,flagged,T1_noise_high,2021/fire_25294691/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+908,0/fire_25294692/10,0,2021,fire_25294692,10,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25294692/0,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); established fire (1098px) vanished for only 1d; VNP14A1 detected fire during gap (214px)
+955,0/fire_25294692/57,0,2021,fire_25294692,57,2021-09-20,64512,flagged,T1_noise_high,2021/fire_25294692/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+967,0/fire_25294706/12,0,2021,fire_25294706,12,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25294706/0,1,0,True,0.0,established fire (677px) vanished for only 1d; VNP14A1 detected fire during gap (117px)
+1010,0/fire_25294714/19,0,2021,fire_25294714,19,2021-07-27,64512,flagged,T1_noise_high,2021/fire_25294714/0,1,0,True,0.8933606147766113,fire re-emerged at >= pre-gap size (burned through); established fire (138px) vanished for only 1d; VNP14A1 QA cloud fraction 0.67 during gap
+1018,0/fire_25294714/27,0,2021,fire_25294714,27,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25294714/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); established fire (919px) vanished for only 1d; VNP14A1 detected fire during gap (182px)
+1063,0/fire_25294735/5,0,2021,fire_25294735,5,2021-07-04,64512,flagged,T1_noise_high,2021/fire_25294735/0,3,0,True,0.036380011588335,fire re-emerged at >= pre-gap size (burned through); established fire (48px) vanished for only 3d
+1064,0/fire_25294735/6,0,2021,fire_25294735,6,2021-07-05,64512,flagged,T1_noise_high,2021/fire_25294735/0,3,1,False,0.036380011588335,fire re-emerged at >= pre-gap size (burned through); established fire (48px) vanished for only 3d
+1065,0/fire_25294735/7,0,2021,fire_25294735,7,2021-07-06,64512,flagged,T1_noise_high,2021/fire_25294735/0,3,2,False,0.036380011588335,fire re-emerged at >= pre-gap size (burned through); established fire (48px) vanished for only 3d
+1095,0/fire_25294746/19,0,2021,fire_25294746,19,2021-07-27,64512,flagged,T1_noise_high,2021/fire_25294746/1,1,0,True,0.3440045416355133,fire re-emerged at >= pre-gap size (burned through)
+1098,0/fire_25294746/22,0,2021,fire_25294746,22,2021-07-30,64512,flagged,T2_ambiguous,2021/fire_25294746/2,2,0,True,1.3876590728759766,mixed/insufficient evidence
+1099,0/fire_25294746/23,0,2021,fire_25294746,23,2021-07-31,64512,flagged,T2_ambiguous,2021/fire_25294746/2,2,1,False,1.3876590728759766,mixed/insufficient evidence
+1101,0/fire_25294746/25,0,2021,fire_25294746,25,2021-08-02,64512,flagged,T1_noise_high,2021/fire_25294746/3,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+1103,0/fire_25294746/27,0,2021,fire_25294746,27,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25294746/4,1,0,True,0.080898605287075,fire re-emerged at >= pre-gap size (burned through)
+1105,0/fire_25294746/29,0,2021,fire_25294746,29,2021-08-06,64512,flagged,T2_ambiguous,2021/fire_25294746/5,1,0,True,0.0,mixed/insufficient evidence
+1111,0/fire_25294754/8,0,2021,fire_25294754,8,2021-07-14,64512,flagged,T1_noise_high,2021/fire_25294754/0,1,0,True,0.0,established fire (168px) vanished for only 1d; VNP14A1 detected fire during gap (4px)
+1113,0/fire_25294754/10,0,2021,fire_25294754,10,2021-07-16,64512,flagged,T1_noise_high,2021/fire_25294754/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+1116,0/fire_25294754/13,0,2021,fire_25294754,13,2021-07-19,64512,flagged,T1_noise_high,2021/fire_25294754/2,1,0,True,0.1904546469449997,fire re-emerged at >= pre-gap size (burned through)
+1140,0/fire_25294977/7,0,2021,fire_25294977,7,2021-07-07,55296,flagged,T1_noise_high,2021/fire_25294977/0,2,0,True,0.1818994879722595,established fire (62px) vanished for only 2d
+1141,0/fire_25294977/8,0,2021,fire_25294977,8,2021-07-08,55296,flagged,T1_noise_high,2021/fire_25294977/0,2,1,False,0.1818994879722595,established fire (62px) vanished for only 2d
+1143,0/fire_25294977/10,0,2021,fire_25294977,10,2021-07-10,55296,flagged,T1_noise_high,2021/fire_25294977/1,2,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+1144,0/fire_25294977/11,0,2021,fire_25294977,11,2021-07-11,55296,flagged,T1_noise_high,2021/fire_25294977/1,2,1,False,0.0,fire re-emerged at >= pre-gap size (burned through)
+1146,0/fire_25294977/13,0,2021,fire_25294977,13,2021-07-13,55296,flagged,T1_noise_high,2021/fire_25294977/2,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+1157,0/fire_25294984/7,0,2021,fire_25294984,7,2021-08-03,55296,flagged,T1_noise_high,2021/fire_25294984/0,3,0,True,0.0205015670508146,established fire (46px) vanished for only 3d; VNP14A1 detected fire during gap (14px)
+1158,0/fire_25294984/8,0,2021,fire_25294984,8,2021-08-04,55296,flagged,T1_noise_high,2021/fire_25294984/0,3,1,False,0.0205015670508146,established fire (46px) vanished for only 3d; VNP14A1 detected fire during gap (14px)
+1159,0/fire_25294984/9,0,2021,fire_25294984,9,2021-08-05,55296,flagged,T1_noise_high,2021/fire_25294984/0,3,2,False,0.0205015670508146,established fire (46px) vanished for only 3d; VNP14A1 detected fire during gap (14px)
+1211,0/fire_25294998/24,0,2021,fire_25294998,24,2021-07-27,64512,flagged,T1_noise_high,2021/fire_25294998/0,2,0,True,0.0013291288632899,established fire (34px) vanished for only 2d; VNP14A1 detected fire during gap (18px)
+1212,0/fire_25294998/25,0,2021,fire_25294998,25,2021-07-28,64512,flagged,T1_noise_high,2021/fire_25294998/0,2,1,False,0.0013291288632899,established fire (34px) vanished for only 2d; VNP14A1 detected fire during gap (18px)
+1216,0/fire_25294998/29,0,2021,fire_25294998,29,2021-08-01,64512,flagged,T1_noise_high,2021/fire_25294998/1,2,0,True,2.1571619510650635,established fire (39px) vanished for only 2d; VNP14A1 detected fire during gap (4px)
+1217,0/fire_25294998/30,0,2021,fire_25294998,30,2021-08-02,64512,flagged,T1_noise_high,2021/fire_25294998/1,2,1,False,2.1571619510650635,established fire (39px) vanished for only 2d; VNP14A1 detected fire during gap (4px)
+1219,0/fire_25294998/32,0,2021,fire_25294998,32,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25294998/2,2,0,True,0.8903793692588806,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (27px)
+1220,0/fire_25294998/33,0,2021,fire_25294998,33,2021-08-05,64512,flagged,T1_noise_high,2021/fire_25294998/2,2,1,False,0.8903793692588806,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (27px)
+1246,0/fire_25294999/28,0,2021,fire_25294999,28,2021-08-01,64512,flagged,T1_noise_high,2021/fire_25294999/0,1,0,True,3.0929245948791504,established fire (336px) vanished for only 1d; VNP14A1 QA cloud fraction 0.54 during gap
+1249,0/fire_25294999/31,0,2021,fire_25294999,31,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25294999/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); established fire (104px) vanished for only 1d; VNP14A1 detected fire during gap (17px)
+1263,0/fire_25294999/45,0,2021,fire_25294999,45,2021-08-18,64512,flagged,T1_noise_high,2021/fire_25294999/2,1,0,True,0.176443725824356,established fire (80px) vanished for only 1d
+1266,0/fire_25294999/48,0,2021,fire_25294999,48,2021-08-21,64512,flagged,T1_noise_high,2021/fire_25294999/3,2,0,True,1.103419303894043,established fire (48px) vanished for only 2d
+1267,0/fire_25294999/49,0,2021,fire_25294999,49,2021-08-22,64512,flagged,T1_noise_high,2021/fire_25294999/3,2,1,False,1.103419303894043,established fire (48px) vanished for only 2d
+1269,0/fire_25294999/51,0,2021,fire_25294999,51,2021-08-24,64512,flagged,T1_noise_high,2021/fire_25294999/4,4,0,True,0.0493029542267322,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (19px)
+1270,0/fire_25294999/52,0,2021,fire_25294999,52,2021-08-25,64512,flagged,T1_noise_high,2021/fire_25294999/4,4,1,False,0.0493029542267322,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (19px)
+1271,0/fire_25294999/53,0,2021,fire_25294999,53,2021-08-26,64512,flagged,T1_noise_high,2021/fire_25294999/4,4,2,False,0.0493029542267322,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (19px)
+1272,0/fire_25294999/54,0,2021,fire_25294999,54,2021-08-27,64512,flagged,T1_noise_high,2021/fire_25294999/4,4,3,False,0.0493029542267322,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (19px)
+1296,0/fire_25295023/23,0,2021,fire_25295023,23,2021-08-01,64512,flagged,T1_noise_high,2021/fire_25295023/0,1,0,True,5.579921722412109,established fire (336px) vanished for only 1d; VNP14A1 QA cloud fraction 0.53 during gap
+1299,0/fire_25295023/26,0,2021,fire_25295023,26,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25295023/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); established fire (104px) vanished for only 1d; VNP14A1 detected fire during gap (17px)
+1304,0/fire_25295026/8,0,2021,fire_25295026,8,2021-08-01,64512,flagged,T1_noise_high,2021/fire_25295026/0,2,0,True,8.254256248474121,established fire (312px) vanished for only 2d; VNP14A1 detected fire during gap (1px)
+1305,0/fire_25295026/9,0,2021,fire_25295026,9,2021-08-02,64512,flagged,T1_noise_high,2021/fire_25295026/0,2,1,False,8.254256248474121,established fire (312px) vanished for only 2d; VNP14A1 detected fire during gap (1px)
+1307,0/fire_25295026/11,0,2021,fire_25295026,11,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25295026/1,3,0,True,0.4304261207580566,fire re-emerged at >= pre-gap size (burned through)
+1308,0/fire_25295026/12,0,2021,fire_25295026,12,2021-08-05,64512,flagged,T1_noise_high,2021/fire_25295026/1,3,1,False,0.4304261207580566,fire re-emerged at >= pre-gap size (burned through)
+1309,0/fire_25295026/13,0,2021,fire_25295026,13,2021-08-06,64512,flagged,T1_noise_high,2021/fire_25295026/1,3,2,False,0.4304261207580566,fire re-emerged at >= pre-gap size (burned through)
+1312,0/fire_25295026/16,0,2021,fire_25295026,16,2021-08-09,64512,flagged,T1_noise_high,2021/fire_25295026/2,2,0,True,0.0302119012922048,established fire (22px) vanished for only 2d; VNP14A1 detected fire during gap (1px)
+1313,0/fire_25295026/17,0,2021,fire_25295026,17,2021-08-10,64512,flagged,T1_noise_high,2021/fire_25295026/2,2,1,False,0.0302119012922048,established fire (22px) vanished for only 2d; VNP14A1 detected fire during gap (1px)
+1341,0/fire_25295031/30,0,2021,fire_25295031,30,2021-08-01,64512,flagged,T1_noise_high,2021/fire_25295031/0,2,0,True,5.974209308624268,established fire (277px) vanished for only 2d
+1342,0/fire_25295031/31,0,2021,fire_25295031,31,2021-08-02,64512,flagged,T1_noise_high,2021/fire_25295031/0,2,1,False,5.974209308624268,established fire (277px) vanished for only 2d
+1344,0/fire_25295031/33,0,2021,fire_25295031,33,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25295031/1,3,0,True,0.6607586741447449,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+1345,0/fire_25295031/34,0,2021,fire_25295031,34,2021-08-05,64512,flagged,T1_noise_high,2021/fire_25295031/1,3,1,False,0.6607586741447449,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+1346,0/fire_25295031/35,0,2021,fire_25295031,35,2021-08-06,64512,flagged,T1_noise_high,2021/fire_25295031/1,3,2,False,0.6607586741447449,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+1363,0/fire_25295057/17,0,2021,fire_25295057,17,2021-07-20,64512,flagged,T1_noise_high,2021/fire_25295057/0,2,0,True,2.1938302516937256,established fire (257px) vanished for only 2d; VNP14A1 detected fire during gap (2px)
+1364,0/fire_25295057/18,0,2021,fire_25295057,18,2021-07-21,64512,flagged,T1_noise_high,2021/fire_25295057/0,2,1,False,2.1938302516937256,established fire (257px) vanished for only 2d; VNP14A1 detected fire during gap (2px)
+1375,0/fire_25295073/7,0,2021,fire_25295073,7,2021-07-14,55296,flagged,T1_noise_high,2021/fire_25295073/0,1,0,True,0.0,established fire (114px) vanished for only 1d
+1386,0/fire_25295081/10,0,2021,fire_25295081,10,2021-08-04,55296,flagged,T1_noise_high,2021/fire_25295081/0,1,0,True,0.0,established fire (108px) vanished for only 1d; VNP14A1 detected fire during gap (1px)
+1457,0/fire_25295099/25,0,2021,fire_25295099,25,2021-07-27,64512,flagged,T1_noise_high,2021/fire_25295099/0,1,0,True,4.61978816986084,established fire (170px) vanished for only 1d; VNP14A1 QA cloud fraction 0.58 during gap
+1462,0/fire_25295099/30,0,2021,fire_25295099,30,2021-08-01,64512,flagged,T1_noise_high,2021/fire_25295099/1,1,0,True,0.0811829715967178,fire re-emerged at >= pre-gap size (burned through)
+1465,0/fire_25295099/33,0,2021,fire_25295099,33,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25295099/2,1,0,True,0.0,established fire (47px) vanished for only 1d; VNP14A1 detected fire during gap (12px)
+1470,0/fire_25295099/38,0,2021,fire_25295099,38,2021-08-09,64512,flagged,T1_noise_high,2021/fire_25295099/3,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (17px)
+1476,0/fire_25295127/8,0,2021,fire_25295127,8,2021-07-13,81920,flagged,T1_noise_high,2021/fire_25295127/0,1,0,True,0.957028865814209,established fire (159px) vanished for only 1d
+1490,0/fire_25295804/13,0,2021,fire_25295804,13,2021-07-28,64512,flagged,T1_noise_high,2021/fire_25295804/0,1,0,True,0.147074893116951,established fire (26px) vanished for only 1d; VNP14A1 detected fire during gap (11px)
+1495,0/fire_25295804/18,0,2021,fire_25295804,18,2021-08-02,64512,flagged,T1_noise_high,2021/fire_25295804/1,3,0,True,0.5922629237174988,established fire (23px) vanished for only 3d; VNP14A1 detected fire during gap (6px)
+1496,0/fire_25295804/19,0,2021,fire_25295804,19,2021-08-03,64512,flagged,T1_noise_high,2021/fire_25295804/1,3,1,False,0.5922629237174988,established fire (23px) vanished for only 3d; VNP14A1 detected fire during gap (6px)
+1497,0/fire_25295804/20,0,2021,fire_25295804,20,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25295804/1,3,2,False,0.5922629237174988,established fire (23px) vanished for only 3d; VNP14A1 detected fire during gap (6px)
+1518,0/fire_25295808/21,0,2021,fire_25295808,21,2021-08-01,55296,flagged,T1_noise_high,2021/fire_25295808/0,1,0,True,1.910958170890808,established fire (575px) vanished for only 1d; VNP14A1 detected fire during gap (12px); VNP14A1 QA cloud fraction 0.87 during gap
+1521,0/fire_25295808/24,0,2021,fire_25295808,24,2021-08-04,55296,flagged,T1_noise_high,2021/fire_25295808/1,1,0,True,0.6223776340484619,fire re-emerged at >= pre-gap size (burned through); established fire (52px) vanished for only 1d; VNP14A1 detected fire during gap (37px)
+1538,0/fire_25295808/41,0,2021,fire_25295808,41,2021-08-21,55296,flagged,T1_noise_high,2021/fire_25295808/2,1,0,True,0.7237934470176697,established fire (200px) vanished for only 1d; VNP14A1 QA cloud fraction 0.47 during gap
+1541,0/fire_25295808/44,0,2021,fire_25295808,44,2021-08-24,55296,flagged,T1_noise_high,2021/fire_25295808/3,1,0,True,0.1129938960075378,established fire (22px) vanished for only 1d; VNP14A1 detected fire during gap (3px)
+1559,0/fire_25295816/18,0,2021,fire_25295816,18,2021-08-02,64512,flagged,T1_noise_high,2021/fire_25295816/0,1,0,True,1.17490816116333,established fire (328px) vanished for only 1d
+1561,0/fire_25295816/20,0,2021,fire_25295816,20,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25295816/1,1,0,True,0.1887218058109283,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (8px)
+1565,0/fire_25295816/24,0,2021,fire_25295816,24,2021-08-08,64512,flagged,T1_noise_high,2021/fire_25295816/2,1,0,True,5.155694961547852,established fire (60px) vanished for only 1d
+1589,0/fire_25295818/26,0,2021,fire_25295818,26,2021-08-01,55296,flagged,T1_noise_high,2021/fire_25295818/0,1,0,True,2.5639631748199463,established fire (549px) vanished for only 1d; VNP14A1 detected fire during gap (12px); VNP14A1 QA cloud fraction 0.80 during gap
+1592,0/fire_25295818/29,0,2021,fire_25295818,29,2021-08-04,55296,flagged,T1_noise_high,2021/fire_25295818/1,1,0,True,0.3410282731056213,fire re-emerged at >= pre-gap size (burned through); established fire (48px) vanished for only 1d; VNP14A1 detected fire during gap (28px)
+1622,0/fire_25295831/26,0,2021,fire_25295831,26,2021-08-04,55296,flagged,T1_noise_high,2021/fire_25295831/0,1,0,True,0.1022174283862114,established fire (234px) vanished for only 1d; VNP14A1 detected fire during gap (27px)
+1643,0/fire_25295837/10,0,2021,fire_25295837,10,2021-08-02,64512,flagged,T1_noise_high,2021/fire_25295837/0,1,0,True,0.7140415906906128,established fire (328px) vanished for only 1d
+1645,0/fire_25295837/12,0,2021,fire_25295837,12,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25295837/1,1,0,True,0.1310151517391204,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (13px)
+1649,0/fire_25295837/16,0,2021,fire_25295837,16,2021-08-08,64512,flagged,T1_noise_high,2021/fire_25295837/2,1,0,True,2.759199857711792,established fire (60px) vanished for only 1d
+1710,0/fire_25295852/29,0,2021,fire_25295852,29,2021-08-02,64512,flagged,T1_noise_high,2021/fire_25295852/0,1,0,True,0.3185392916202545,established fire (319px) vanished for only 1d
+1712,0/fire_25295852/31,0,2021,fire_25295852,31,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25295852/1,1,0,True,0.0064970511011779,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (13px)
+1740,0/fire_25295855/5,0,2021,fire_25295855,5,2021-07-21,64512,flagged,T1_noise_high,2021/fire_25295855/0,2,1,False,0.6132230758666992,established fire (21px) vanished for only 2d; VNP14A1 detected fire during gap (7px)
+1752,0/fire_25295855/17,0,2021,fire_25295855,17,2021-08-02,64512,flagged,T1_noise_high,2021/fire_25295855/1,1,0,True,0.0303200669586658,established fire (280px) vanished for only 1d
+1754,0/fire_25295855/19,0,2021,fire_25295855,19,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25295855/2,1,0,True,0.1467424482107162,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (8px)
+1756,0/fire_25295855/21,0,2021,fire_25295855,21,2021-08-06,64512,flagged,T1_noise_high,2021/fire_25295855/3,5,0,True,0.5325537919998169,VNP14A1 detected fire during gap (23px)
+1757,0/fire_25295855/22,0,2021,fire_25295855,22,2021-08-07,64512,flagged,T1_noise_high,2021/fire_25295855/3,5,1,False,0.5325537919998169,VNP14A1 detected fire during gap (23px)
+1758,0/fire_25295855/23,0,2021,fire_25295855,23,2021-08-08,64512,flagged,T1_noise_high,2021/fire_25295855/3,5,2,False,0.5325537919998169,VNP14A1 detected fire during gap (23px)
+1759,0/fire_25295855/24,0,2021,fire_25295855,24,2021-08-09,64512,flagged,T1_noise_high,2021/fire_25295855/3,5,3,False,0.5325537919998169,VNP14A1 detected fire during gap (23px)
+1760,0/fire_25295855/25,0,2021,fire_25295855,25,2021-08-10,64512,flagged,T1_noise_high,2021/fire_25295855/3,5,4,False,0.5325537919998169,VNP14A1 detected fire during gap (23px)
+1768,0/fire_25295855/33,0,2021,fire_25295855,33,2021-08-18,64512,flagged,T1_noise_high,2021/fire_25295855/4,1,0,True,0.0189512558281421,established fire (67px) vanished for only 1d; VNP14A1 detected fire during gap (4px)
+1770,0/fire_25295855/35,0,2021,fire_25295855,35,2021-08-20,64512,T3_control,T3_maybe_paused,2021/fire_25295855/5,9,0,True,3.384915590286255,rain (max 13.2mm/day) and fire returned at 0.40x pre-gap size
+1771,0/fire_25295855/36,0,2021,fire_25295855,36,2021-08-21,64512,T3_control,T3_maybe_paused,2021/fire_25295855/5,9,1,False,3.384915590286255,rain (max 13.2mm/day) and fire returned at 0.40x pre-gap size
+1772,0/fire_25295855/37,0,2021,fire_25295855,37,2021-08-22,64512,T3_control,T3_maybe_paused,2021/fire_25295855/5,9,2,False,3.384915590286255,rain (max 13.2mm/day) and fire returned at 0.40x pre-gap size
+1773,0/fire_25295855/38,0,2021,fire_25295855,38,2021-08-23,64512,T3_control,T3_maybe_paused,2021/fire_25295855/5,9,3,False,3.384915590286255,rain (max 13.2mm/day) and fire returned at 0.40x pre-gap size
+1774,0/fire_25295855/39,0,2021,fire_25295855,39,2021-08-24,64512,T3_control,T3_maybe_paused,2021/fire_25295855/5,9,4,False,3.384915590286255,rain (max 13.2mm/day) and fire returned at 0.40x pre-gap size
+1775,0/fire_25295855/40,0,2021,fire_25295855,40,2021-08-25,64512,T3_control,T3_maybe_paused,2021/fire_25295855/5,9,5,False,3.384915590286255,rain (max 13.2mm/day) and fire returned at 0.40x pre-gap size
+1776,0/fire_25295855/41,0,2021,fire_25295855,41,2021-08-26,64512,T3_control,T3_maybe_paused,2021/fire_25295855/5,9,6,False,3.384915590286255,rain (max 13.2mm/day) and fire returned at 0.40x pre-gap size
+1777,0/fire_25295855/42,0,2021,fire_25295855,42,2021-08-27,64512,T3_control,T3_maybe_paused,2021/fire_25295855/5,9,7,False,3.384915590286255,rain (max 13.2mm/day) and fire returned at 0.40x pre-gap size
+1778,0/fire_25295855/43,0,2021,fire_25295855,43,2021-08-28,64512,T3_control,T3_maybe_paused,2021/fire_25295855/5,9,8,False,3.384915590286255,rain (max 13.2mm/day) and fire returned at 0.40x pre-gap size
+1819,0/fire_25295862/15,0,2021,fire_25295862,15,2021-08-02,64512,flagged,T1_noise_high,2021/fire_25295862/0,1,0,True,0.5655460953712463,established fire (346px) vanished for only 1d
+1821,0/fire_25295862/17,0,2021,fire_25295862,17,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25295862/1,1,0,True,0.203705683350563,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (8px)
+1845,0/fire_25295869/16,0,2021,fire_25295869,16,2021-08-04,71680,flagged,T1_noise_high,2021/fire_25295869/1,1,0,True,0.2764462232589721,fire re-emerged at >= pre-gap size (burned through)
+1847,0/fire_25295869/18,0,2021,fire_25295869,18,2021-08-06,71680,flagged,T1_noise_high,2021/fire_25295869/2,1,0,True,0.0299085974693298,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (19px)
+1850,0/fire_25295869/21,0,2021,fire_25295869,21,2021-08-09,71680,flagged,T1_noise_high,2021/fire_25295869/3,2,0,True,0.002124885097146,established fire (88px) vanished for only 2d
+1851,0/fire_25295869/22,0,2021,fire_25295869,22,2021-08-10,71680,flagged,T1_noise_high,2021/fire_25295869/3,2,1,False,0.002124885097146,established fire (88px) vanished for only 2d
+1860,0/fire_25295877/10,0,2021,fire_25295877,10,2021-07-14,71680,flagged,T1_noise_high,2021/fire_25295877/0,1,0,True,0.114341452717781,established fire (110px) vanished for only 1d; VNP14A1 detected fire during gap (1px)
+1862,0/fire_25295877/12,0,2021,fire_25295877,12,2021-07-16,71680,flagged,T1_noise_high,2021/fire_25295877/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+1880,0/fire_25295877/30,0,2021,fire_25295877,30,2021-08-03,71680,flagged,T1_noise_high,2021/fire_25295877/2,2,0,True,0.5955438613891602,fire re-emerged at >= pre-gap size (burned through); established fire (45px) vanished for only 2d; VNP14A1 detected fire during gap (5px)
+1881,0/fire_25295877/31,0,2021,fire_25295877,31,2021-08-04,71680,flagged,T1_noise_high,2021/fire_25295877/2,2,1,False,0.5955438613891602,fire re-emerged at >= pre-gap size (burned through); established fire (45px) vanished for only 2d; VNP14A1 detected fire during gap (5px)
+1896,0/fire_25295902/18,0,2021,fire_25295902,18,2021-08-04,71680,flagged,T1_noise_high,2021/fire_25295902/0,1,0,True,0.1286487877368927,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px)
+1901,0/fire_25295902/23,0,2021,fire_25295902,23,2021-08-09,71680,flagged,T1_noise_high,2021/fire_25295902/1,2,0,True,0.0041652442887425,established fire (570px) vanished for only 2d
+1902,0/fire_25295902/24,0,2021,fire_25295902,24,2021-08-10,71680,flagged,T1_noise_high,2021/fire_25295902/1,2,1,False,0.0041652442887425,established fire (570px) vanished for only 2d
+1915,0/fire_25295908/8,0,2021,fire_25295908,8,2021-07-13,81920,flagged,T1_noise_high,2021/fire_25295908/0,6,0,True,1.1318111419677734,VNP14A1 detected fire during gap (10px)
+1916,0/fire_25295908/9,0,2021,fire_25295908,9,2021-07-14,81920,flagged,T1_noise_high,2021/fire_25295908/0,6,1,False,1.1318111419677734,VNP14A1 detected fire during gap (10px)
+1917,0/fire_25295908/10,0,2021,fire_25295908,10,2021-07-15,81920,flagged,T1_noise_high,2021/fire_25295908/0,6,2,False,1.1318111419677734,VNP14A1 detected fire during gap (10px)
+1918,0/fire_25295908/11,0,2021,fire_25295908,11,2021-07-16,81920,flagged,T1_noise_high,2021/fire_25295908/0,6,3,False,1.1318111419677734,VNP14A1 detected fire during gap (10px)
+1919,0/fire_25295908/12,0,2021,fire_25295908,12,2021-07-17,81920,flagged,T1_noise_high,2021/fire_25295908/0,6,4,False,1.1318111419677734,VNP14A1 detected fire during gap (10px)
+1920,0/fire_25295908/13,0,2021,fire_25295908,13,2021-07-18,81920,flagged,T1_noise_high,2021/fire_25295908/0,6,5,False,1.1318111419677734,VNP14A1 detected fire during gap (10px)
+1951,0/fire_25295909/30,0,2021,fire_25295909,30,2021-08-01,71680,flagged,T1_noise_high,2021/fire_25295909/0,2,0,True,10.354288101196287,established fire (492px) vanished for only 2d; VNP14A1 detected fire during gap (2px)
+1952,0/fire_25295909/31,0,2021,fire_25295909,31,2021-08-02,71680,flagged,T1_noise_high,2021/fire_25295909/0,2,1,False,10.354288101196287,established fire (492px) vanished for only 2d; VNP14A1 detected fire during gap (2px)
+1954,0/fire_25295909/33,0,2021,fire_25295909,33,2021-08-04,71680,flagged,T1_noise_high,2021/fire_25295909/1,4,0,True,0.1162224262952804,fire re-emerged at >= pre-gap size (burned through)
+1955,0/fire_25295909/34,0,2021,fire_25295909,34,2021-08-05,71680,flagged,T1_noise_high,2021/fire_25295909/1,4,1,False,0.1162224262952804,fire re-emerged at >= pre-gap size (burned through)
+1956,0/fire_25295909/35,0,2021,fire_25295909,35,2021-08-06,71680,flagged,T1_noise_high,2021/fire_25295909/1,4,2,False,0.1162224262952804,fire re-emerged at >= pre-gap size (burned through)
+1957,0/fire_25295909/36,0,2021,fire_25295909,36,2021-08-07,71680,flagged,T1_noise_high,2021/fire_25295909/1,4,3,False,0.1162224262952804,fire re-emerged at >= pre-gap size (burned through)
+1973,0/fire_25295927/9,0,2021,fire_25295927,9,2021-07-21,71680,flagged,T1_noise_high,2021/fire_25295927/0,1,0,True,0.755069375038147,established fire (39px) vanished for only 1d; VNP14A1 detected fire during gap (1px)
+1986,0/fire_25295927/22,0,2021,fire_25295927,22,2021-08-03,71680,flagged,T1_noise_high,2021/fire_25295927/1,2,0,True,0.5444310903549194,established fire (81px) vanished for only 2d; VNP14A1 detected fire during gap (5px)
+1987,0/fire_25295927/23,0,2021,fire_25295927,23,2021-08-04,71680,flagged,T1_noise_high,2021/fire_25295927/1,2,1,False,0.5444310903549194,established fire (81px) vanished for only 2d; VNP14A1 detected fire during gap (5px)
+1989,0/fire_25295927/25,0,2021,fire_25295927,25,2021-08-06,71680,flagged,T1_noise_high,2021/fire_25295927/2,2,0,True,0.3716886341571808,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (108px)
+1990,0/fire_25295927/26,0,2021,fire_25295927,26,2021-08-07,71680,flagged,T1_noise_high,2021/fire_25295927/2,2,1,False,0.3716886341571808,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (108px)
+1992,0/fire_25295927/28,0,2021,fire_25295927,28,2021-08-09,71680,flagged,T1_noise_high,2021/fire_25295927/3,4,0,True,0.0748974159359932,VNP14A1 detected fire during gap (5px)
+1993,0/fire_25295927/29,0,2021,fire_25295927,29,2021-08-10,71680,flagged,T1_noise_high,2021/fire_25295927/3,4,1,False,0.0748974159359932,VNP14A1 detected fire during gap (5px)
+1994,0/fire_25295927/30,0,2021,fire_25295927,30,2021-08-11,71680,flagged,T1_noise_high,2021/fire_25295927/3,4,2,False,0.0748974159359932,VNP14A1 detected fire during gap (5px)
+1995,0/fire_25295927/31,0,2021,fire_25295927,31,2021-08-12,71680,flagged,T1_noise_high,2021/fire_25295927/3,4,3,False,0.0748974159359932,VNP14A1 detected fire during gap (5px)
+2013,0/fire_25295931/6,0,2021,fire_25295931,6,2021-07-29,81920,flagged,T1_noise_high,2021/fire_25295931/0,1,0,True,0.3172971606254577,established fire (376px) vanished for only 1d; VNP14A1 QA cloud fraction 0.40 during gap
+2027,0/fire_25295934/11,0,2021,fire_25295934,11,2021-07-16,71680,flagged,T1_noise_high,2021/fire_25295934/1,1,0,True,0.2501814067363739,fire re-emerged at >= pre-gap size (burned through); established fire (115px) vanished for only 1d; VNP14A1 detected fire during gap (22px)
+2031,0/fire_25295934/15,0,2021,fire_25295934,15,2021-07-20,71680,flagged,T1_noise_high,2021/fire_25295934/2,1,0,True,1.999089241027832,established fire (122px) vanished for only 1d
+2045,0/fire_25295937/7,0,2021,fire_25295937,7,2021-07-22,81920,flagged,T1_noise_high,2021/fire_25295937/1,1,0,True,0.2757041454315185,established fire (27px) vanished for only 1d
+2047,0/fire_25295937/9,0,2021,fire_25295937,9,2021-07-24,81920,flagged,T1_noise_high,2021/fire_25295937/2,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+2052,0/fire_25295937/14,0,2021,fire_25295937,14,2021-07-29,81920,flagged,T2_ambiguous,2021/fire_25295937/3,2,0,True,0.2722687721252441,mixed/insufficient evidence
+2053,0/fire_25295937/15,0,2021,fire_25295937,15,2021-07-30,81920,flagged,T2_ambiguous,2021/fire_25295937/3,2,1,False,0.2722687721252441,mixed/insufficient evidence
+2060,0/fire_25295938/6,0,2021,fire_25295938,6,2021-07-20,71680,flagged,T1_noise_high,2021/fire_25295938/1,1,0,True,1.8364288806915283,established fire (255px) vanished for only 1d
+2073,0/fire_25295938/19,0,2021,fire_25295938,19,2021-08-02,71680,flagged,T1_noise_high,2021/fire_25295938/2,3,0,True,1.2707489728927612,fire re-emerged at >= pre-gap size (burned through)
+2074,0/fire_25295938/20,0,2021,fire_25295938,20,2021-08-03,71680,flagged,T1_noise_high,2021/fire_25295938/2,3,1,False,1.2707489728927612,fire re-emerged at >= pre-gap size (burned through)
+2075,0/fire_25295938/21,0,2021,fire_25295938,21,2021-08-04,71680,flagged,T1_noise_high,2021/fire_25295938/2,3,2,False,1.2707489728927612,fire re-emerged at >= pre-gap size (burned through)
+2080,0/fire_25295938/26,0,2021,fire_25295938,26,2021-08-09,71680,flagged,T1_noise_high,2021/fire_25295938/3,1,0,True,0.3220559954643249,established fire (104px) vanished for only 1d
+2095,0/fire_25295941/16,0,2021,fire_25295941,16,2021-07-20,71680,flagged,T1_noise_high,2021/fire_25295941/0,1,0,True,1.8781099319458008,established fire (349px) vanished for only 1d
+2107,0/fire_25295941/28,0,2021,fire_25295941,28,2021-08-01,71680,flagged,T1_noise_high,2021/fire_25295941/1,1,0,True,7.388988971710205,established fire (107px) vanished for only 1d; VNP14A1 QA cloud fraction 0.30 during gap
+2109,0/fire_25295941/30,0,2021,fire_25295941,30,2021-08-03,71680,flagged,T2_ambiguous,2021/fire_25295941/2,2,0,True,0.2212841510772705,tiny fire (5->4px) flickering around VIIRS detection threshold
+2110,0/fire_25295941/31,0,2021,fire_25295941,31,2021-08-04,71680,flagged,T2_ambiguous,2021/fire_25295941/2,2,1,False,0.2212841510772705,tiny fire (5->4px) flickering around VIIRS detection threshold
+2112,0/fire_25295941/33,0,2021,fire_25295941,33,2021-08-06,71680,flagged,T1_noise_high,2021/fire_25295941/3,2,0,True,0.2345474809408188,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+2113,0/fire_25295941/34,0,2021,fire_25295941,34,2021-08-07,71680,flagged,T1_noise_high,2021/fire_25295941/3,2,1,False,0.2345474809408188,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+2115,0/fire_25295941/36,0,2021,fire_25295941,36,2021-08-09,71680,flagged,T1_noise_high,2021/fire_25295941/4,1,0,True,0.1259463727474212,fire re-emerged at >= pre-gap size (burned through)
+2123,0/fire_25295951/9,0,2021,fire_25295951,9,2021-07-16,81920,flagged,T1_noise_high,2021/fire_25295951/0,6,0,True,0.2143238335847854,VNP14A1 detected fire during gap (28px)
+2124,0/fire_25295951/10,0,2021,fire_25295951,10,2021-07-17,81920,flagged,T1_noise_high,2021/fire_25295951/0,6,1,False,0.2143238335847854,VNP14A1 detected fire during gap (28px)
+2125,0/fire_25295951/11,0,2021,fire_25295951,11,2021-07-18,81920,flagged,T1_noise_high,2021/fire_25295951/0,6,2,False,0.2143238335847854,VNP14A1 detected fire during gap (28px)
+2126,0/fire_25295951/12,0,2021,fire_25295951,12,2021-07-19,81920,flagged,T1_noise_high,2021/fire_25295951/0,6,3,False,0.2143238335847854,VNP14A1 detected fire during gap (28px)
+2127,0/fire_25295951/13,0,2021,fire_25295951,13,2021-07-20,81920,flagged,T1_noise_high,2021/fire_25295951/0,6,4,False,0.2143238335847854,VNP14A1 detected fire during gap (28px)
+2128,0/fire_25295951/14,0,2021,fire_25295951,14,2021-07-21,81920,flagged,T1_noise_high,2021/fire_25295951/0,6,5,False,0.2143238335847854,VNP14A1 detected fire during gap (28px)
+2143,0/fire_25295956/17,0,2021,fire_25295956,17,2021-07-21,71680,flagged,T1_noise_high,2021/fire_25295956/0,1,0,True,2.5734474658966064,fire re-emerged at >= pre-gap size (burned through)
+2148,0/fire_25295956/22,0,2021,fire_25295956,22,2021-07-26,71680,flagged,T1_noise_high,2021/fire_25295956/1,1,0,True,0.0517240986227989,VNP14A1 detected fire during gap (8px)
+2180,0/fire_25410444/5,0,2021,fire_25410444,5,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25410444/0,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); established fire (61px) vanished for only 1d; VNP14A1 detected fire during gap (32px)
+2211,0/fire_25410445/6,0,2021,fire_25410445,6,2021-08-04,64512,flagged,T1_noise_high,2021/fire_25410445/0,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); established fire (393px) vanished for only 1d; VNP14A1 detected fire during gap (79px)
+2257,0/fire_25410445/52,0,2021,fire_25410445,52,2021-09-19,64512,flagged,T1_noise_high,2021/fire_25410445/1,2,0,True,1.985119342803955,established fire (618px) vanished for only 2d
+2258,0/fire_25410445/53,0,2021,fire_25410445,53,2021-09-20,64512,flagged,T1_noise_high,2021/fire_25410445/1,2,1,False,1.985119342803955,established fire (618px) vanished for only 2d
+2346,0/fire_25410727/11,0,2021,fire_25410727,11,2021-09-01,73728,flagged,T1_noise_high,2021/fire_25410727/0,3,0,True,0.0,established fire (70px) vanished for only 3d
+2347,0/fire_25410727/12,0,2021,fire_25410727,12,2021-09-02,73728,flagged,T1_noise_high,2021/fire_25410727/0,3,1,False,0.0,established fire (70px) vanished for only 3d
+2348,0/fire_25410727/13,0,2021,fire_25410727,13,2021-09-03,73728,flagged,T1_noise_high,2021/fire_25410727/0,3,2,False,0.0,established fire (70px) vanished for only 3d
+2394,0/fire_25410746/23,0,2021,fire_25410746,23,2021-09-07,73728,flagged,T2_ambiguous,2021/fire_25410746/0,1,0,True,0.0,mixed/insufficient evidence
+2406,0/fire_25410845/14,0,2021,fire_25410845,14,2021-08-21,55296,flagged,T1_noise_high,2021/fire_25410845/1,1,0,True,0.1532879024744033,established fire (136px) vanished for only 1d
+2411,0/fire_25410845/19,0,2021,fire_25410845,19,2021-08-26,55296,flagged,T1_noise_high,2021/fire_25410845/2,1,0,True,0.4285964667797088,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.56 during gap
+2478,0/fire_25410858/50,0,2021,fire_25410858,50,2021-09-18,55296,flagged,T1_noise_high,2021/fire_25410858/0,2,0,True,7.976733207702637,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.42 during gap
+2479,0/fire_25410858/51,0,2021,fire_25410858,51,2021-09-19,55296,flagged,T1_noise_high,2021/fire_25410858/0,2,1,False,7.976733207702637,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.42 during gap
+2488,0/fire_25410883/10,0,2021,fire_25410883,10,2021-08-16,64512,flagged,T1_noise_high,2021/fire_25410883/1,6,0,True,2.377082109451294,VNP14A1 detected fire during gap (14px)
+2489,0/fire_25410883/11,0,2021,fire_25410883,11,2021-08-17,64512,flagged,T1_noise_high,2021/fire_25410883/1,6,1,False,2.377082109451294,VNP14A1 detected fire during gap (14px)
+2490,0/fire_25410883/12,0,2021,fire_25410883,12,2021-08-18,64512,flagged,T1_noise_high,2021/fire_25410883/1,6,2,False,2.377082109451294,VNP14A1 detected fire during gap (14px)
+2491,0/fire_25410883/13,0,2021,fire_25410883,13,2021-08-19,64512,flagged,T1_noise_high,2021/fire_25410883/1,6,3,False,2.377082109451294,VNP14A1 detected fire during gap (14px)
+2492,0/fire_25410883/14,0,2021,fire_25410883,14,2021-08-20,64512,flagged,T1_noise_high,2021/fire_25410883/1,6,4,False,2.377082109451294,VNP14A1 detected fire during gap (14px)
+2493,0/fire_25410883/15,0,2021,fire_25410883,15,2021-08-21,64512,flagged,T1_noise_high,2021/fire_25410883/1,6,5,False,2.377082109451294,VNP14A1 detected fire during gap (14px)
+2497,0/fire_25410883/19,0,2021,fire_25410883,19,2021-08-25,64512,flagged,T1_noise_high,2021/fire_25410883/2,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); established fire (26px) vanished for only 1d; VNP14A1 detected fire during gap (1px)
+2502,0/fire_25410907/7,0,2021,fire_25410907,7,2021-08-16,64512,flagged,T1_noise_high,2021/fire_25410907/0,4,0,True,1.5351608991622925,VNP14A1 detected fire during gap (41px)
+2503,0/fire_25410907/8,0,2021,fire_25410907,8,2021-08-17,64512,flagged,T1_noise_high,2021/fire_25410907/0,4,1,False,1.5351608991622925,VNP14A1 detected fire during gap (41px)
+2504,0/fire_25410907/9,0,2021,fire_25410907,9,2021-08-18,64512,flagged,T1_noise_high,2021/fire_25410907/0,4,2,False,1.5351608991622925,VNP14A1 detected fire during gap (41px)
+2505,0/fire_25410907/10,0,2021,fire_25410907,10,2021-08-19,64512,flagged,T1_noise_high,2021/fire_25410907/0,4,3,False,1.5351608991622925,VNP14A1 detected fire during gap (41px)
+2507,0/fire_25410907/12,0,2021,fire_25410907,12,2021-08-21,64512,flagged,T1_noise_high,2021/fire_25410907/1,2,0,True,1.4392967224121094,fire re-emerged at >= pre-gap size (burned through); established fire (22px) vanished for only 2d
+2508,0/fire_25410907/13,0,2021,fire_25410907,13,2021-08-22,64512,flagged,T1_noise_high,2021/fire_25410907/1,2,1,False,1.4392967224121094,fire re-emerged at >= pre-gap size (burned through); established fire (22px) vanished for only 2d
+2511,0/fire_25410907/16,0,2021,fire_25410907,16,2021-08-25,64512,flagged,T1_noise_high,2021/fire_25410907/2,1,0,True,0.0209756437689065,established fire (36px) vanished for only 1d; VNP14A1 detected fire during gap (1px)
+2514,0/fire_25410907/19,0,2021,fire_25410907,19,2021-08-28,64512,flagged,T1_noise_high,2021/fire_25410907/3,2,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); established fire (29px) vanished for only 2d; VNP14A1 detected fire during gap (1px)
+2515,0/fire_25410907/20,0,2021,fire_25410907,20,2021-08-29,64512,flagged,T1_noise_high,2021/fire_25410907/3,2,1,False,0.0,fire re-emerged at >= pre-gap size (burned through); established fire (29px) vanished for only 2d; VNP14A1 detected fire during gap (1px)
+2523,0/fire_25410960/5,0,2021,fire_25410960,5,2021-08-21,64512,flagged,T1_noise_high,2021/fire_25410960/1,2,0,True,1.8803297281265257,fire re-emerged at >= pre-gap size (burned through); established fire (22px) vanished for only 2d
+2524,0/fire_25410960/6,0,2021,fire_25410960,6,2021-08-22,64512,flagged,T1_noise_high,2021/fire_25410960/1,2,1,False,1.8803297281265257,fire re-emerged at >= pre-gap size (burned through); established fire (22px) vanished for only 2d
+2577,0/fire_25410996/5,0,2021,fire_25410996,5,2021-08-04,55296,flagged,T1_noise_high,2021/fire_25410996/0,1,0,True,0.0112883718684315,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px)
+2626,0/fire_25411006/28,0,2021,fire_25411006,28,2021-09-19,64512,flagged,T1_noise_high,2021/fire_25411006/1,2,0,True,3.352118730545044,established fire (982px) vanished for only 2d; VNP14A1 QA cloud fraction 0.46 during gap
+2627,0/fire_25411006/29,0,2021,fire_25411006,29,2021-09-20,64512,flagged,T1_noise_high,2021/fire_25411006/1,2,1,False,3.352118730545044,established fire (982px) vanished for only 2d; VNP14A1 QA cloud fraction 0.46 during gap
+2636,0/fire_25411006/38,0,2021,fire_25411006,38,2021-09-29,64512,flagged,T1_noise_high,2021/fire_25411006/2,1,0,True,0.0001970302109839,established fire (264px) vanished for only 1d
+2647,0/fire_25411013/7,0,2021,fire_25411013,7,2021-08-25,64512,flagged,T1_noise_high,2021/fire_25411013/1,1,0,True,0.0,established fire (21px) vanished for only 1d
+2672,0/fire_25411013/32,0,2021,fire_25411013,32,2021-09-19,64512,flagged,T1_noise_high,2021/fire_25411013/2,2,0,True,3.0744054317474365,established fire (982px) vanished for only 2d; VNP14A1 QA cloud fraction 0.43 during gap
+2673,0/fire_25411013/33,0,2021,fire_25411013,33,2021-09-20,64512,flagged,T1_noise_high,2021/fire_25411013/2,2,1,False,3.0744054317474365,established fire (982px) vanished for only 2d; VNP14A1 QA cloud fraction 0.43 during gap
+2682,0/fire_25411013/42,0,2021,fire_25411013,42,2021-09-29,64512,flagged,T1_noise_high,2021/fire_25411013/3,1,0,True,0.0017350158886983,established fire (264px) vanished for only 1d
+2708,0/fire_25411029/21,0,2021,fire_25411029,21,2021-08-21,64512,flagged,T2_ambiguous,2021/fire_25411029/0,3,0,True,0.0,mixed/insufficient evidence
+2709,0/fire_25411029/22,0,2021,fire_25411029,22,2021-08-22,64512,flagged,T2_ambiguous,2021/fire_25411029/0,3,1,False,0.0,mixed/insufficient evidence
+2710,0/fire_25411029/23,0,2021,fire_25411029,23,2021-08-23,64512,flagged,T2_ambiguous,2021/fire_25411029/0,3,2,False,0.0,mixed/insufficient evidence
+2767,0/fire_25411093/37,0,2021,fire_25411093,37,2021-09-10,55296,flagged,T1_noise_high,2021/fire_25411093/0,1,0,True,1.9195315837860107,established fire (556px) vanished for only 1d; VNP14A1 QA cloud fraction 0.42 during gap
+2818,0/fire_25411134/19,0,2021,fire_25411134,19,2021-08-26,64512,flagged,T1_noise_high,2021/fire_25411134/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+2820,0/fire_25411134/21,0,2021,fire_25411134,21,2021-08-28,64512,flagged,T1_noise_high,2021/fire_25411134/2,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+2827,0/fire_25411738/7,0,2021,fire_25411738,7,2021-08-07,55296,flagged,T1_noise_high,2021/fire_25411738/2,1,0,True,0.2553102374076843,established fire (392px) vanished for only 1d; VNP14A1 QA cloud fraction 0.60 during gap
+2841,0/fire_25411738/21,0,2021,fire_25411738,21,2021-08-21,55296,flagged,T1_noise_high,2021/fire_25411738/3,2,0,True,1.2032734155654907,established fire (100px) vanished for only 2d; VNP14A1 QA cloud fraction 0.37 during gap
+2842,0/fire_25411738/22,0,2021,fire_25411738,22,2021-08-22,55296,flagged,T1_noise_high,2021/fire_25411738/3,2,1,False,1.2032734155654907,established fire (100px) vanished for only 2d; VNP14A1 QA cloud fraction 0.37 during gap
+2844,0/fire_25411738/24,0,2021,fire_25411738,24,2021-08-24,55296,flagged,T1_noise_high,2021/fire_25411738/4,2,0,True,0.0652988776564598,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px)
+2845,0/fire_25411738/25,0,2021,fire_25411738,25,2021-08-25,55296,flagged,T1_noise_high,2021/fire_25411738/4,2,1,False,0.0652988776564598,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px)
+2847,0/fire_25411738/27,0,2021,fire_25411738,27,2021-08-27,55296,flagged,T1_noise_high,2021/fire_25411738/5,2,0,True,0.055935300886631,VNP14A1 detected fire during gap (6px)
+2848,0/fire_25411738/28,0,2021,fire_25411738,28,2021-08-28,55296,flagged,T1_noise_high,2021/fire_25411738/5,2,1,False,0.055935300886631,VNP14A1 detected fire during gap (6px)
+2851,0/fire_25411739/6,0,2021,fire_25411739,6,2021-08-09,55296,flagged,T1_noise_high,2021/fire_25411739/1,2,0,True,0.0291227307170629,established fire (86px) vanished for only 2d; VNP14A1 detected fire during gap (21px)
+2852,0/fire_25411739/7,0,2021,fire_25411739,7,2021-08-10,55296,flagged,T1_noise_high,2021/fire_25411739/1,2,1,False,0.0291227307170629,established fire (86px) vanished for only 2d; VNP14A1 detected fire during gap (21px)
+2869,0/fire_25411748/12,0,2021,fire_25411748,12,2021-08-21,55296,flagged,T1_noise_high,2021/fire_25411748/0,1,0,True,1.1890195608139038,established fire (224px) vanished for only 1d; VNP14A1 QA cloud fraction 0.58 during gap
+2888,0/fire_25411777/21,0,2021,fire_25411777,21,2021-08-21,55296,flagged,T1_noise_high,2021/fire_25411777/2,1,0,True,1.1110594272613523,established fire (189px) vanished for only 1d; VNP14A1 QA cloud fraction 0.54 during gap
+2898,0/fire_25411795/13,0,2021,fire_25411795,13,2021-08-21,55296,flagged,T1_noise_high,2021/fire_25411795/0,2,0,True,1.2265255451202393,VNP14A1 QA cloud fraction 0.37 during gap
+2899,0/fire_25411795/14,0,2021,fire_25411795,14,2021-08-22,55296,flagged,T1_noise_high,2021/fire_25411795/0,2,1,False,1.2265255451202393,VNP14A1 QA cloud fraction 0.37 during gap
+2901,0/fire_25411795/16,0,2021,fire_25411795,16,2021-08-24,55296,flagged,T1_noise_high,2021/fire_25411795/1,1,0,True,0.0574373751878738,fire re-emerged at >= pre-gap size (burned through)
+2918,0/fire_25411821/5,0,2021,fire_25411821,5,2021-08-04,55296,flagged,T1_noise_high,2021/fire_25411821/0,4,3,False,0.8128806352615356,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (74px)
+2924,0/fire_25411821/11,0,2021,fire_25411821,11,2021-08-10,55296,flagged,T1_noise_high,2021/fire_25411821/1,1,0,True,0.0,established fire (89px) vanished for only 1d; VNP14A1 detected fire during gap (5px)
+2935,0/fire_25411825/6,0,2021,fire_25411825,6,2021-08-15,71680,flagged,T1_noise_high,2021/fire_25411825/0,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+2957,0/fire_25411827/7,0,2021,fire_25411827,7,2021-08-17,55296,flagged,T1_noise_high,2021/fire_25411827/0,1,0,True,5.572065353393555,established fire (320px) vanished for only 1d; VNP14A1 detected fire during gap (8px); VNP14A1 QA cloud fraction 0.47 during gap
+2961,0/fire_25411827/11,0,2021,fire_25411827,11,2021-08-21,55296,flagged,T1_noise_high,2021/fire_25411827/1,1,0,True,1.8965857028961184,VNP14A1 QA cloud fraction 0.46 during gap
+2977,0/fire_25411889/12,0,2021,fire_25411889,12,2021-08-16,81920,flagged,T1_noise_high,2021/fire_25411889/0,1,0,True,0.3601432740688324,fire re-emerged at >= pre-gap size (burned through)
+2993,0/fire_25411893/17,0,2021,fire_25411893,17,2021-09-12,71680,flagged,T1_noise_high,2021/fire_25411893/0,1,0,True,0.0229129157960414,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+2999,0/fire_25411896/6,0,2021,fire_25411896,6,2021-08-12,81920,flagged,T1_noise_high,2021/fire_25411896/1,3,0,True,0.0,established fire (41px) vanished for only 3d; VNP14A1 detected fire during gap (49px)
+3000,0/fire_25411896/7,0,2021,fire_25411896,7,2021-08-13,81920,flagged,T1_noise_high,2021/fire_25411896/1,3,1,False,0.0,established fire (41px) vanished for only 3d; VNP14A1 detected fire during gap (49px)
+3001,0/fire_25411896/8,0,2021,fire_25411896,8,2021-08-14,81920,flagged,T1_noise_high,2021/fire_25411896/1,3,2,False,0.0,established fire (41px) vanished for only 3d; VNP14A1 detected fire during gap (49px)
+3003,0/fire_25411896/10,0,2021,fire_25411896,10,2021-08-16,81920,flagged,T1_noise_high,2021/fire_25411896/2,1,0,True,0.4110844135284424,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px)
+3010,0/fire_25411897/10,0,2021,fire_25411897,10,2021-08-16,81920,flagged,T1_noise_high,2021/fire_25411897/0,1,0,True,0.3496437668800354,fire re-emerged at >= pre-gap size (burned through)
+3036,0/fire_25411910/6,0,2021,fire_25411910,6,2021-08-10,81920,flagged,T1_noise_high,2021/fire_25411910/1,1,0,True,0.044399220496416,established fire (20px) vanished for only 1d; VNP14A1 detected fire during gap (10px)
+3039,0/fire_25411910/9,0,2021,fire_25411910,9,2021-08-13,81920,flagged,T1_noise_high,2021/fire_25411910/2,2,0,True,0.0,VNP14A1 detected fire during gap (11px)
+3040,0/fire_25411910/10,0,2021,fire_25411910,10,2021-08-14,81920,flagged,T1_noise_high,2021/fire_25411910/2,2,1,False,0.0,VNP14A1 detected fire during gap (11px)
+3057,0/fire_25411915/19,0,2021,fire_25411915,19,2021-08-19,81920,flagged,T1_noise_high,2021/fire_25411915/0,4,0,True,6.737727642059326,VNP14A1 QA cloud fraction 0.33 during gap
+3058,0/fire_25411915/20,0,2021,fire_25411915,20,2021-08-20,81920,flagged,T1_noise_high,2021/fire_25411915/0,4,1,False,6.737727642059326,VNP14A1 QA cloud fraction 0.33 during gap
+3059,0/fire_25411915/21,0,2021,fire_25411915,21,2021-08-21,81920,flagged,T1_noise_high,2021/fire_25411915/0,4,2,False,6.737727642059326,VNP14A1 QA cloud fraction 0.33 during gap
+3060,0/fire_25411915/22,0,2021,fire_25411915,22,2021-08-22,81920,flagged,T1_noise_high,2021/fire_25411915/0,4,3,False,6.737727642059326,VNP14A1 QA cloud fraction 0.33 during gap
+3071,0/fire_25411925/9,0,2021,fire_25411925,9,2021-08-09,92160,flagged,T1_noise_high,2021/fire_25411925/0,2,0,True,0.154145061969757,established fire (50px) vanished for only 2d
+3072,0/fire_25411925/10,0,2021,fire_25411925,10,2021-08-10,92160,flagged,T1_noise_high,2021/fire_25411925/0,2,1,False,0.154145061969757,established fire (50px) vanished for only 2d
+3081,0/fire_25547912/9,0,2021,fire_25547912,9,2021-09-10,64512,flagged,T1_noise_high,2021/fire_25547912/1,1,0,True,5.7017903327941895,established fire (569px) vanished for only 1d
+3096,0/fire_25547988/11,0,2021,fire_25547988,11,2021-09-27,64512,flagged,T1_noise_high,2021/fire_25547988/1,2,0,True,1.642953634262085,established fire (45px) vanished for only 2d; VNP14A1 detected fire during gap (2px)
+3097,0/fire_25547988/12,0,2021,fire_25547988,12,2021-09-28,64512,flagged,T1_noise_high,2021/fire_25547988/1,2,1,False,1.642953634262085,established fire (45px) vanished for only 2d; VNP14A1 detected fire during gap (2px)
+3100,0/fire_25547988/15,0,2021,fire_25547988,15,2021-10-01,64512,flagged,T1_noise_high,2021/fire_25547988/2,2,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (2px)
+3101,0/fire_25547988/16,0,2021,fire_25547988,16,2021-10-02,64512,flagged,T1_noise_high,2021/fire_25547988/2,2,1,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (2px)
+3162,0/fire_25548074/5,0,2021,fire_25548074,5,2021-09-07,64512,flagged,T2_ambiguous,2021/fire_25548074/0,1,0,True,0.0,mixed/insufficient evidence
+3193,0/fire_25548074/36,0,2021,fire_25548074,36,2021-10-08,64512,flagged,T1_noise_high,2021/fire_25548074/1,2,0,True,0.3501113951206207,established fire (56px) vanished for only 2d
+3194,0/fire_25548074/37,0,2021,fire_25548074,37,2021-10-09,64512,flagged,T1_noise_high,2021/fire_25548074/1,2,1,False,0.3501113951206207,established fire (56px) vanished for only 2d
+3220,0/fire_25548269/10,0,2021,fire_25548269,10,2021-09-19,64512,flagged,T1_noise_high,2021/fire_25548269/1,5,0,True,3.514078617095948,VNP14A1 detected fire during gap (8px)
+3221,0/fire_25548269/11,0,2021,fire_25548269,11,2021-09-20,64512,flagged,T1_noise_high,2021/fire_25548269/1,5,1,False,3.514078617095948,VNP14A1 detected fire during gap (8px)
+3222,0/fire_25548269/12,0,2021,fire_25548269,12,2021-09-21,64512,flagged,T1_noise_high,2021/fire_25548269/1,5,2,False,3.514078617095948,VNP14A1 detected fire during gap (8px)
+3223,0/fire_25548269/13,0,2021,fire_25548269,13,2021-09-22,64512,flagged,T1_noise_high,2021/fire_25548269/1,5,3,False,3.514078617095948,VNP14A1 detected fire during gap (8px)
+3224,0/fire_25548269/14,0,2021,fire_25548269,14,2021-09-23,64512,flagged,T1_noise_high,2021/fire_25548269/1,5,4,False,3.514078617095948,VNP14A1 detected fire during gap (8px)
+3229,0/fire_25548269/19,0,2021,fire_25548269,19,2021-09-28,64512,flagged,T1_noise_high,2021/fire_25548269/2,2,0,True,3.157815456390381,established fire (57px) vanished for only 2d
+3230,0/fire_25548269/20,0,2021,fire_25548269,20,2021-09-29,64512,flagged,T1_noise_high,2021/fire_25548269/2,2,1,False,3.157815456390381,established fire (57px) vanished for only 2d
+3253,0/fire_25548658/8,0,2021,fire_25548658,8,2021-09-20,71680,flagged,T1_noise_high,2021/fire_25548658/0,1,0,True,0.3345724046230316,fire re-emerged at >= pre-gap size (burned through)
+3308,0/fire_25639315/5,0,2021,fire_25639315,5,2021-10-22,81920,flagged,T1_noise_high,2021/fire_25639315/1,10,1,False,2.03298568725586,fire re-emerged at >= pre-gap size (burned through)
+3309,0/fire_25639315/6,0,2021,fire_25639315,6,2021-10-23,81920,flagged,T1_noise_high,2021/fire_25639315/1,10,2,False,2.03298568725586,fire re-emerged at >= pre-gap size (burned through)
+3310,0/fire_25639315/7,0,2021,fire_25639315,7,2021-10-24,81920,flagged,T1_noise_high,2021/fire_25639315/1,10,3,False,2.03298568725586,fire re-emerged at >= pre-gap size (burned through)
+3311,0/fire_25639315/8,0,2021,fire_25639315,8,2021-10-25,81920,flagged,T1_noise_high,2021/fire_25639315/1,10,4,False,2.03298568725586,fire re-emerged at >= pre-gap size (burned through)
+3312,0/fire_25639315/9,0,2021,fire_25639315,9,2021-10-26,81920,flagged,T1_noise_high,2021/fire_25639315/1,10,5,False,2.03298568725586,fire re-emerged at >= pre-gap size (burned through)
+3313,0/fire_25639315/10,0,2021,fire_25639315,10,2021-10-27,81920,flagged,T1_noise_high,2021/fire_25639315/1,10,6,False,2.03298568725586,fire re-emerged at >= pre-gap size (burned through)
+3314,0/fire_25639315/11,0,2021,fire_25639315,11,2021-10-28,81920,flagged,T1_noise_high,2021/fire_25639315/1,10,7,False,2.03298568725586,fire re-emerged at >= pre-gap size (burned through)
+3315,0/fire_25639315/12,0,2021,fire_25639315,12,2021-10-29,81920,flagged,T1_noise_high,2021/fire_25639315/1,10,8,False,2.03298568725586,fire re-emerged at >= pre-gap size (burned through)
+3316,0/fire_25639315/13,0,2021,fire_25639315,13,2021-10-30,81920,flagged,T1_noise_high,2021/fire_25639315/1,10,9,False,2.03298568725586,fire re-emerged at >= pre-gap size (burned through)
+3329,0/fire_25639646/8,0,2021,fire_25639646,8,2021-10-06,71680,flagged,T1_noise_high,2021/fire_25639646/0,1,0,True,0.1952338814735412,established fire (263px) vanished for only 1d; VNP14A1 QA cloud fraction 0.65 during gap
+3337,7/fire_21458798/5,7,2018,fire_21458798,5,2018-01-06,64512,flagged,T1_noise_high,2018/fire_21458798/0,5,4,False,1.212140440940857,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.36 during gap
+3339,7/fire_21458798/7,7,2018,fire_21458798,7,2018-01-08,64512,flagged,T1_noise_high,2018/fire_21458798/1,2,0,True,13.36145305633545,VNP14A1 QA cloud fraction 0.90 during gap
+3340,7/fire_21458798/8,7,2018,fire_21458798,8,2018-01-09,64512,flagged,T1_noise_high,2018/fire_21458798/1,2,1,False,13.36145305633545,VNP14A1 QA cloud fraction 0.90 during gap
+3352,7/fire_21458806/5,7,2018,fire_21458806,5,2018-01-17,64512,flagged,T1_noise_high,2018/fire_21458806/1,3,1,False,0.6579244136810303,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+3353,7/fire_21458806/6,7,2018,fire_21458806,6,2018-01-18,64512,flagged,T1_noise_high,2018/fire_21458806/1,3,2,False,0.6579244136810303,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+3358,7/fire_21458806/11,7,2018,fire_21458806,11,2018-01-23,64512,flagged,T1_noise_high,2018/fire_21458806/2,2,0,True,1.6142820119857788,fire re-emerged at >= pre-gap size (burned through)
+3359,7/fire_21458806/12,7,2018,fire_21458806,12,2018-01-24,64512,flagged,T1_noise_high,2018/fire_21458806/2,2,1,False,1.6142820119857788,fire re-emerged at >= pre-gap size (burned through)
+3364,7/fire_21458806/17,7,2018,fire_21458806,17,2018-01-29,64512,flagged,T1_noise_high,2018/fire_21458806/3,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+3366,7/fire_21458836/5,7,2018,fire_21458836,5,2018-01-03,64512,flagged,T1_noise_high,2018/fire_21458836/1,7,1,False,2.1591944694519043,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.42 during gap
+3367,7/fire_21458836/6,7,2018,fire_21458836,6,2018-01-04,64512,flagged,T1_noise_high,2018/fire_21458836/1,7,2,False,2.1591944694519043,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.42 during gap
+3368,7/fire_21458836/7,7,2018,fire_21458836,7,2018-01-05,64512,flagged,T1_noise_high,2018/fire_21458836/1,7,3,False,2.1591944694519043,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.42 during gap
+3369,7/fire_21458836/8,7,2018,fire_21458836,8,2018-01-06,64512,flagged,T1_noise_high,2018/fire_21458836/1,7,4,False,2.1591944694519043,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.42 during gap
+3370,7/fire_21458836/9,7,2018,fire_21458836,9,2018-01-07,64512,flagged,T1_noise_high,2018/fire_21458836/1,7,5,False,2.1591944694519043,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.42 during gap
+3371,7/fire_21458836/10,7,2018,fire_21458836,10,2018-01-08,64512,flagged,T1_noise_high,2018/fire_21458836/1,7,6,False,2.1591944694519043,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.42 during gap
+3376,7/fire_21458836/15,7,2018,fire_21458836,15,2018-01-13,64512,flagged,T1_noise_high,2018/fire_21458836/2,7,0,True,0.6967273354530334,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+3377,7/fire_21458836/16,7,2018,fire_21458836,16,2018-01-14,64512,flagged,T1_noise_high,2018/fire_21458836/2,7,1,False,0.6967273354530334,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+3378,7/fire_21458836/17,7,2018,fire_21458836,17,2018-01-15,64512,flagged,T1_noise_high,2018/fire_21458836/2,7,2,False,0.6967273354530334,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+3379,7/fire_21458836/18,7,2018,fire_21458836,18,2018-01-16,64512,flagged,T1_noise_high,2018/fire_21458836/2,7,3,False,0.6967273354530334,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+3380,7/fire_21458836/19,7,2018,fire_21458836,19,2018-01-17,64512,flagged,T1_noise_high,2018/fire_21458836/2,7,4,False,0.6967273354530334,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+3381,7/fire_21458836/20,7,2018,fire_21458836,20,2018-01-18,64512,flagged,T1_noise_high,2018/fire_21458836/2,7,5,False,0.6967273354530334,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+3382,7/fire_21458836/21,7,2018,fire_21458836,21,2018-01-19,64512,flagged,T1_noise_high,2018/fire_21458836/2,7,6,False,0.6967273354530334,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+3385,7/fire_21458836/24,7,2018,fire_21458836,24,2018-01-22,64512,flagged,T1_noise_high,2018/fire_21458836/3,3,0,True,0.5287529826164246,established fire (53px) vanished for only 3d; VNP14A1 detected fire during gap (2px)
+3386,7/fire_21458836/25,7,2018,fire_21458836,25,2018-01-23,64512,flagged,T1_noise_high,2018/fire_21458836/3,3,1,False,0.5287529826164246,established fire (53px) vanished for only 3d; VNP14A1 detected fire during gap (2px)
+3387,7/fire_21458836/26,7,2018,fire_21458836,26,2018-01-24,64512,flagged,T1_noise_high,2018/fire_21458836/3,3,2,False,0.5287529826164246,established fire (53px) vanished for only 3d; VNP14A1 detected fire during gap (2px)
+3391,7/fire_21458836/30,7,2018,fire_21458836,30,2018-01-28,64512,flagged,T1_noise_high,2018/fire_21458836/4,3,0,True,0.0,established fire (33px) vanished for only 3d
+3392,7/fire_21458836/31,7,2018,fire_21458836,31,2018-01-29,64512,flagged,T1_noise_high,2018/fire_21458836/4,3,1,False,0.0,established fire (33px) vanished for only 3d
+3393,7/fire_21458836/32,7,2018,fire_21458836,32,2018-01-30,64512,flagged,T1_noise_high,2018/fire_21458836/4,3,2,False,0.0,established fire (33px) vanished for only 3d
+3397,7/fire_21458848/6,7,2018,fire_21458848,6,2018-01-27,81920,flagged,T1_noise_high,2018/fire_21458848/0,2,0,True,0.0014667977811768,VNP14A1 detected fire during gap (1px)
+3398,7/fire_21458848/7,7,2018,fire_21458848,7,2018-01-28,81920,flagged,T1_noise_high,2018/fire_21458848/0,2,1,False,0.0014667977811768,VNP14A1 detected fire during gap (1px)
+3406,7/fire_21459234/5,7,2018,fire_21459234,5,2018-01-27,81920,flagged,T1_noise_high,2018/fire_21459234/0,5,1,False,0.0048607997596263,VNP14A1 detected fire during gap (1px)
+3407,7/fire_21459234/6,7,2018,fire_21459234,6,2018-01-28,81920,flagged,T1_noise_high,2018/fire_21459234/0,5,2,False,0.0048607997596263,VNP14A1 detected fire during gap (1px)
+3408,7/fire_21459234/7,7,2018,fire_21459234,7,2018-01-29,81920,flagged,T1_noise_high,2018/fire_21459234/0,5,3,False,0.0048607997596263,VNP14A1 detected fire during gap (1px)
+3409,7/fire_21459234/8,7,2018,fire_21459234,8,2018-01-30,81920,flagged,T1_noise_high,2018/fire_21459234/0,5,4,False,0.0048607997596263,VNP14A1 detected fire during gap (1px)
+3415,7/fire_21459239/5,7,2018,fire_21459239,5,2018-01-29,81920,flagged,T1_noise_high,2018/fire_21459239/0,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+3421,7/fire_21459239/11,7,2018,fire_21459239,11,2018-02-04,81920,flagged,T1_noise_high,2018/fire_21459239/1,2,0,True,0.02810013666749,fire re-emerged at >= pre-gap size (burned through)
+3422,7/fire_21459239/12,7,2018,fire_21459239,12,2018-02-05,81920,flagged,T1_noise_high,2018/fire_21459239/1,2,1,False,0.02810013666749,fire re-emerged at >= pre-gap size (burned through)
+3426,7/fire_21459242/6,7,2018,fire_21459242,6,2018-01-29,81920,flagged,T1_noise_high,2018/fire_21459242/0,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+3432,7/fire_21459242/12,7,2018,fire_21459242,12,2018-02-04,81920,flagged,T1_noise_high,2018/fire_21459242/1,2,0,True,0.031970165669918,fire re-emerged at >= pre-gap size (burned through)
+3433,7/fire_21459242/13,7,2018,fire_21459242,13,2018-02-05,81920,flagged,T1_noise_high,2018/fire_21459242/1,2,1,False,0.031970165669918,fire re-emerged at >= pre-gap size (burned through)
+3436,7/fire_21459249/5,7,2018,fire_21459249,5,2018-01-24,81920,flagged,T1_noise_high,2018/fire_21459249/0,10,4,False,1.1223204135894775,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+3437,7/fire_21459249/6,7,2018,fire_21459249,6,2018-01-25,81920,flagged,T1_noise_high,2018/fire_21459249/0,10,5,False,1.1223204135894775,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+3438,7/fire_21459249/7,7,2018,fire_21459249,7,2018-01-26,81920,flagged,T1_noise_high,2018/fire_21459249/0,10,6,False,1.1223204135894775,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+3439,7/fire_21459249/8,7,2018,fire_21459249,8,2018-01-27,81920,flagged,T1_noise_high,2018/fire_21459249/0,10,7,False,1.1223204135894775,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+3440,7/fire_21459249/9,7,2018,fire_21459249,9,2018-01-28,81920,flagged,T1_noise_high,2018/fire_21459249/0,10,8,False,1.1223204135894775,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+3441,7/fire_21459249/10,7,2018,fire_21459249,10,2018-01-29,81920,flagged,T1_noise_high,2018/fire_21459249/0,10,9,False,1.1223204135894775,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+3447,7/fire_21459249/16,7,2018,fire_21459249,16,2018-02-04,81920,flagged,T1_noise_high,2018/fire_21459249/1,2,0,True,0.0031057582236826,fire re-emerged at >= pre-gap size (burned through)
+3448,7/fire_21459249/17,7,2018,fire_21459249,17,2018-02-05,81920,flagged,T1_noise_high,2018/fire_21459249/1,2,1,False,0.0031057582236826,fire re-emerged at >= pre-gap size (burned through)
+3452,7/fire_21459253/6,7,2018,fire_21459253,6,2018-01-27,92160,flagged,T1_noise_high,2018/fire_21459253/0,2,0,True,0.0024421734269708,VNP14A1 detected fire during gap (1px)
+3453,7/fire_21459253/7,7,2018,fire_21459253,7,2018-01-28,92160,flagged,T1_noise_high,2018/fire_21459253/0,2,1,False,0.0024421734269708,VNP14A1 detected fire during gap (1px)
+3499,7/fire_21688910/9,7,2018,fire_21688910,9,2018-05-02,81920,flagged,T1_noise_high,2018/fire_21688910/1,2,0,True,2.167680025100708,established fire (143px) vanished for only 2d
+3500,7/fire_21688910/10,7,2018,fire_21688910,10,2018-05-03,81920,flagged,T1_noise_high,2018/fire_21688910/1,2,1,False,2.167680025100708,established fire (143px) vanished for only 2d
+3503,7/fire_21688910/13,7,2018,fire_21688910,13,2018-05-06,81920,flagged,T2_ambiguous,2018/fire_21688910/2,5,0,True,0.00239058281295,mixed/insufficient evidence
+3504,7/fire_21688910/14,7,2018,fire_21688910,14,2018-05-07,81920,flagged,T2_ambiguous,2018/fire_21688910/2,5,1,False,0.00239058281295,mixed/insufficient evidence
+3505,7/fire_21688910/15,7,2018,fire_21688910,15,2018-05-08,81920,flagged,T2_ambiguous,2018/fire_21688910/2,5,2,False,0.00239058281295,mixed/insufficient evidence
+3506,7/fire_21688910/16,7,2018,fire_21688910,16,2018-05-09,81920,flagged,T2_ambiguous,2018/fire_21688910/2,5,3,False,0.00239058281295,mixed/insufficient evidence
+3507,7/fire_21688910/17,7,2018,fire_21688910,17,2018-05-10,81920,flagged,T2_ambiguous,2018/fire_21688910/2,5,4,False,0.00239058281295,mixed/insufficient evidence
+3528,7/fire_21688916/24,7,2018,fire_21688916,24,2018-05-01,92160,flagged,T1_noise_high,2018/fire_21688916/0,8,0,True,0.3323183059692383,VNP14A1 detected fire during gap (18px)
+3529,7/fire_21688916/25,7,2018,fire_21688916,25,2018-05-02,92160,flagged,T1_noise_high,2018/fire_21688916/0,8,1,False,0.3323183059692383,VNP14A1 detected fire during gap (18px)
+3530,7/fire_21688916/26,7,2018,fire_21688916,26,2018-05-03,92160,flagged,T1_noise_high,2018/fire_21688916/0,8,2,False,0.3323183059692383,VNP14A1 detected fire during gap (18px)
+3531,7/fire_21688916/27,7,2018,fire_21688916,27,2018-05-04,92160,flagged,T1_noise_high,2018/fire_21688916/0,8,3,False,0.3323183059692383,VNP14A1 detected fire during gap (18px)
+3532,7/fire_21688916/28,7,2018,fire_21688916,28,2018-05-05,92160,flagged,T1_noise_high,2018/fire_21688916/0,8,4,False,0.3323183059692383,VNP14A1 detected fire during gap (18px)
+3533,7/fire_21688916/29,7,2018,fire_21688916,29,2018-05-06,92160,flagged,T1_noise_high,2018/fire_21688916/0,8,5,False,0.3323183059692383,VNP14A1 detected fire during gap (18px)
+3534,7/fire_21688916/30,7,2018,fire_21688916,30,2018-05-07,92160,flagged,T1_noise_high,2018/fire_21688916/0,8,6,False,0.3323183059692383,VNP14A1 detected fire during gap (18px)
+3535,7/fire_21688916/31,7,2018,fire_21688916,31,2018-05-08,92160,flagged,T1_noise_high,2018/fire_21688916/0,8,7,False,0.3323183059692383,VNP14A1 detected fire during gap (18px)
+3542,7/fire_21690064/10,7,2018,fire_21690064,10,2018-04-27,55296,flagged,T1_noise_high,2018/fire_21690064/0,5,0,True,3.3301587104797363,VNP14A1 detected fire during gap (1px)
+3543,7/fire_21690064/11,7,2018,fire_21690064,11,2018-04-28,55296,flagged,T1_noise_high,2018/fire_21690064/0,5,1,False,3.3301587104797363,VNP14A1 detected fire during gap (1px)
+3544,7/fire_21690064/12,7,2018,fire_21690064,12,2018-04-29,55296,flagged,T1_noise_high,2018/fire_21690064/0,5,2,False,3.3301587104797363,VNP14A1 detected fire during gap (1px)
+3545,7/fire_21690064/13,7,2018,fire_21690064,13,2018-04-30,55296,flagged,T1_noise_high,2018/fire_21690064/0,5,3,False,3.3301587104797363,VNP14A1 detected fire during gap (1px)
+3546,7/fire_21690064/14,7,2018,fire_21690064,14,2018-05-01,55296,flagged,T1_noise_high,2018/fire_21690064/0,5,4,False,3.3301587104797363,VNP14A1 detected fire during gap (1px)
+3550,7/fire_21690064/18,7,2018,fire_21690064,18,2018-05-05,55296,flagged,T1_noise_high,2018/fire_21690064/1,5,0,True,0.2987953722476959,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (7px)
+3551,7/fire_21690064/19,7,2018,fire_21690064,19,2018-05-06,55296,flagged,T1_noise_high,2018/fire_21690064/1,5,1,False,0.2987953722476959,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (7px)
+3552,7/fire_21690064/20,7,2018,fire_21690064,20,2018-05-07,55296,flagged,T1_noise_high,2018/fire_21690064/1,5,2,False,0.2987953722476959,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (7px)
+3553,7/fire_21690064/21,7,2018,fire_21690064,21,2018-05-08,55296,flagged,T1_noise_high,2018/fire_21690064/1,5,3,False,0.2987953722476959,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (7px)
+3554,7/fire_21690064/22,7,2018,fire_21690064,22,2018-05-09,55296,flagged,T1_noise_high,2018/fire_21690064/1,5,4,False,0.2987953722476959,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (7px)
+3556,7/fire_21690064/24,7,2018,fire_21690064,24,2018-05-11,55296,flagged,T1_noise_high,2018/fire_21690064/2,4,0,True,0.0106948083266615,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (11px)
+3557,7/fire_21690064/25,7,2018,fire_21690064,25,2018-05-12,55296,flagged,T1_noise_high,2018/fire_21690064/2,4,1,False,0.0106948083266615,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (11px)
+3558,7/fire_21690064/26,7,2018,fire_21690064,26,2018-05-13,55296,flagged,T1_noise_high,2018/fire_21690064/2,4,2,False,0.0106948083266615,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (11px)
+3559,7/fire_21690064/27,7,2018,fire_21690064,27,2018-05-14,55296,flagged,T1_noise_high,2018/fire_21690064/2,4,3,False,0.0106948083266615,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (11px)
+3561,7/fire_21690064/29,7,2018,fire_21690064,29,2018-05-16,55296,flagged,T2_ambiguous,2018/fire_21690064/3,3,0,True,1.7698959112167358,mixed/insufficient evidence
+3562,7/fire_21690064/30,7,2018,fire_21690064,30,2018-05-17,55296,flagged,T2_ambiguous,2018/fire_21690064/3,3,1,False,1.7698959112167358,mixed/insufficient evidence
+3563,7/fire_21690064/31,7,2018,fire_21690064,31,2018-05-18,55296,flagged,T2_ambiguous,2018/fire_21690064/3,3,2,False,1.7698959112167358,mixed/insufficient evidence
+3565,7/fire_21690064/33,7,2018,fire_21690064,33,2018-05-20,55296,flagged,T1_noise_high,2018/fire_21690064/4,2,0,True,0.6502155065536499,fire re-emerged at >= pre-gap size (burned through)
+3566,7/fire_21690064/34,7,2018,fire_21690064,34,2018-05-21,55296,flagged,T1_noise_high,2018/fire_21690064/4,2,1,False,0.6502155065536499,fire re-emerged at >= pre-gap size (burned through)
+3584,7/fire_21690073/7,7,2018,fire_21690073,7,2018-04-20,92160,flagged,T2_ambiguous,2018/fire_21690073/1,8,0,True,1.3463679552078247,mixed/insufficient evidence
+3585,7/fire_21690073/8,7,2018,fire_21690073,8,2018-04-21,92160,flagged,T2_ambiguous,2018/fire_21690073/1,8,1,False,1.3463679552078247,mixed/insufficient evidence
+3586,7/fire_21690073/9,7,2018,fire_21690073,9,2018-04-22,92160,flagged,T2_ambiguous,2018/fire_21690073/1,8,2,False,1.3463679552078247,mixed/insufficient evidence
+3587,7/fire_21690073/10,7,2018,fire_21690073,10,2018-04-23,92160,flagged,T2_ambiguous,2018/fire_21690073/1,8,3,False,1.3463679552078247,mixed/insufficient evidence
+3588,7/fire_21690073/11,7,2018,fire_21690073,11,2018-04-24,92160,flagged,T2_ambiguous,2018/fire_21690073/1,8,4,False,1.3463679552078247,mixed/insufficient evidence
+3589,7/fire_21690073/12,7,2018,fire_21690073,12,2018-04-25,92160,flagged,T2_ambiguous,2018/fire_21690073/1,8,5,False,1.3463679552078247,mixed/insufficient evidence
+3590,7/fire_21690073/13,7,2018,fire_21690073,13,2018-04-26,92160,flagged,T2_ambiguous,2018/fire_21690073/1,8,6,False,1.3463679552078247,mixed/insufficient evidence
+3591,7/fire_21690073/14,7,2018,fire_21690073,14,2018-04-27,92160,flagged,T2_ambiguous,2018/fire_21690073/1,8,7,False,1.3463679552078247,mixed/insufficient evidence
+3623,7/fire_21693353/15,7,2018,fire_21693353,15,2018-04-21,71680,flagged,T1_noise_high,2018/fire_21693353/0,1,0,True,0.0,established fire (97px) vanished for only 1d; VNP14A1 detected fire during gap (3px)
+3625,7/fire_21693353/17,7,2018,fire_21693353,17,2018-04-23,71680,flagged,T1_noise_high,2018/fire_21693353/1,1,0,True,0.1831111013889312,established fire (55px) vanished for only 1d; VNP14A1 QA cloud fraction 0.66 during gap
+3627,7/fire_21693353/19,7,2018,fire_21693353,19,2018-04-25,71680,flagged,T1_noise_high,2018/fire_21693353/2,1,0,True,0.04879155382514,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px); VNP14A1 QA cloud fraction 0.39 during gap
+3630,7/fire_21748766/5,7,2018,fire_21748766,5,2018-05-17,64512,flagged,T1_noise_high,2018/fire_21748766/0,4,2,False,4.448946475982666,fire re-emerged at >= pre-gap size (burned through)
+3631,7/fire_21748766/6,7,2018,fire_21748766,6,2018-05-18,64512,flagged,T1_noise_high,2018/fire_21748766/0,4,3,False,4.448946475982666,fire re-emerged at >= pre-gap size (burned through)
+3649,7/fire_21748783/11,7,2018,fire_21748783,11,2018-05-31,64512,flagged,T2_ambiguous,2018/fire_21748783/0,1,0,True,0.0,mixed/insufficient evidence
+3654,7/fire_21748783/16,7,2018,fire_21748783,16,2018-06-05,64512,flagged,T1_noise_high,2018/fire_21748783/1,1,0,True,0.0,established fire (53px) vanished for only 1d
+3656,7/fire_21748783/18,7,2018,fire_21748783,18,2018-06-07,64512,flagged,T1_noise_high,2018/fire_21748783/2,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+3663,7/fire_21748798/7,7,2018,fire_21748798,7,2018-05-13,81920,flagged,T1_noise_high,2018/fire_21748798/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+3692,7/fire_21748801/29,7,2018,fire_21748801,29,2018-06-15,92160,flagged,T1_noise_high,2018/fire_21748801/0,3,0,True,5.661415576934815,established fire (34px) vanished for only 3d
+3693,7/fire_21748801/30,7,2018,fire_21748801,30,2018-06-16,92160,flagged,T1_noise_high,2018/fire_21748801/0,3,1,False,5.661415576934815,established fire (34px) vanished for only 3d
+3694,7/fire_21748801/31,7,2018,fire_21748801,31,2018-06-17,92160,flagged,T1_noise_high,2018/fire_21748801/0,3,2,False,5.661415576934815,established fire (34px) vanished for only 3d
+3716,7/fire_21751303/8,7,2018,fire_21751303,8,2018-06-03,92160,flagged,T1_noise_high,2018/fire_21751303/0,1,0,True,0.7749119400978088,established fire (107px) vanished for only 1d; VNP14A1 QA cloud fraction 0.34 during gap
+3729,7/fire_21751303/21,7,2018,fire_21751303,21,2018-06-16,92160,flagged,T1_noise_high,2018/fire_21751303/1,3,0,True,5.923872470855713,established fire (235px) vanished for only 3d; VNP14A1 QA cloud fraction 0.39 during gap
+3730,7/fire_21751303/22,7,2018,fire_21751303,22,2018-06-17,92160,flagged,T1_noise_high,2018/fire_21751303/1,3,1,False,5.923872470855713,established fire (235px) vanished for only 3d; VNP14A1 QA cloud fraction 0.39 during gap
+3731,7/fire_21751303/23,7,2018,fire_21751303,23,2018-06-18,92160,flagged,T1_noise_high,2018/fire_21751303/1,3,2,False,5.923872470855713,established fire (235px) vanished for only 3d; VNP14A1 QA cloud fraction 0.39 during gap
+3733,7/fire_21751303/25,7,2018,fire_21751303,25,2018-06-20,92160,flagged,T2_ambiguous,2018/fire_21751303/2,2,0,True,0.0437202975153923,mixed/insufficient evidence
+3734,7/fire_21751303/26,7,2018,fire_21751303,26,2018-06-21,92160,flagged,T2_ambiguous,2018/fire_21751303/2,2,1,False,0.0437202975153923,mixed/insufficient evidence
+3736,7/fire_21751303/28,7,2018,fire_21751303,28,2018-06-23,92160,flagged,T1_noise_high,2018/fire_21751303/3,1,0,True,0.0103634055703878,fire re-emerged at >= pre-gap size (burned through)
+3763,7/fire_21751305/10,7,2018,fire_21751305,10,2018-06-04,92160,flagged,T1_noise_high,2018/fire_21751305/0,1,0,True,0.0,established fire (82px) vanished for only 1d
+3791,7/fire_21804577/8,7,2018,fire_21804577,8,2018-06-28,64512,flagged,T1_noise_high,2018/fire_21804577/0,3,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+3792,7/fire_21804577/9,7,2018,fire_21804577,9,2018-06-29,64512,flagged,T1_noise_high,2018/fire_21804577/0,3,1,False,0.0,fire re-emerged at >= pre-gap size (burned through)
+3793,7/fire_21804577/10,7,2018,fire_21804577,10,2018-06-30,64512,flagged,T1_noise_high,2018/fire_21804577/0,3,2,False,0.0,fire re-emerged at >= pre-gap size (burned through)
+3800,7/fire_21804582/5,7,2018,fire_21804582,5,2018-06-30,64512,flagged,T1_noise_high,2018/fire_21804582/0,3,2,False,0.0,fire re-emerged at >= pre-gap size (burned through)
+3811,7/fire_21804582/16,7,2018,fire_21804582,16,2018-07-11,64512,flagged,T1_noise_high,2018/fire_21804582/1,3,0,True,0.0138025991618633,fire re-emerged at >= pre-gap size (burned through)
+3812,7/fire_21804582/17,7,2018,fire_21804582,17,2018-07-12,64512,flagged,T1_noise_high,2018/fire_21804582/1,3,1,False,0.0138025991618633,fire re-emerged at >= pre-gap size (burned through)
+3813,7/fire_21804582/18,7,2018,fire_21804582,18,2018-07-13,64512,flagged,T1_noise_high,2018/fire_21804582/1,3,2,False,0.0138025991618633,fire re-emerged at >= pre-gap size (burned through)
+3839,7/fire_21804590/7,7,2018,fire_21804590,7,2018-06-19,64512,flagged,T1_noise_high,2018/fire_21804590/0,1,0,True,0.0,established fire (32px) vanished for only 1d
+3841,7/fire_21804590/9,7,2018,fire_21804590,9,2018-06-21,64512,flagged,T1_noise_high,2018/fire_21804590/1,1,0,True,0.0,VNP14A1 detected fire during gap (1px)
+3867,7/fire_21804884/11,7,2018,fire_21804884,11,2018-06-27,55296,flagged,T1_noise_high,2018/fire_21804884/1,1,0,True,0.004182940814644,fire re-emerged at >= pre-gap size (burned through)
+3869,7/fire_21804884/13,7,2018,fire_21804884,13,2018-06-29,55296,flagged,T1_noise_high,2018/fire_21804884/2,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+3876,7/fire_21804893/6,7,2018,fire_21804893,6,2018-06-29,81920,flagged,T1_noise_high,2018/fire_21804893/1,2,0,True,0.0,established fire (118px) vanished for only 2d
+3877,7/fire_21804893/7,7,2018,fire_21804893,7,2018-06-30,81920,flagged,T1_noise_high,2018/fire_21804893/1,2,1,False,0.0,established fire (118px) vanished for only 2d
+3879,7/fire_21804893/9,7,2018,fire_21804893,9,2018-07-02,81920,flagged,T1_noise_high,2018/fire_21804893/2,3,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+3880,7/fire_21804893/10,7,2018,fire_21804893,10,2018-07-03,81920,flagged,T1_noise_high,2018/fire_21804893/2,3,1,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+3881,7/fire_21804893/11,7,2018,fire_21804893,11,2018-07-04,81920,flagged,T1_noise_high,2018/fire_21804893/2,3,2,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+3891,7/fire_21804895/12,7,2018,fire_21804895,12,2018-06-17,81920,flagged,T1_noise_high,2018/fire_21804895/1,2,0,True,4.906968593597412,established fire (119px) vanished for only 2d
+3892,7/fire_21804895/13,7,2018,fire_21804895,13,2018-06-18,81920,flagged,T1_noise_high,2018/fire_21804895/1,2,1,False,4.906968593597412,established fire (119px) vanished for only 2d
+3896,7/fire_21804895/17,7,2018,fire_21804895,17,2018-06-22,81920,flagged,T1_noise_high,2018/fire_21804895/2,1,0,True,0.1840461939573288,fire re-emerged at >= pre-gap size (burned through)
+3903,7/fire_21804899/5,7,2018,fire_21804899,5,2018-07-01,81920,flagged,T1_noise_high,2018/fire_21804899/0,3,0,True,0.0003437588457018,established fire (55px) vanished for only 3d; VNP14A1 detected fire during gap (1px)
+3904,7/fire_21804899/6,7,2018,fire_21804899,6,2018-07-02,81920,flagged,T1_noise_high,2018/fire_21804899/0,3,1,False,0.0003437588457018,established fire (55px) vanished for only 3d; VNP14A1 detected fire during gap (1px)
+3905,7/fire_21804899/7,7,2018,fire_21804899,7,2018-07-03,81920,flagged,T1_noise_high,2018/fire_21804899/0,3,2,False,0.0003437588457018,established fire (55px) vanished for only 3d; VNP14A1 detected fire during gap (1px)
+3910,7/fire_21804899/12,7,2018,fire_21804899,12,2018-07-08,81920,flagged,T1_noise_high,2018/fire_21804899/1,1,0,True,0.0611570104956626,established fire (30px) vanished for only 1d
+3926,7/fire_21804942/14,7,2018,fire_21804942,14,2018-06-17,81920,flagged,T1_noise_high,2018/fire_21804942/0,1,0,True,0.3263495564460754,fire re-emerged at >= pre-gap size (burned through); established fire (32px) vanished for only 1d
+3935,7/fire_21804942/23,7,2018,fire_21804942,23,2018-06-26,81920,flagged,T1_noise_high,2018/fire_21804942/1,1,0,True,0.0,VNP14A1 detected fire during gap (1px)
+3938,7/fire_21804942/26,7,2018,fire_21804942,26,2018-06-29,81920,flagged,T1_noise_high,2018/fire_21804942/2,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+3994,7/fire_21805022/6,7,2018,fire_21805022,6,2018-06-26,92160,flagged,T1_noise_high,2018/fire_21805022/0,6,0,True,0.0598919875919818,VNP14A1 detected fire during gap (7px)
+3995,7/fire_21805022/7,7,2018,fire_21805022,7,2018-06-27,92160,flagged,T1_noise_high,2018/fire_21805022/0,6,1,False,0.0598919875919818,VNP14A1 detected fire during gap (7px)
+3996,7/fire_21805022/8,7,2018,fire_21805022,8,2018-06-28,92160,flagged,T1_noise_high,2018/fire_21805022/0,6,2,False,0.0598919875919818,VNP14A1 detected fire during gap (7px)
+3997,7/fire_21805022/9,7,2018,fire_21805022,9,2018-06-29,92160,flagged,T1_noise_high,2018/fire_21805022/0,6,3,False,0.0598919875919818,VNP14A1 detected fire during gap (7px)
+3998,7/fire_21805022/10,7,2018,fire_21805022,10,2018-06-30,92160,flagged,T1_noise_high,2018/fire_21805022/0,6,4,False,0.0598919875919818,VNP14A1 detected fire during gap (7px)
+3999,7/fire_21805022/11,7,2018,fire_21805022,11,2018-07-01,92160,flagged,T1_noise_high,2018/fire_21805022/0,6,5,False,0.0598919875919818,VNP14A1 detected fire during gap (7px)
+4172,7/fire_21889697/80,7,2018,fire_21889697,80,2018-09-30,55296,flagged,T1_noise_high,2018/fire_21889697/0,1,0,True,0.0973023772239685,established fire (274px) vanished for only 1d
+4174,7/fire_21889697/82,7,2018,fire_21889697,82,2018-10-02,55296,flagged,T1_noise_high,2018/fire_21889697/1,1,0,True,0.0091568976640701,fire re-emerged at >= pre-gap size (burned through)
+4176,7/fire_21889697/84,7,2018,fire_21889697,84,2018-10-04,55296,flagged,T1_noise_high,2018/fire_21889697/2,7,0,True,3.476391315460205,fire re-emerged at >= pre-gap size (burned through)
+4177,7/fire_21889697/85,7,2018,fire_21889697,85,2018-10-05,55296,flagged,T1_noise_high,2018/fire_21889697/2,7,1,False,3.476391315460205,fire re-emerged at >= pre-gap size (burned through)
+4178,7/fire_21889697/86,7,2018,fire_21889697,86,2018-10-06,55296,flagged,T1_noise_high,2018/fire_21889697/2,7,2,False,3.476391315460205,fire re-emerged at >= pre-gap size (burned through)
+4179,7/fire_21889697/87,7,2018,fire_21889697,87,2018-10-07,55296,flagged,T1_noise_high,2018/fire_21889697/2,7,3,False,3.476391315460205,fire re-emerged at >= pre-gap size (burned through)
+4180,7/fire_21889697/88,7,2018,fire_21889697,88,2018-10-08,55296,flagged,T1_noise_high,2018/fire_21889697/2,7,4,False,3.476391315460205,fire re-emerged at >= pre-gap size (burned through)
+4181,7/fire_21889697/89,7,2018,fire_21889697,89,2018-10-09,55296,flagged,T1_noise_high,2018/fire_21889697/2,7,5,False,3.476391315460205,fire re-emerged at >= pre-gap size (burned through)
+4182,7/fire_21889697/90,7,2018,fire_21889697,90,2018-10-10,55296,flagged,T1_noise_high,2018/fire_21889697/2,7,6,False,3.476391315460205,fire re-emerged at >= pre-gap size (burned through)
+4184,7/fire_21889697/92,7,2018,fire_21889697,92,2018-10-12,55296,flagged,T1_noise_high,2018/fire_21889697/3,1,0,True,0.0664833188056945,fire re-emerged at >= pre-gap size (burned through)
+4391,7/fire_21889779/5,7,2018,fire_21889779,5,2018-07-13,64512,flagged,T1_noise_high,2018/fire_21889779/0,1,0,True,0.0067179929465055,fire re-emerged at >= pre-gap size (burned through)
+4426,7/fire_21889779/40,7,2018,fire_21889779,40,2018-08-17,64512,flagged,T1_noise_high,2018/fire_21889779/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (11px)
+4465,7/fire_21889826/5,7,2018,fire_21889826,5,2018-07-24,73728,flagged,T1_noise_high,2018/fire_21889826/0,3,2,False,0.0051082181744277,fire re-emerged at >= pre-gap size (burned through)
+4480,7/fire_21889943/5,7,2018,fire_21889943,5,2018-07-28,55296,flagged,T1_noise_high,2018/fire_21889943/0,3,2,False,0.112414039671421,established fire (20px) vanished for only 3d; VNP14A1 detected fire during gap (4px)
+4522,7/fire_21889947/6,7,2018,fire_21889947,6,2018-07-16,55296,flagged,T1_noise_high,2018/fire_21889947/0,2,0,True,0.0,established fire (23px) vanished for only 2d
+4523,7/fire_21889947/7,7,2018,fire_21889947,7,2018-07-17,55296,flagged,T1_noise_high,2018/fire_21889947/0,2,1,False,0.0,established fire (23px) vanished for only 2d
+4533,7/fire_21889953/8,7,2018,fire_21889953,8,2018-07-23,55296,flagged,T1_noise_high,2018/fire_21889953/0,2,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+4534,7/fire_21889953/9,7,2018,fire_21889953,9,2018-07-24,55296,flagged,T1_noise_high,2018/fire_21889953/0,2,1,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+4536,7/fire_21889953/11,7,2018,fire_21889953,11,2018-07-26,55296,flagged,T1_noise_high,2018/fire_21889953/1,4,0,True,0.0429043024778366,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (2px)
+4537,7/fire_21889953/12,7,2018,fire_21889953,12,2018-07-27,55296,flagged,T1_noise_high,2018/fire_21889953/1,4,1,False,0.0429043024778366,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (2px)
+4538,7/fire_21889953/13,7,2018,fire_21889953,13,2018-07-28,55296,flagged,T1_noise_high,2018/fire_21889953/1,4,2,False,0.0429043024778366,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (2px)
+4539,7/fire_21889953/14,7,2018,fire_21889953,14,2018-07-29,55296,flagged,T1_noise_high,2018/fire_21889953/1,4,3,False,0.0429043024778366,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (2px)
+4545,7/fire_21889957/9,7,2018,fire_21889957,9,2018-07-24,55296,flagged,T1_noise_high,2018/fire_21889957/0,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+4548,7/fire_21889957/12,7,2018,fire_21889957,12,2018-07-27,55296,flagged,T1_noise_high,2018/fire_21889957/1,3,0,True,0.0176811944693326,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px)
+4549,7/fire_21889957/13,7,2018,fire_21889957,13,2018-07-28,55296,flagged,T1_noise_high,2018/fire_21889957/1,3,1,False,0.0176811944693326,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px)
+4550,7/fire_21889957/14,7,2018,fire_21889957,14,2018-07-29,55296,flagged,T1_noise_high,2018/fire_21889957/1,3,2,False,0.0176811944693326,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (4px)
+4564,7/fire_21889990/5,7,2018,fire_21889990,5,2018-07-30,55296,flagged,T1_noise_high,2018/fire_21889990/0,3,1,False,0.0,established fire (183px) vanished for only 3d; VNP14A1 detected fire during gap (1px)
+4565,7/fire_21889990/6,7,2018,fire_21889990,6,2018-07-31,55296,flagged,T1_noise_high,2018/fire_21889990/0,3,2,False,0.0,established fire (183px) vanished for only 3d; VNP14A1 detected fire during gap (1px)
+4569,7/fire_21889990/10,7,2018,fire_21889990,10,2018-08-04,55296,flagged,T2_ambiguous,2018/fire_21889990/1,4,0,True,0.0061556505970656,mixed/insufficient evidence
+4570,7/fire_21889990/11,7,2018,fire_21889990,11,2018-08-05,55296,flagged,T2_ambiguous,2018/fire_21889990/1,4,1,False,0.0061556505970656,mixed/insufficient evidence
+4571,7/fire_21889990/12,7,2018,fire_21889990,12,2018-08-06,55296,flagged,T2_ambiguous,2018/fire_21889990/1,4,2,False,0.0061556505970656,mixed/insufficient evidence
+4572,7/fire_21889990/13,7,2018,fire_21889990,13,2018-08-07,55296,flagged,T2_ambiguous,2018/fire_21889990/1,4,3,False,0.0061556505970656,mixed/insufficient evidence
+4577,7/fire_21889992/8,7,2018,fire_21889992,8,2018-07-20,55296,flagged,T1_noise_high,2018/fire_21889992/0,7,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px)
+4578,7/fire_21889992/9,7,2018,fire_21889992,9,2018-07-21,55296,flagged,T1_noise_high,2018/fire_21889992/0,7,1,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px)
+4579,7/fire_21889992/10,7,2018,fire_21889992,10,2018-07-22,55296,flagged,T1_noise_high,2018/fire_21889992/0,7,2,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px)
+4580,7/fire_21889992/11,7,2018,fire_21889992,11,2018-07-23,55296,flagged,T1_noise_high,2018/fire_21889992/0,7,3,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px)
+4581,7/fire_21889992/12,7,2018,fire_21889992,12,2018-07-24,55296,flagged,T1_noise_high,2018/fire_21889992/0,7,4,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px)
+4582,7/fire_21889992/13,7,2018,fire_21889992,13,2018-07-25,55296,flagged,T1_noise_high,2018/fire_21889992/0,7,5,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px)
+4583,7/fire_21889992/14,7,2018,fire_21889992,14,2018-07-26,55296,flagged,T1_noise_high,2018/fire_21889992/0,7,6,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px)
+4588,7/fire_21889994/7,7,2018,fire_21889994,7,2018-07-29,55296,flagged,T1_noise_high,2018/fire_21889994/0,3,0,True,0.001213110750541,established fire (183px) vanished for only 3d; VNP14A1 detected fire during gap (1px)
+4589,7/fire_21889994/8,7,2018,fire_21889994,8,2018-07-30,55296,flagged,T1_noise_high,2018/fire_21889994/0,3,1,False,0.001213110750541,established fire (183px) vanished for only 3d; VNP14A1 detected fire during gap (1px)
+4590,7/fire_21889994/9,7,2018,fire_21889994,9,2018-07-31,55296,flagged,T1_noise_high,2018/fire_21889994/0,3,2,False,0.001213110750541,established fire (183px) vanished for only 3d; VNP14A1 detected fire during gap (1px)
+4594,7/fire_21889994/13,7,2018,fire_21889994,13,2018-08-04,55296,flagged,T2_ambiguous,2018/fire_21889994/1,4,0,True,0.0,mixed/insufficient evidence
+4595,7/fire_21889994/14,7,2018,fire_21889994,14,2018-08-05,55296,flagged,T2_ambiguous,2018/fire_21889994/1,4,1,False,0.0,mixed/insufficient evidence
+4596,7/fire_21889994/15,7,2018,fire_21889994,15,2018-08-06,55296,flagged,T2_ambiguous,2018/fire_21889994/1,4,2,False,0.0,mixed/insufficient evidence
+4597,7/fire_21889994/16,7,2018,fire_21889994,16,2018-08-07,55296,flagged,T2_ambiguous,2018/fire_21889994/1,4,3,False,0.0,mixed/insufficient evidence
+4603,7/fire_21889995/7,7,2018,fire_21889995,7,2018-07-18,55296,flagged,T1_noise_high,2018/fire_21889995/0,5,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (96px)
+4604,7/fire_21889995/8,7,2018,fire_21889995,8,2018-07-19,55296,flagged,T1_noise_high,2018/fire_21889995/0,5,1,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (96px)
+4605,7/fire_21889995/9,7,2018,fire_21889995,9,2018-07-20,55296,flagged,T1_noise_high,2018/fire_21889995/0,5,2,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (96px)
+4606,7/fire_21889995/10,7,2018,fire_21889995,10,2018-07-21,55296,flagged,T1_noise_high,2018/fire_21889995/0,5,3,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (96px)
+4607,7/fire_21889995/11,7,2018,fire_21889995,11,2018-07-22,55296,flagged,T1_noise_high,2018/fire_21889995/0,5,4,False,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (96px)
+4628,7/fire_21890003/6,7,2018,fire_21890003,6,2018-07-31,71680,flagged,T1_noise_high,2018/fire_21890003/0,3,0,True,0.0663443505764007,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (18px)
+4629,7/fire_21890003/7,7,2018,fire_21890003,7,2018-08-01,71680,flagged,T1_noise_high,2018/fire_21890003/0,3,1,False,0.0663443505764007,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (18px)
+4630,7/fire_21890003/8,7,2018,fire_21890003,8,2018-08-02,71680,flagged,T1_noise_high,2018/fire_21890003/0,3,2,False,0.0663443505764007,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (18px)
+4649,7/fire_21890003/27,7,2018,fire_21890003,27,2018-08-21,71680,flagged,T1_noise_high,2018/fire_21890003/1,1,0,True,0.0203406754881143,established fire (24px) vanished for only 1d
+4741,7/fire_21890019/12,7,2018,fire_21890019,12,2018-07-31,64512,flagged,T1_noise_high,2018/fire_21890019/1,4,0,True,0.0162076726555824,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (116px)
+4742,7/fire_21890019/13,7,2018,fire_21890019,13,2018-08-01,64512,flagged,T1_noise_high,2018/fire_21890019/1,4,1,False,0.0162076726555824,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (116px)
+4743,7/fire_21890019/14,7,2018,fire_21890019,14,2018-08-02,64512,flagged,T1_noise_high,2018/fire_21890019/1,4,2,False,0.0162076726555824,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (116px)
+4744,7/fire_21890019/15,7,2018,fire_21890019,15,2018-08-03,64512,flagged,T1_noise_high,2018/fire_21890019/1,4,3,False,0.0162076726555824,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (116px)
+4747,7/fire_21890024/5,7,2018,fire_21890024,5,2018-07-26,71680,flagged,T1_noise_high,2018/fire_21890024/0,7,4,False,0.0272634830325841,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px)
+4748,7/fire_21890024/6,7,2018,fire_21890024,6,2018-07-27,71680,flagged,T1_noise_high,2018/fire_21890024/0,7,5,False,0.0272634830325841,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px)
+4749,7/fire_21890024/7,7,2018,fire_21890024,7,2018-07-28,71680,flagged,T1_noise_high,2018/fire_21890024/0,7,6,False,0.0272634830325841,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px)
+4768,7/fire_21890033/6,7,2018,fire_21890033,6,2018-07-19,64512,flagged,T1_noise_high,2018/fire_21890033/0,2,0,True,0.0,established fire (111px) vanished for only 2d; VNP14A1 detected fire during gap (7px)
+4769,7/fire_21890033/7,7,2018,fire_21890033,7,2018-07-20,64512,flagged,T1_noise_high,2018/fire_21890033/0,2,1,False,0.0,established fire (111px) vanished for only 2d; VNP14A1 detected fire during gap (7px)
+4784,7/fire_21890056/5,7,2018,fire_21890056,5,2018-07-24,64512,flagged,T1_noise_high,2018/fire_21890056/0,2,1,False,0.2818382978439331,fire re-emerged at >= pre-gap size (burned through); established fire (149px) vanished for only 2d
+4798,7/fire_21890058/6,7,2018,fire_21890058,6,2018-07-18,64512,flagged,T1_noise_high,2018/fire_21890058/0,3,0,True,0.0,established fire (109px) vanished for only 3d
+4799,7/fire_21890058/7,7,2018,fire_21890058,7,2018-07-19,64512,flagged,T1_noise_high,2018/fire_21890058/0,3,1,False,0.0,established fire (109px) vanished for only 3d
+4800,7/fire_21890058/8,7,2018,fire_21890058,8,2018-07-20,64512,flagged,T1_noise_high,2018/fire_21890058/0,3,2,False,0.0,established fire (109px) vanished for only 3d
+4807,7/fire_21890063/6,7,2018,fire_21890063,6,2018-07-18,64512,flagged,T1_noise_high,2018/fire_21890063/0,3,0,True,0.0,established fire (109px) vanished for only 3d
+4808,7/fire_21890063/7,7,2018,fire_21890063,7,2018-07-19,64512,flagged,T1_noise_high,2018/fire_21890063/0,3,1,False,0.0,established fire (109px) vanished for only 3d
+4809,7/fire_21890063/8,7,2018,fire_21890063,8,2018-07-20,64512,flagged,T1_noise_high,2018/fire_21890063/0,3,2,False,0.0,established fire (109px) vanished for only 3d
+4814,7/fire_21890065/7,7,2018,fire_21890065,7,2018-07-23,64512,flagged,T1_noise_high,2018/fire_21890065/1,2,0,True,0.2475448548793792,fire re-emerged at >= pre-gap size (burned through); established fire (149px) vanished for only 2d
+4815,7/fire_21890065/8,7,2018,fire_21890065,8,2018-07-24,64512,flagged,T1_noise_high,2018/fire_21890065/1,2,1,False,0.2475448548793792,fire re-emerged at >= pre-gap size (burned through); established fire (149px) vanished for only 2d
+4826,7/fire_21890069/10,7,2018,fire_21890069,10,2018-08-01,71680,flagged,T1_noise_high,2018/fire_21890069/0,1,0,True,1.2005016803741455,established fire (253px) vanished for only 1d
+4831,7/fire_21890069/15,7,2018,fire_21890069,15,2018-08-06,71680,flagged,T1_noise_high,2018/fire_21890069/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+4860,7/fire_21890087/7,7,2018,fire_21890087,7,2018-07-04,64512,flagged,T1_noise_high,2018/fire_21890087/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+4862,7/fire_21890087/9,7,2018,fire_21890087,9,2018-07-06,64512,flagged,T1_noise_high,2018/fire_21890087/2,2,0,True,0.0180351510643959,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (2px)
+4863,7/fire_21890087/10,7,2018,fire_21890087,10,2018-07-07,64512,flagged,T1_noise_high,2018/fire_21890087/2,2,1,False,0.0180351510643959,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (2px)
+4886,7/fire_21890100/7,7,2018,fire_21890100,7,2018-07-27,64512,flagged,T2_ambiguous,2018/fire_21890100/2,4,0,True,0.0,mixed/insufficient evidence
+4887,7/fire_21890100/8,7,2018,fire_21890100,8,2018-07-28,64512,flagged,T2_ambiguous,2018/fire_21890100/2,4,1,False,0.0,mixed/insufficient evidence
+4888,7/fire_21890100/9,7,2018,fire_21890100,9,2018-07-29,64512,flagged,T2_ambiguous,2018/fire_21890100/2,4,2,False,0.0,mixed/insufficient evidence
+4889,7/fire_21890100/10,7,2018,fire_21890100,10,2018-07-30,64512,flagged,T2_ambiguous,2018/fire_21890100/2,4,3,False,0.0,mixed/insufficient evidence
+4892,7/fire_21890100/13,7,2018,fire_21890100,13,2018-08-02,64512,flagged,T1_noise_high,2018/fire_21890100/3,3,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+4893,7/fire_21890100/14,7,2018,fire_21890100,14,2018-08-03,64512,flagged,T1_noise_high,2018/fire_21890100/3,3,1,False,0.0,fire re-emerged at >= pre-gap size (burned through)
+4894,7/fire_21890100/15,7,2018,fire_21890100,15,2018-08-04,64512,flagged,T1_noise_high,2018/fire_21890100/3,3,2,False,0.0,fire re-emerged at >= pre-gap size (burned through)
+4896,7/fire_21890100/17,7,2018,fire_21890100,17,2018-08-06,64512,flagged,T1_noise_high,2018/fire_21890100/4,1,0,True,0.1597359329462051,fire re-emerged at >= pre-gap size (burned through)
+4915,7/fire_21890103/13,7,2018,fire_21890103,13,2018-07-10,71680,flagged,T1_noise_high,2018/fire_21890103/0,1,0,True,2.1115095615386963,fire re-emerged at >= pre-gap size (burned through)
+4923,7/fire_21890106/10,7,2018,fire_21890106,10,2018-08-02,81920,flagged,T1_noise_high,2018/fire_21890106/1,1,0,True,0.9215860366821288,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.40 during gap
+4950,7/fire_21890111/11,7,2018,fire_21890111,11,2018-08-03,81920,flagged,T1_noise_high,2018/fire_21890111/1,1,0,True,6.838465690612793,established fire (98px) vanished for only 1d; VNP14A1 detected fire during gap (1px); VNP14A1 QA cloud fraction 0.50 during gap
+4952,7/fire_21890111/13,7,2018,fire_21890111,13,2018-08-05,81920,flagged,T1_noise_high,2018/fire_21890111/2,1,0,True,1.4982987642288208,fire re-emerged at >= pre-gap size (burned through)
+4965,7/fire_21890111/26,7,2018,fire_21890111,26,2018-08-18,81920,flagged,T1_noise_high,2018/fire_21890111/3,1,0,True,5.877968788146973,established fire (38px) vanished for only 1d
+4978,7/fire_21890115/12,7,2018,fire_21890115,12,2018-07-09,81920,flagged,T1_noise_high,2018/fire_21890115/1,1,0,True,2.056070804595948,established fire (23px) vanished for only 1d
+4993,7/fire_21890134/10,7,2018,fire_21890134,10,2018-08-03,81920,flagged,T1_noise_high,2018/fire_21890134/0,2,0,True,2.398099184036255,established fire (58px) vanished for only 2d; VNP14A1 detected fire during gap (1px)
+4994,7/fire_21890134/11,7,2018,fire_21890134,11,2018-08-04,81920,flagged,T1_noise_high,2018/fire_21890134/0,2,1,False,2.398099184036255,established fire (58px) vanished for only 2d; VNP14A1 detected fire during gap (1px)
+4997,7/fire_21890134/14,7,2018,fire_21890134,14,2018-08-07,81920,flagged,T1_noise_high,2018/fire_21890134/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (9px)
+5012,7/fire_21890137/17,7,2018,fire_21890137,17,2018-07-15,81920,flagged,T1_noise_high,2018/fire_21890137/0,1,0,True,1.805372953414917,fire re-emerged at >= pre-gap size (burned through)
+5014,7/fire_21890137/19,7,2018,fire_21890137,19,2018-07-17,81920,flagged,T2_ambiguous,2018/fire_21890137/1,1,0,True,0.2629258036613464,mixed/insufficient evidence
+5023,7/fire_21890137/28,7,2018,fire_21890137,28,2018-07-26,81920,flagged,T1_noise_high,2018/fire_21890137/2,1,0,True,0.0331029668450355,fire re-emerged at >= pre-gap size (burned through)
+5039,7/fire_21890143/15,7,2018,fire_21890143,15,2018-08-05,81920,flagged,T1_noise_high,2018/fire_21890143/2,1,0,True,0.0,established fire (33px) vanished for only 1d
+5049,7/fire_21890143/25,7,2018,fire_21890143,25,2018-08-15,81920,flagged,T1_noise_high,2018/fire_21890143/3,1,0,True,0.0,established fire (63px) vanished for only 1d
+5057,7/fire_21890160/9,7,2018,fire_21890160,9,2018-08-03,81920,flagged,T1_noise_high,2018/fire_21890160/0,1,0,True,0.0902385115623474,fire re-emerged at >= pre-gap size (burned through); established fire (27px) vanished for only 1d
+5069,7/fire_21890160/21,7,2018,fire_21890160,21,2018-08-15,81920,flagged,T1_noise_high,2018/fire_21890160/1,1,0,True,0.0001167339796666,established fire (122px) vanished for only 1d
+5075,7/fire_21890160/27,7,2018,fire_21890160,27,2018-08-21,81920,T3_control,T3_maybe_paused,2018/fire_21890160/2,6,0,True,2.360960006713867,rain (max 9.7mm/day) and fire returned at 0.05x pre-gap size
+5076,7/fire_21890160/28,7,2018,fire_21890160,28,2018-08-22,81920,T3_control,T3_maybe_paused,2018/fire_21890160/2,6,1,False,2.360960006713867,rain (max 9.7mm/day) and fire returned at 0.05x pre-gap size
+5077,7/fire_21890160/29,7,2018,fire_21890160,29,2018-08-23,81920,T3_control,T3_maybe_paused,2018/fire_21890160/2,6,2,False,2.360960006713867,rain (max 9.7mm/day) and fire returned at 0.05x pre-gap size
+5078,7/fire_21890160/30,7,2018,fire_21890160,30,2018-08-24,81920,T3_control,T3_maybe_paused,2018/fire_21890160/2,6,3,False,2.360960006713867,rain (max 9.7mm/day) and fire returned at 0.05x pre-gap size
+5079,7/fire_21890160/31,7,2018,fire_21890160,31,2018-08-25,81920,T3_control,T3_maybe_paused,2018/fire_21890160/2,6,4,False,2.360960006713867,rain (max 9.7mm/day) and fire returned at 0.05x pre-gap size
+5080,7/fire_21890160/32,7,2018,fire_21890160,32,2018-08-26,81920,T3_control,T3_maybe_paused,2018/fire_21890160/2,6,5,False,2.360960006713867,rain (max 9.7mm/day) and fire returned at 0.05x pre-gap size
+5089,7/fire_21890170/11,7,2018,fire_21890170,11,2018-08-03,81920,flagged,T1_noise_high,2018/fire_21890170/1,1,0,True,0.4446054100990295,established fire (28px) vanished for only 1d
+5126,7/fire_21890515/12,7,2018,fire_21890515,12,2018-08-06,64512,flagged,T1_noise_high,2018/fire_21890515/0,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px)
+5206,7/fire_21997770/16,7,2018,fire_21997770,16,2018-08-27,64512,flagged,T1_noise_high,2018/fire_21997770/0,2,0,True,0.0,established fire (30px) vanished for only 2d
+5207,7/fire_21997770/17,7,2018,fire_21997770,17,2018-08-28,64512,flagged,T1_noise_high,2018/fire_21997770/0,2,1,False,0.0,established fire (30px) vanished for only 2d
+5209,7/fire_21997770/19,7,2018,fire_21997770,19,2018-08-30,64512,flagged,T1_noise_high,2018/fire_21997770/1,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+5318,7/fire_21997854/5,7,2018,fire_21997854,5,2018-08-08,64512,flagged,T2_ambiguous,2018/fire_21997854/0,4,0,True,0.0,mixed/insufficient evidence
+5319,7/fire_21997854/6,7,2018,fire_21997854,6,2018-08-09,64512,flagged,T2_ambiguous,2018/fire_21997854/0,4,1,False,0.0,mixed/insufficient evidence
+5320,7/fire_21997854/7,7,2018,fire_21997854,7,2018-08-10,64512,flagged,T2_ambiguous,2018/fire_21997854/0,4,2,False,0.0,mixed/insufficient evidence
+5321,7/fire_21997854/8,7,2018,fire_21997854,8,2018-08-11,64512,flagged,T2_ambiguous,2018/fire_21997854/0,4,3,False,0.0,mixed/insufficient evidence
+5341,7/fire_21998023/10,7,2018,fire_21998023,10,2018-08-13,55296,flagged,T1_noise_high,2018/fire_21998023/0,5,0,True,0.0316151790320873,VNP14A1 detected fire during gap (311px)
+5342,7/fire_21998023/11,7,2018,fire_21998023,11,2018-08-14,55296,flagged,T1_noise_high,2018/fire_21998023/0,5,1,False,0.0316151790320873,VNP14A1 detected fire during gap (311px)
+5343,7/fire_21998023/12,7,2018,fire_21998023,12,2018-08-15,55296,flagged,T1_noise_high,2018/fire_21998023/0,5,2,False,0.0316151790320873,VNP14A1 detected fire during gap (311px)
+5344,7/fire_21998023/13,7,2018,fire_21998023,13,2018-08-16,55296,flagged,T1_noise_high,2018/fire_21998023/0,5,3,False,0.0316151790320873,VNP14A1 detected fire during gap (311px)
+5345,7/fire_21998023/14,7,2018,fire_21998023,14,2018-08-17,55296,flagged,T1_noise_high,2018/fire_21998023/0,5,4,False,0.0316151790320873,VNP14A1 detected fire during gap (311px)
+5357,7/fire_21998095/5,7,2018,fire_21998095,5,2018-08-16,55296,flagged,T1_noise_high,2018/fire_21998095/1,1,0,True,1.420500874519348,fire re-emerged at >= pre-gap size (burned through)
+5367,7/fire_21998095/15,7,2018,fire_21998095,15,2018-08-26,55296,flagged,T1_noise_high,2018/fire_21998095/2,5,0,True,0.4642030596733093,VNP14A1 detected fire during gap (1px)
+5368,7/fire_21998095/16,7,2018,fire_21998095,16,2018-08-27,55296,flagged,T1_noise_high,2018/fire_21998095/2,5,1,False,0.4642030596733093,VNP14A1 detected fire during gap (1px)
+5369,7/fire_21998095/17,7,2018,fire_21998095,17,2018-08-28,55296,flagged,T1_noise_high,2018/fire_21998095/2,5,2,False,0.4642030596733093,VNP14A1 detected fire during gap (1px)
+5370,7/fire_21998095/18,7,2018,fire_21998095,18,2018-08-29,55296,flagged,T1_noise_high,2018/fire_21998095/2,5,3,False,0.4642030596733093,VNP14A1 detected fire during gap (1px)
+5371,7/fire_21998095/19,7,2018,fire_21998095,19,2018-08-30,55296,flagged,T1_noise_high,2018/fire_21998095/2,5,4,False,0.4642030596733093,VNP14A1 detected fire during gap (1px)
+5374,7/fire_21998095/22,7,2018,fire_21998095,22,2018-09-02,55296,flagged,T1_noise_high,2018/fire_21998095/3,2,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+5375,7/fire_21998095/23,7,2018,fire_21998095,23,2018-09-03,55296,flagged,T1_noise_high,2018/fire_21998095/3,2,1,False,0.0,fire re-emerged at >= pre-gap size (burned through)
+5412,7/fire_21998103/18,7,2018,fire_21998103,18,2018-08-21,71680,flagged,T2_ambiguous,2018/fire_21998103/1,2,0,True,1.4256173372268677,mixed/insufficient evidence
+5413,7/fire_21998103/19,7,2018,fire_21998103,19,2018-08-22,71680,flagged,T2_ambiguous,2018/fire_21998103/1,2,1,False,1.4256173372268677,mixed/insufficient evidence
+5423,7/fire_21998119/13,7,2018,fire_21998119,13,2018-08-26,55296,flagged,T1_noise_high,2018/fire_21998119/0,5,0,True,0.7808564305305481,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+5424,7/fire_21998119/14,7,2018,fire_21998119,14,2018-08-27,55296,flagged,T1_noise_high,2018/fire_21998119/0,5,1,False,0.7808564305305481,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+5425,7/fire_21998119/15,7,2018,fire_21998119,15,2018-08-28,55296,flagged,T1_noise_high,2018/fire_21998119/0,5,2,False,0.7808564305305481,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+5426,7/fire_21998119/16,7,2018,fire_21998119,16,2018-08-29,55296,flagged,T1_noise_high,2018/fire_21998119/0,5,3,False,0.7808564305305481,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+5427,7/fire_21998119/17,7,2018,fire_21998119,17,2018-08-30,55296,flagged,T1_noise_high,2018/fire_21998119/0,5,4,False,0.7808564305305481,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+5434,7/fire_21998143/10,7,2018,fire_21998143,10,2018-08-23,55296,flagged,T1_noise_high,2018/fire_21998143/1,5,0,True,0.2209317237138748,VNP14A1 detected fire during gap (17px)
+5435,7/fire_21998143/11,7,2018,fire_21998143,11,2018-08-24,55296,flagged,T1_noise_high,2018/fire_21998143/1,5,1,False,0.2209317237138748,VNP14A1 detected fire during gap (17px)
+5436,7/fire_21998143/12,7,2018,fire_21998143,12,2018-08-25,55296,flagged,T1_noise_high,2018/fire_21998143/1,5,2,False,0.2209317237138748,VNP14A1 detected fire during gap (17px)
+5437,7/fire_21998143/13,7,2018,fire_21998143,13,2018-08-26,55296,flagged,T1_noise_high,2018/fire_21998143/1,5,3,False,0.2209317237138748,VNP14A1 detected fire during gap (17px)
+5438,7/fire_21998143/14,7,2018,fire_21998143,14,2018-08-27,55296,flagged,T1_noise_high,2018/fire_21998143/1,5,4,False,0.2209317237138748,VNP14A1 detected fire during gap (17px)
+5482,7/fire_21998187/22,7,2018,fire_21998187,22,2018-09-14,64512,flagged,T1_noise_high,2018/fire_21998187/1,2,0,True,0.1572167426347732,fire re-emerged at >= pre-gap size (burned through)
+5483,7/fire_21998187/23,7,2018,fire_21998187,23,2018-09-15,64512,flagged,T1_noise_high,2018/fire_21998187/1,2,1,False,0.1572167426347732,fire re-emerged at >= pre-gap size (burned through)
+5526,7/fire_21998263/5,7,2018,fire_21998263,5,2018-08-02,81920,flagged,T1_noise_high,2018/fire_21998263/0,2,1,False,0.7427632808685303,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+5559,7/fire_21998265/5,7,2018,fire_21998265,5,2018-08-02,81920,flagged,T1_noise_high,2018/fire_21998265/0,2,1,False,0.6451196670532227,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (6px)
+5602,7/fire_21998299/21,7,2018,fire_21998299,21,2018-09-05,73728,flagged,T1_noise_high,2018/fire_21998299/1,2,0,True,0.0069945133291184,established fire (35px) vanished for only 2d
+5603,7/fire_21998299/22,7,2018,fire_21998299,22,2018-09-06,73728,flagged,T1_noise_high,2018/fire_21998299/1,2,1,False,0.0069945133291184,established fire (35px) vanished for only 2d
+5611,7/fire_21998313/5,7,2018,fire_21998313,5,2018-08-03,81920,flagged,T1_noise_high,2018/fire_21998313/0,2,1,False,1.0323562622070312,established fire (26px) vanished for only 2d; VNP14A1 detected fire during gap (1px)
+5653,7/fire_21999251/19,7,2018,fire_21999251,19,2018-08-27,55296,flagged,T1_noise_high,2018/fire_21999251/0,1,0,True,0.8719462156295776,established fire (163px) vanished for only 1d; VNP14A1 detected fire during gap (2px)
+5706,7/fire_21999270/20,7,2018,fire_21999270,20,2018-08-27,71680,flagged,T1_noise_high,2018/fire_21999270/1,3,0,True,0.7967190146446228,established fire (58px) vanished for only 3d
+5707,7/fire_21999270/21,7,2018,fire_21999270,21,2018-08-28,71680,flagged,T1_noise_high,2018/fire_21999270/1,3,1,False,0.7967190146446228,established fire (58px) vanished for only 3d
+5708,7/fire_21999270/22,7,2018,fire_21999270,22,2018-08-29,71680,flagged,T1_noise_high,2018/fire_21999270/1,3,2,False,0.7967190146446228,established fire (58px) vanished for only 3d
+5721,7/fire_21999273/5,7,2018,fire_21999273,5,2018-08-11,55296,flagged,T1_noise_high,2018/fire_21999273/0,3,2,False,0.0369337610900402,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (111px)
+5737,7/fire_21999273/21,7,2018,fire_21999273,21,2018-08-27,55296,flagged,T1_noise_high,2018/fire_21999273/1,3,0,True,0.215836763381958,established fire (98px) vanished for only 3d
+5738,7/fire_21999273/22,7,2018,fire_21999273,22,2018-08-28,55296,flagged,T1_noise_high,2018/fire_21999273/1,3,1,False,0.215836763381958,established fire (98px) vanished for only 3d
+5739,7/fire_21999273/23,7,2018,fire_21999273,23,2018-08-29,55296,flagged,T1_noise_high,2018/fire_21999273/1,3,2,False,0.215836763381958,established fire (98px) vanished for only 3d
+5742,7/fire_21999273/26,7,2018,fire_21999273,26,2018-09-01,55296,flagged,T1_noise_high,2018/fire_21999273/2,1,0,True,0.0707929581403732,established fire (43px) vanished for only 1d; VNP14A1 detected fire during gap (1px)
+5759,7/fire_21999299/19,7,2018,fire_21999299,19,2018-08-27,64512,flagged,T1_noise_high,2018/fire_21999299/0,2,0,True,2.341529607772827,established fire (33px) vanished for only 2d
+5760,7/fire_21999299/20,7,2018,fire_21999299,20,2018-08-28,64512,flagged,T1_noise_high,2018/fire_21999299/0,2,1,False,2.341529607772827,established fire (33px) vanished for only 2d
+5762,7/fire_21999299/22,7,2018,fire_21999299,22,2018-08-30,64512,flagged,T2_ambiguous,2018/fire_21999299/1,1,0,True,0.0,mixed/insufficient evidence
+5776,7/fire_21999321/12,7,2018,fire_21999321,12,2018-08-09,55296,flagged,T1_noise_high,2018/fire_21999321/0,1,0,True,0.045347511768341,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (2px)
+5795,7/fire_21999354/5,7,2018,fire_21999354,5,2018-08-08,71680,flagged,T1_noise_high,2018/fire_21999354/0,4,1,False,0.061613205820322,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (28px)
+5796,7/fire_21999354/6,7,2018,fire_21999354,6,2018-08-09,71680,flagged,T1_noise_high,2018/fire_21999354/0,4,2,False,0.061613205820322,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (28px)
+5797,7/fire_21999354/7,7,2018,fire_21999354,7,2018-08-10,71680,flagged,T1_noise_high,2018/fire_21999354/0,4,3,False,0.061613205820322,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (28px)
+5867,7/fire_22141327/5,7,2018,fire_22141327,5,2018-09-07,55296,flagged,T1_noise_high,2018/fire_22141327/0,1,0,True,0.066479280591011,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (2px)
+5870,7/fire_22141327/8,7,2018,fire_22141327,8,2018-09-10,55296,flagged,T1_noise_high,2018/fire_22141327/1,4,0,True,0.0105077354237437,VNP14A1 detected fire during gap (13px)
+5871,7/fire_22141327/9,7,2018,fire_22141327,9,2018-09-11,55296,flagged,T1_noise_high,2018/fire_22141327/1,4,1,False,0.0105077354237437,VNP14A1 detected fire during gap (13px)
+5872,7/fire_22141327/10,7,2018,fire_22141327,10,2018-09-12,55296,flagged,T1_noise_high,2018/fire_22141327/1,4,2,False,0.0105077354237437,VNP14A1 detected fire during gap (13px)
+5873,7/fire_22141327/11,7,2018,fire_22141327,11,2018-09-13,55296,flagged,T1_noise_high,2018/fire_22141327/1,4,3,False,0.0105077354237437,VNP14A1 detected fire during gap (13px)
+5881,7/fire_22141343/8,7,2018,fire_22141343,8,2018-09-10,55296,flagged,T1_noise_high,2018/fire_22141343/0,3,0,True,0.00544662354514,established fire (27px) vanished for only 3d; VNP14A1 detected fire during gap (31px)
+5882,7/fire_22141343/9,7,2018,fire_22141343,9,2018-09-11,55296,flagged,T1_noise_high,2018/fire_22141343/0,3,1,False,0.00544662354514,established fire (27px) vanished for only 3d; VNP14A1 detected fire during gap (31px)
+5883,7/fire_22141343/10,7,2018,fire_22141343,10,2018-09-12,55296,flagged,T1_noise_high,2018/fire_22141343/0,3,2,False,0.00544662354514,established fire (27px) vanished for only 3d; VNP14A1 detected fire during gap (31px)
+5890,7/fire_22141356/6,7,2018,fire_22141356,6,2018-09-13,64512,flagged,T1_noise_high,2018/fire_22141356/2,1,0,True,3.3152997493743896,established fire (60px) vanished for only 1d; VNP14A1 detected fire during gap (1px)
+5892,7/fire_22141356/8,7,2018,fire_22141356,8,2018-09-15,64512,flagged,T1_noise_high,2018/fire_22141356/3,3,0,True,0.0032188470941036,fire re-emerged at >= pre-gap size (burned through)
+5893,7/fire_22141356/9,7,2018,fire_22141356,9,2018-09-16,64512,flagged,T1_noise_high,2018/fire_22141356/3,3,1,False,0.0032188470941036,fire re-emerged at >= pre-gap size (burned through)
+5894,7/fire_22141356/10,7,2018,fire_22141356,10,2018-09-17,64512,flagged,T1_noise_high,2018/fire_22141356/3,3,2,False,0.0032188470941036,fire re-emerged at >= pre-gap size (burned through)
+5899,7/fire_22141356/15,7,2018,fire_22141356,15,2018-09-22,64512,flagged,T1_noise_high,2018/fire_22141356/4,2,0,True,0.4543404579162597,established fire (22px) vanished for only 2d; VNP14A1 QA cloud fraction 0.43 during gap
+5900,7/fire_22141356/16,7,2018,fire_22141356,16,2018-09-23,64512,flagged,T1_noise_high,2018/fire_22141356/4,2,1,False,0.4543404579162597,established fire (22px) vanished for only 2d; VNP14A1 QA cloud fraction 0.43 during gap
+5918,7/fire_22141445/11,7,2018,fire_22141445,11,2018-10-01,55296,flagged,T1_noise_high,2018/fire_22141445/1,2,0,True,0.0006181055214256,VNP14A1 detected fire during gap (1px)
+5919,7/fire_22141445/12,7,2018,fire_22141445,12,2018-10-02,55296,flagged,T1_noise_high,2018/fire_22141445/1,2,1,False,0.0006181055214256,VNP14A1 detected fire during gap (1px)
+5921,7/fire_22141445/14,7,2018,fire_22141445,14,2018-10-04,55296,flagged,T1_noise_high,2018/fire_22141445/2,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px); VNP14A1 QA cloud fraction 0.36 during gap
+5928,7/fire_22141461/9,7,2018,fire_22141461,9,2018-09-30,64512,flagged,T1_noise_high,2018/fire_22141461/0,1,0,True,1.0591013431549072,established fire (272px) vanished for only 1d; VNP14A1 QA cloud fraction 0.72 during gap
+5930,7/fire_22141461/11,7,2018,fire_22141461,11,2018-10-02,64512,flagged,T1_noise_high,2018/fire_22141461/1,1,0,True,1.525418043136597,fire re-emerged at >= pre-gap size (burned through); VNP14A1 QA cloud fraction 0.71 during gap
+5938,7/fire_22141465/5,7,2018,fire_22141465,5,2018-09-12,71680,flagged,T1_noise_high,2018/fire_22141465/0,6,4,False,0.0894065871834755,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (11px)
+5939,7/fire_22141465/6,7,2018,fire_22141465,6,2018-09-13,71680,flagged,T1_noise_high,2018/fire_22141465/0,6,5,False,0.0894065871834755,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (11px)
+5941,7/fire_22141465/8,7,2018,fire_22141465,8,2018-09-15,71680,flagged,T1_noise_high,2018/fire_22141465/1,1,0,True,0.1112332120537757,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (1px)
+5945,7/fire_22141465/12,7,2018,fire_22141465,12,2018-09-19,71680,flagged,T2_ambiguous,2018/fire_22141465/2,2,0,True,0.0132252732291817,mixed/insufficient evidence
+5946,7/fire_22141465/13,7,2018,fire_22141465,13,2018-09-20,71680,flagged,T2_ambiguous,2018/fire_22141465/2,2,1,False,0.0132252732291817,mixed/insufficient evidence
+5980,7/fire_22141554/6,7,2018,fire_22141554,6,2018-09-24,71680,flagged,T1_noise_high,2018/fire_22141554/0,1,0,True,0.0,established fire (34px) vanished for only 1d
+5988,7/fire_22141566/7,7,2018,fire_22141566,7,2018-09-05,64512,flagged,T1_noise_high,2018/fire_22141566/0,3,0,True,0.0420619212090969,established fire (174px) vanished for only 3d
+5989,7/fire_22141566/8,7,2018,fire_22141566,8,2018-09-06,64512,flagged,T1_noise_high,2018/fire_22141566/0,3,1,False,0.0420619212090969,established fire (174px) vanished for only 3d
+5990,7/fire_22141566/9,7,2018,fire_22141566,9,2018-09-07,64512,flagged,T1_noise_high,2018/fire_22141566/0,3,2,False,0.0420619212090969,established fire (174px) vanished for only 3d
+6000,7/fire_22141567/8,7,2018,fire_22141567,8,2018-09-24,81920,flagged,T1_noise_high,2018/fire_22141567/0,2,0,True,1.166992425918579,established fire (563px) vanished for only 2d
+6001,7/fire_22141567/9,7,2018,fire_22141567,9,2018-09-25,81920,flagged,T1_noise_high,2018/fire_22141567/0,2,1,False,1.166992425918579,established fire (563px) vanished for only 2d
+6011,7/fire_22141571/8,7,2018,fire_22141571,8,2018-09-06,81920,flagged,T1_noise_high,2018/fire_22141571/0,2,0,True,0.0498306639492511,established fire (47px) vanished for only 2d
+6012,7/fire_22141571/9,7,2018,fire_22141571,9,2018-09-07,81920,flagged,T1_noise_high,2018/fire_22141571/0,2,1,False,0.0498306639492511,established fire (47px) vanished for only 2d
+6023,7/fire_22141572/8,7,2018,fire_22141572,8,2018-09-05,81920,flagged,T2_ambiguous,2018/fire_22141572/1,1,0,True,0.0,mixed/insufficient evidence
+6025,7/fire_22141572/10,7,2018,fire_22141572,10,2018-09-07,81920,flagged,T2_ambiguous,2018/fire_22141572/2,1,0,True,0.0,tiny fire (5->4px) flickering around VIIRS detection threshold
+6039,7/fire_22141577/6,7,2018,fire_22141577,6,2018-09-29,64512,flagged,T1_noise_high,2018/fire_22141577/0,1,0,True,0.0,fire re-emerged at >= pre-gap size (burned through)
+6134,7/fire_22257911/10,7,2018,fire_22257911,10,2018-10-13,64512,flagged,T2_ambiguous,2018/fire_22257911/2,1,0,True,0.0,mixed/insufficient evidence
+6136,7/fire_22257961/5,7,2018,fire_22257961,5,2018-10-04,64512,flagged,T1_noise_high,2018/fire_22257961/0,1,0,True,0.033554621040821,fire re-emerged at >= pre-gap size (burned through)
+6147,7/fire_22258087/5,7,2018,fire_22258087,5,2018-10-08,64512,flagged,T1_noise_high,2018/fire_22258087/0,8,4,False,1.7789902687072754,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px); VNP14A1 QA cloud fraction 0.37 during gap
+6148,7/fire_22258087/6,7,2018,fire_22258087,6,2018-10-09,64512,flagged,T1_noise_high,2018/fire_22258087/0,8,5,False,1.7789902687072754,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px); VNP14A1 QA cloud fraction 0.37 during gap
+6149,7/fire_22258087/7,7,2018,fire_22258087,7,2018-10-10,64512,flagged,T1_noise_high,2018/fire_22258087/0,8,6,False,1.7789902687072754,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px); VNP14A1 QA cloud fraction 0.37 during gap
+6150,7/fire_22258087/8,7,2018,fire_22258087,8,2018-10-11,64512,flagged,T1_noise_high,2018/fire_22258087/0,8,7,False,1.7789902687072754,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (5px); VNP14A1 QA cloud fraction 0.37 during gap
+6152,7/fire_22258087/10,7,2018,fire_22258087,10,2018-10-13,64512,flagged,T1_noise_high,2018/fire_22258087/1,3,0,True,0.0340517237782478,established fire (37px) vanished for only 3d; VNP14A1 detected fire during gap (4px)
+6153,7/fire_22258087/11,7,2018,fire_22258087,11,2018-10-14,64512,flagged,T1_noise_high,2018/fire_22258087/1,3,1,False,0.0340517237782478,established fire (37px) vanished for only 3d; VNP14A1 detected fire during gap (4px)
+6154,7/fire_22258087/12,7,2018,fire_22258087,12,2018-10-15,64512,flagged,T1_noise_high,2018/fire_22258087/1,3,2,False,0.0340517237782478,established fire (37px) vanished for only 3d; VNP14A1 detected fire during gap (4px)
+6156,7/fire_22258087/14,7,2018,fire_22258087,14,2018-10-17,64512,flagged,T1_noise_high,2018/fire_22258087/2,2,0,True,0.0,VNP14A1 detected fire during gap (15px)
+6157,7/fire_22258087/15,7,2018,fire_22258087,15,2018-10-18,64512,flagged,T1_noise_high,2018/fire_22258087/2,2,1,False,0.0,VNP14A1 detected fire during gap (15px)
+6162,7/fire_22258318/5,7,2018,fire_22258318,5,2018-10-20,81920,flagged,T1_noise_high,2018/fire_22258318/0,6,0,True,0.4955803453922272,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+6163,7/fire_22258318/6,7,2018,fire_22258318,6,2018-10-21,81920,flagged,T1_noise_high,2018/fire_22258318/0,6,1,False,0.4955803453922272,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+6164,7/fire_22258318/7,7,2018,fire_22258318,7,2018-10-22,81920,flagged,T1_noise_high,2018/fire_22258318/0,6,2,False,0.4955803453922272,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+6165,7/fire_22258318/8,7,2018,fire_22258318,8,2018-10-23,81920,flagged,T1_noise_high,2018/fire_22258318/0,6,3,False,0.4955803453922272,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+6166,7/fire_22258318/9,7,2018,fire_22258318,9,2018-10-24,81920,flagged,T1_noise_high,2018/fire_22258318/0,6,4,False,0.4955803453922272,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+6167,7/fire_22258318/10,7,2018,fire_22258318,10,2018-10-25,81920,flagged,T1_noise_high,2018/fire_22258318/0,6,5,False,0.4955803453922272,fire re-emerged at >= pre-gap size (burned through); VNP14A1 detected fire during gap (3px)
+6202,7/fire_22343666/6,7,2018,fire_22343666,6,2018-11-27,64512,flagged,T1_noise_high,2018/fire_22343666/1,4,0,True,15.680248260498049,VNP14A1 QA cloud fraction 0.38 during gap
+6203,7/fire_22343666/7,7,2018,fire_22343666,7,2018-11-28,64512,flagged,T1_noise_high,2018/fire_22343666/1,4,1,False,15.680248260498049,VNP14A1 QA cloud fraction 0.38 during gap
+6204,7/fire_22343666/8,7,2018,fire_22343666,8,2018-11-29,64512,flagged,T1_noise_high,2018/fire_22343666/1,4,2,False,15.680248260498049,VNP14A1 QA cloud fraction 0.38 during gap
+6205,7/fire_22343666/9,7,2018,fire_22343666,9,2018-11-30,64512,flagged,T1_noise_high,2018/fire_22343666/1,4,3,False,15.680248260498049,VNP14A1 QA cloud fraction 0.38 during gap
+6220,7/fire_22343688/15,7,2018,fire_22343688,15,2018-11-18,73728,flagged,T2_ambiguous,2018/fire_22343688/0,1,0,True,0.0,mixed/insufficient evidence

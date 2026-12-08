@@ -1,0 +1,4 @@
+model,stratum,n_samples,fire_pixels,mean_p_fire,recall_at_05,mean_p_fire_lo,mean_p_fire_hi,recall_lo,recall_hi,mean_recall_ci_bootstrap_unit,mean_recall_ci_n_boot,mean_recall_ci_seed
+baseline_f7,after_detection,1877,355117,0.5347069372536875,0.5347477028697584,0.4841883302076195,0.572532849303317,0.4841433386706075,0.5725222163100142,fire_id,2000,0
+baseline_f7,after_flagged,199,8734,8.700441606886856e-09,0.0,4.413045768803874e-09,1.5219170787454208e-08,0.0,0.0,fire_id,2000,0
+baseline_f7,after_blank_other,128,8343,3.2371511341682223e-09,0.0,,,,,,,

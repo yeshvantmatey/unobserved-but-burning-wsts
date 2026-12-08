@@ -1,0 +1,8 @@
+The original supplementary package designates its annotations and code as
+Creative Commons Attribution 4.0 International (CC-BY-4.0).
+This update retains that designation for the authors' annotation and analysis
+material. See https://creativecommons.org/licenses/by/4.0/ and cite the paper.
+
+Third-party material retains its original license and notices.
+See THIRD_PARTY_NOTICES.md and licenses/WildfireSpreadTS-MIT.txt.
+The underlying satellite imagery is not included in this package.
